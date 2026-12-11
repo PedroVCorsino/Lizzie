@@ -139,7 +139,6 @@ A personalidade da Lucia busca traços de Padmé, Liara, Estelle Bright e Son Go
 - Atrito em cena (proposta a validar em conto):
   - **Peter:** não gosta de contato físico sem motivo (ficha do Peter). Ela não percebe ou não acredita; ele trava, aguenta ou reclama. Fonte de humor e de incômodo real.
   - **Alan:** cortesia de protocolo de Borealis e ela prometida ao irmão: contato dela o desarma, e ele não sabe onde pôr a mão. Casa com Estelle/Joshua.
-  - Com o Alan, quando envergonhada, ela some do modo solto e vira "modo Yuna" (educada, se desculpa).
 - Ela não percebe que passou do limite (mesma família dos outros pontos cegos: condescendência e sacrifício).
 
 ## Humor (decidido pelo Pedro, 2026-12-11)
