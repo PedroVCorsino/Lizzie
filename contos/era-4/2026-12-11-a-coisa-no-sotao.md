@@ -70,11 +70,13 @@ Espada custava dinheiro. Peter não tinha dinheiro. O pai tinha, ou devia ter. D
 
 *Agora sim.*
 
+— Que bom que você aprova. Eu tava preocupado.
+
 A escada do sótão rangia no quarto degrau e no sétimo. Peter pisou no quarto, lembrou, e pulou o sétimo com um cuidado que não serviu pra nada, porque não tinha ninguém em casa pra ouvir.
 
 *Muito furtivo. O ninja da casa vazia.*
 
-*Cala a boca*, pensou Peter, e subiu o resto.
+*Obrigado pelo apoio*, pensou Peter, e subiu o resto.
 
 Lá em cima, o calor ficava preso nas telhas. A luz entrava por uma janela pequena e mostrava a poeira boiando devagar, como se vivesse em outra velocidade. Tinha caixas, baús, um remo rachado, redes velhas enroladas feito bicho morto e uma âncora pequena que não seguraria nada maior que uma banheira.
 

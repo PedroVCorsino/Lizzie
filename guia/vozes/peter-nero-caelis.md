@@ -96,7 +96,7 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 ## Com o Sam (fase tulpa)
 - Mistura falar em voz alta e falar só na mente com o Sam (decidido 2026-12-11). O Sam responde sempre na mente (itálico).
   - Proposta de padrão (a validar em conto): sozinho ou distraído, mais voz alta; com estranhos, tenta ficar só na mente (masking) e às vezes escapa em voz alta, o que faz os outros o verem falando sozinho.
-- O Sam provoca, o Peter rebate com literalidade. O Peter reconhece quando o Sam muda pro tom sério ("voz do abrigo").
+- Os dois se provocam como irmãos, nos dois sentidos (decidido 2026-12-11): o Peter provoca com ironia, o Sam com sarcasmo. O Peter também puxa a implicância, não só rebate. O Peter reconhece quando o Sam muda pro tom sério ("voz do abrigo").
 - Irritação e confiança ao mesmo tempo: o Sam é irritante e geralmente funciona.
 
 ## Variação por fase
