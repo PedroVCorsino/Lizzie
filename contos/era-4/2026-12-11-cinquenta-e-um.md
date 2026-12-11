@@ -1,7 +1,7 @@
 ---
 titulo: Cinquenta e um
 era: 4
-versao: 3
+versao: 4
 personagens: [Peter Nero Caelis, Alan Thomas Lake, Sam Caelis]
 artefatos: [Sickleblade, Chrisward]
 locais: []
@@ -24,7 +24,7 @@ fontes:
 canon: 4970bd8
 guia: narrativa v0
 status: rascunho
-palavras: 1022
+palavras: 1227
 ---
 
 O sol foi embora e nenhum dos dois reparou. A lua subiu e nenhum dos dois reparou também. Em algum momento entre uma coisa e outra, o treino deixou de ser treino e virou só teimosia, que é um tipo de treino que ninguém ensina.
@@ -143,6 +143,26 @@ Alan tentou entender de onde tinha vindo aquilo. Pegou o pensamento pela ponta e
 
 Dormiu antes de chegar no meio.
 
+---
+
+Do lugar de onde o Sam via as coisas, que não era pelos olhos do Pete, os dois pareciam dois sacos de roupa largados na grama.
+
+O nanico de boca aberta, a mão machucada em cima do peito. O príncipe do lado, de bota, com a espada fincada no chão perto da cabeça, como se alguém fosse roubar aquilo às cinco da manhã. O sereno caindo nos dois.
+
+O Sam sorriu.
+
+Queria ter um casaco. Queria ter braços, braços dele mesmo, pra jogar alguma coisa em cima do moleque antes que a umidade entrasse nos ossos e ele passasse a semana inteira fungando e reclamando. Não tinha. Ficou olhando.
+
+*Valeu, principezinho*, disse, pra ninguém. *Ele não ia admitir nem morto. Mas valeu.*
+
+O Pete tinha passado a vida inteira com uma voz só na cabeça. A do Sam. Ninguém vinha buscar ele em lugar nenhum. E agora tinha um sujeito alto, metido e que falava feito livro velho, dormindo na grama do lado dele depois de uma noite inteira apanhando e batendo, sem nenhum dos dois querer ir embora primeiro.
+
+*Olha só você, irmãozinho*, disse o Sam, baixinho. *Arrumou um amigo.*
+
+O Pete fungou dormindo.
+
+*Eu sei. Não é seu amigo. A gente só treina.*
+
 ## Liberdades tomadas
 - Os dois treinam da tarde até o amanhecer seguidos, sem jantar, sem nenhum adulto vir buscar — premissa decidida pelo Pedro; ninguém aparecer é invenção.
 - Placar da noite contado em voz alta (golpes, não treinos): o Peter ganha o golpe "cinquenta e um", ecoando o "cinquenta e um, velhote" do conto anterior — detalhe de cena.
@@ -153,9 +173,14 @@ Dormiu antes de chegar no meio.
 - O Alan aprende nessa noite a lutar pelo som da lâmina do Peter e percebe, pela primeira vez, que não é um favor unilateral (decidido pelo Pedro); ele não diz isso ao Peter.
 - O Chris lê o que o Alan não consegue ler, tosse quando o vento muda e "sempre dava o empate" — invenção; afeta Personagens/Christopher Thomas Lake.md se aprovado.
 - O Alan imagina os dois gêmeos treinando juntos na grama de Borealis e deseja essa vida (decidido pelo Pedro).
+- Seção final com o Sam observando os dois, querendo cobrir o Peter contra o sereno, agradecendo o Alan sozinho e orgulhoso do irmão ter feito um amigo (decidido pelo Pedro). Apelido "principezinho" pro Alan: invenção.
+- Antes do Alan, o Peter não tinha ninguém que viesse buscá-lo — leitura do Sam sobre o abrigo, sem detalhe novo.
+- O Alan dorme de bota, com a Chrisward fincada perto da cabeça — detalhe de cena.
 - O Alan já entrou "por dentro" umas vinte vezes; os ombros caídos e o pé de trás arrastando — detalhes de cena.
 
 ## Em aberto contornado
+- Como o Sam (tulpa) percebe o mundo enquanto o Peter dorme — "do lugar de onde o Sam via as coisas, que não era pelos olhos do Pete"; não se explica.
+- Se o Sam pode assumir o corpo com o Peter dormindo — ele deseja ter braços próprios e não tenta.
 - Por que o Alan associa o Peter ao Chris — ele dorme antes de concluir (decidido pelo Pedro).
 - Doença do Chris — só "tossia quando o vento mudava", sem nomear condição.
 - Onde treinam — campo gramado com árvores, sem nome.
