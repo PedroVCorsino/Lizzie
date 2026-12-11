@@ -1,7 +1,7 @@
 ---
 personagem: Sam Caelis
 nota_vault: Personagens/Sam Caelis.md
-canon: 8fc61be
+canon: 067f391
 fases:
   tulpa: rascunho (validada em parte no conto-piloto)
   humano: rascunho (só canon, sem conto)
@@ -28,6 +28,7 @@ O irmão mais velho que o Peter inventou e que leva o papel a sério. Sarcástic
 - Filho adotivo do Dom; melhor amigo ("irmão de copo") do Max; 1,68 m, "baixinho".
 - Tem "voz do abrigo": muda de tom quando para de brincar.
 - Fase tulpa: o Sam anda ao lado do Peter o tempo todo, presente no lugar, com a própria percepção. Ninguém o vê porque ele é "imaginário"; nem o Peter o vê, só o ouve na cabeça. Mas o Sam está lá (decidido 2026-12-11; substitui "assiste do subconsciente").
+- Como um fantasma: não toca em nada, não se afasta do Peter e não dorme (decidido 2026-12-11).
 - Foi ele quem convenceu o Peter a "descer o braço" em vez de esperar a magia.
 
 ## Referências de personagem (inspiração, não cópia)

@@ -173,7 +173,7 @@ O Pete fungou dormindo.
 - O Alan aprende nessa noite a lutar pelo som da lâmina do Peter e percebe, pela primeira vez, que não é um favor unilateral (decidido pelo Pedro); ele não diz isso ao Peter.
 - O Chris lê o que o Alan não consegue ler, tosse quando o vento muda e "sempre dava o empate" — invenção; afeta Personagens/Christopher Thomas Lake.md se aprovado.
 - O Alan imagina os dois gêmeos treinando juntos na grama de Borealis e deseja essa vida (decidido pelo Pedro).
-- O Sam sentado na grama ao lado do Peter, presente a noite toda (canon: anda ao lado dele, invisível); o sereno não o molha — invenção.
+- O Sam sentado na grama ao lado do Peter, presente a noite toda (canon: anda ao lado dele, invisível); o sereno não o molha (coerente com o canon: não toca em nada, não dorme).
 - Seção final com o Sam observando os dois, querendo cobrir o Peter contra o sereno, agradecendo o Alan sozinho e orgulhoso do irmão ter feito um amigo (decidido pelo Pedro). Apelido "principezinho" pro Alan: invenção.
 - Antes do Alan, o Peter não tinha ninguém que viesse buscá-lo — leitura do Sam sobre o abrigo, sem detalhe novo.
 - O Alan dorme de bota, com a Chrisward fincada perto da cabeça — detalhe de cena.
@@ -181,7 +181,6 @@ O Pete fungou dormindo.
 
 ## Em aberto contornado
 - Se o Sam pode assumir o corpo com o Peter dormindo — ele deseja ter braços próprios e não tenta.
-- Se o Sam pode tocar em coisas — o texto só mostra que o sereno não o molha e que ele não tem como cobrir o Peter.
 - Por que o Alan associa o Peter ao Chris — ele dorme antes de concluir (decidido pelo Pedro).
 - Doença do Chris — só "tossia quando o vento mudava", sem nomear condição.
 - Onde treinam — campo gramado com árvores, sem nome.

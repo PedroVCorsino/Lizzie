@@ -1,7 +1,7 @@
 ---
 personagem: Peter Nero Caelis
 nota_vault: Personagens/Peter Nero Caelis.md
-canon: 8fc61be
+canon: 067f391
 fases:
   13-anos: validada (conto-piloto)
   15-16-anos: rascunho (só canon, sem conto)
@@ -113,6 +113,7 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
   - Momentos wholesome frequentes: o Peter agradece o Sam por estar com ele, de quem aprecia não estar enfrentando as coisas sozinho (tema solidão e abandono). Agradecimento simples e sincero, sem discurso.
   - O Sam responde reforçando que está ali pra qualquer coisa, como um pai ensinando o filho a andar de bicicleta sem rodinhas: deixa o Peter ir, garante que segura se cair.
   - Fase tulpa: o Sam anda ao lado do Peter o tempo todo, presente no lugar, com a própria percepção. Ninguém o vê porque ele é "imaginário"; nem o Peter o vê, só o ouve na cabeça. Mas o Sam está lá (decidido 2026-12-11; substitui "assiste do subconsciente"). O Peter reconhece quando o Sam muda pro tom sério ("voz do abrigo").
+  - Como um fantasma: não toca em nada, não se afasta do Peter e não dorme (decidido 2026-12-11).
 - Irritação e confiança ao mesmo tempo: o Sam é irritante e geralmente funciona.
 - **Não é submisso nem busca aprovação** (decidido 2026-12-11): o Peter decide por conta própria, inclusive contra o Sam. Ouve, pesa e às vezes faz diferente. Se sente bem de ter o Sam com ele mesmo quando faz algo que o Sam não concorda. Nunca escrever o Peter pedindo permissão ou validação ao Sam.
 
