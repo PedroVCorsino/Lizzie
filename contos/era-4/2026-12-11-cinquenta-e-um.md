@@ -1,7 +1,7 @@
 ---
 titulo: Cinquenta e um
 era: 4
-versao: 1
+versao: 2
 personagens: [Peter Nero Caelis, Alan Thomas Lake, Sam Caelis]
 artefatos: [Sickleblade, Chrisward]
 locais: []
@@ -24,7 +24,7 @@ fontes:
 canon: 4970bd8
 guia: narrativa v0
 status: rascunho
-palavras: 619
+palavras: 832
 ---
 
 O sol foi embora e nenhum dos dois reparou. A lua subiu e nenhum dos dois reparou também. Em algum momento entre uma coisa e outra, o treino deixou de ser treino e virou só teimosia, que é um tipo de treino que ninguém ensina.
@@ -107,12 +107,36 @@ Alan virou a cabeça na grama para olhar para ele. O garoto estava de olhos fech
 
 Alan olhou de novo para o céu. Era verdade. Do outro lado do campo, a primeira faixa cinzenta começava a aparecer por cima das árvores, e ele não estava nem um pouco cansado de nada.
 
+— Alan.
+
+— Hm.
+
+— Valeu. Por treinar comigo. — Peter não abriu os olhos. — Você podia estar treinando com os soldados do seu pai. Gente do seu tamanho.
+
+Alan ficou olhando para cima.
+
+Gente do seu tamanho. Ele tinha treinado com gente do tamanho dele a vida inteira. Mestres de armas, guardas, os filhos dos nobres que o pai mandava para ele. Todos lutavam como tinham aprendido a lutar, e Alan tinha aprendido a ganhar deles antes dos treze.
+
+Nenhum deles tinha um gancho. Nenhum deles teria parado no lugar em vez de girar. Nenhum deles teria achado a Chrisward pelo som, no escuro, e ele mesmo não sabia até aquela noite que dava para fazer isso. Agora sabia. Tinha passado a última hora aprendendo a ouvir a lâmina do garoto, porque não conseguia vê-la, e ia levar isso com ele para todo treino que fizesse daqui para a frente.
+
+O garoto achava que estava recebendo um favor.
+
+Alan pensou nisso por um tempo. Nunca tinha pensado antes.
+
+— Gancho baixo — disse, para ninguém, baixinho. — Parado no lugar. Pelo som. Pé de trás.
+
+Ao lado dele, Peter respirava devagar, já dormindo.
+
+Alan não terminou a frase que tinha começado a fazer na cabeça. Ficou olhando a faixa cinzenta crescer por cima das árvores até virar dia.
+
 ## Liberdades tomadas
 - Os dois treinam da tarde até o amanhecer seguidos, sem jantar, sem nenhum adulto vir buscar — premissa decidida pelo Pedro; ninguém aparecer é invenção.
 - Placar da noite contado em voz alta (golpes, não treinos): o Peter ganha o golpe "cinquenta e um", ecoando o "cinquenta e um, velhote" do conto anterior — detalhe de cena.
 - Bolha estourada na mão direita do Peter e o cordão do cabo manchado — detalhe de cena.
 - No escuro a Chrisward fosca quase não aparece; o Peter acha o golpe pelo som e encosta a argola no peito do Alan — usa a lâmina fosca e a argola do canon; o golpe é invenção.
 - Fala do Alan sobre o céu de Borealis (frio, ar limpo, mais estrelas) — invenção; afeta Borealis (clima) se aprovada.
+- O Peter agradece e cita os soldados do pai do Alan como alternativa; o Alan treinou a vida toda com mestres de armas, guardas e filhos de nobres, e ganhava deles antes dos treze — invenção; afeta Personagens/Alan Thomas Lake.md (infância/treino) se aprovado.
+- O Alan aprende nessa noite a lutar pelo som da lâmina do Peter e percebe, pela primeira vez, que não é um favor unilateral (decidido pelo Pedro); ele não diz isso ao Peter.
 - O Alan já entrou "por dentro" umas vinte vezes; os ombros caídos e o pé de trás arrastando — detalhes de cena.
 
 ## Em aberto contornado
