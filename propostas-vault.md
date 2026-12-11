@@ -16,3 +16,4 @@ Liberdades tomadas nos contos e aprovadas pelo Pedro na releitura, esperando vir
 | `guia/vozes/sam-caelis.md` | O Sam tem machismo e autodestruição (como o Dean Winchester), mas não é grosseiro | Personagens/Sam Caelis.md (Psicologia e neurodivergência) | registrada no vault (`781d082`) |
 | `guia/vozes/alan-thomas-lake.md` | Fala do Alan antiquada e meio poética (povo colonizador; ref. Belém do Pará); coerente com Borealis ter espalhado a língua e se isolado | Personagens/Alan Thomas Lake.md (nova seção Fala) | registrada no vault (`bbd909b`) |
 | `guia/vozes/alan-thomas-lake.md` | Alan seguro de si (arrogante sem freio); fala sozinho analisando, ligado à dislexia | Personagens/Alan Thomas Lake.md (Psicologia) | registrada no vault (`90ba779`) |
+| `guia/vozes/alan-thomas-lake.md` | Alan gentleman e machista por cavalheirismo/criação (cultura de Borealis) | Personagens/Alan Thomas Lake.md (Psicologia) | registrada no vault (`b4182b3`) |

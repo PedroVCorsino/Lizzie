@@ -1,7 +1,7 @@
 ---
 personagem: Alan Thomas Lake
 nota_vault: Personagens/Alan Thomas Lake.md
-canon: 90ba779
+canon: b4182b3
 fases:
   13-anos: rascunho (só canon, sem conto)
   adolescente: rascunho (só canon, sem conto)
@@ -36,6 +36,23 @@ Príncipe criado desde criança pra ser o escudo do irmão gêmeo. Educado, orgu
 - O freio é externo, uma pessoa presente na cena. Sozinho ou só com quem não o contraria, a arrogância cresce.
 - Na escrita: a arrogância aparece como certeza, não como grosseria (código de honra; ameaça calma). Tem custo na história.
 - Contraste com o Peter em cena: o Peter pesa os argumentos e aceita o melhor; o Alan já decidiu.
+
+## Cavalheirismo e machismo (decidido pelo Pedro, 2026-12-11)
+- O Alan é, de certa forma, um gentleman. Também é machista, como o Sam, mas por outro motivo: cavalheirismo e criação. Vem da cultura de Borealis (código de honra forte, papéis definidos).
+- Diferença dos outros:
+
+| | Sam | Alan | Peter |
+| --- | --- | --- | --- |
+| Origem | Gostar de mulher, imagem de "cara durão" (Dean) | Criação de corte e cultura de Borealis | Cavalheirismo pessoal (explorado pela Mary) |
+| Forma | Paternalista, galanteador, flerte | Cortesia formal, protocolo, proteção como dever | Ajuda por gentileza, sem papel de gênero |
+| Ele percebe? | Mais ou menos | Não: pra ele é o certo, o jeito de tratar bem | — |
+
+- Manifestações (proposta, a validar em conto):
+  - Cortesia de protocolo: oferece o braço, cede o lugar, levanta quando uma dama chega, cumprimenta com reverência. Sincero, não performance (é das poucas coisas que ele faz por convicção).
+  - Assume que proteger mulheres é dever dele e se coloca na frente sem perguntar.
+  - Estranha ou desaprova mulher em combate ou em decisão de guerra; diz isso com cortesia, nunca com desprezo.
+  - Combina com a arrogância: sem freio, decide pelas mulheres "para o bem delas".
+- Regra de escrita (a mesma do Sam e do vault: explicar, não justificar): mostrar em ação, sem endosso nem condenação da narração; outros personagens reagem; tem custo na história. Nunca grosseria nem desprezo aberto (código de honra).
 
 ## Spoiler (nunca revelar na narração)
 - Alan é o último rei Lake e reencarnação de Lúcifer. Incógnita pública: ele vai ser rei ou não, já que o Chris é o herdeiro.
@@ -133,7 +150,8 @@ Proposta a validar em conto:
 ## Evitar
 - Alan triste, chorão ou melancólico (anedonia ≠ tristeza; a melancolia é do Peter).
 - Alan inseguro ou duvidando do próprio valor (a insegurança é do Peter).
-- Alan cruel ou vilão anunciado. A escuridão é atração e risco, não maldade.
+- Alan cruel ou vilão anunciado.
+- Machismo do Alan como desprezo ou grosseria (é cortesia e protocolo); narração endossando o machismo. A escuridão é atração e risco, não maldade.
 - Revelar ou insinuar demais o spoiler (Lúcifer, Gilgamesh, profecia).
 - Dislexia como burrice ou como "letras invertidas".
 - Rótulos clínicos ou explicação de anedonia, dislexia ou esquizofrenia na narração (Era 4 não tem os termos).
@@ -143,6 +161,7 @@ Proposta a validar em conto:
 - Alan caricato: arcaísmo em toda frase, "vós", mesóclise, teatro.
 
 ## Checagens do revisor
+- O machismo do Alan aparece como cavalheirismo/protocolo de Borealis, com reação de outros personagens e sem endosso da narração?
 - Tem alguém na cena freando o Alan? Se não, a arrogância apareceu (como certeza, não como grosseria)?
 - A emoção mostrada pelo Alan é performance (sabida pelo focal) ou foi escrita como sentida de verdade sem motivo de intensidade?
 - O que ele sente de verdade vem de intensidade (luta, risco, vitória, perigo) ou do dever com o Chris?
@@ -153,6 +172,7 @@ Proposta a validar em conto:
 - Quando analisa algo, ele pensa em voz alta (pista por pista, conclusão no fim)?
 
 ## Em aberto (Pedro decide)
+- Como o cavalheirismo do Alan bate com mulheres que lutam (Lucia, Judy, Lizzie) e se ele muda com o tempo.
 - Quem freia o Alan (Chris? Peter? Lucia?) e como.
 - O que o Alan pensa do isolacionismo de Borealis e do papel do rei Thomas.
 - O que ele acha da ideia de o Chris renunciar.
