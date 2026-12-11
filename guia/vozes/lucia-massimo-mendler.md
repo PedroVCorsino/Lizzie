@@ -72,6 +72,7 @@ A personalidade da Lucia busca traços de Padmé, Liara, Estelle Bright e Son Go
 - Estelle ↔ Lucia (proposta a validar em conto): percebe que tem algo errado por trás da educação dele antes de qualquer um; insiste, provoca de volta, não deixa ele se fechar; a luz dela é o contrapeso da atração dele pela escuridão.
 - Casa com o canon: amor mútuo não dito; a provocação do Alan tem a Lucia como alvo secundário; Padmé também se apaixona por quem é atraído pela escuridão.
 - **Vergonha com o Alan** (decidido pelo Pedro, 2026-12-11): ela ainda é uma menina. Quando o Alan repara nela (o quanto come, o jeito, o que faz), ela fica envergonhada. A pose de mais velha e condescendente racha só com ele.
+- **Modo Yuna** (decidido pelo Pedro, 2026-12-11): envergonhada pelo Alan (ele repara nela ou a provoca), ela sai do modo solto, recompõe a postura, volta ao registro educado e **pede desculpas**, mesmo sem ter culpa. Proposta a validar em conto: desculpa curta e formal, olhar baixo, e depois muda de assunto ou se ocupa com alguém.
 - Não pegar: os dois serem irmãos adotivos; o Joshua ir embora e ela correr atrás (arco do SC); a declaração dela (o amor deles continua não dito até o Pedro decidir).
 
 ### Maturidade (decidido pelo Pedro, 2026-12-11)
@@ -138,7 +139,8 @@ A personalidade da Lucia busca traços de Padmé, Liara, Estelle Bright e Son Go
 - Atrito em cena (proposta a validar em conto):
   - **Peter:** não gosta de contato físico sem motivo (ficha do Peter). Ela não percebe ou não acredita; ele trava, aguenta ou reclama. Fonte de humor e de incômodo real.
   - **Alan:** cortesia de protocolo de Borealis e ela prometida ao irmão: contato dela o desarma, e ele não sabe onde pôr a mão. Casa com Estelle/Joshua.
-  - Ela não percebe que passou do limite (mesma família dos outros pontos cegos: condescendência e sacrifício).
+  - Com o Alan, quando envergonhada, ela some do modo solto e vira "modo Yuna" (educada, se desculpa).
+- Ela não percebe que passou do limite (mesma família dos outros pontos cegos: condescendência e sacrifício).
 
 ## Humor (decidido pelo Pedro, 2026-12-11)
 Energia e exagero de seriado (Estelle, Goku, seriado Disney) misturados com a condescendência.
@@ -152,7 +154,7 @@ Energia e exagero de seriado (Estelle, Goku, seriado Disney) misturados com a co
 
 - Ela ri alto e ri de si mesma no modo solto.
 - Exemplo ilustrativo (não é canon): depois de uma briga de treino entre o Peter e o Alan: "Ai, meninos. Vocês dois são, tipo, inacreditáveis. Quem quer lanche?"
-- Resposta à provocação do Alan: em aberto (Pedro decide). Opções: devolve na mesma moeda; ignora com "ai, que criança"; mistura conforme a cena.
+- Resposta ao Alan quando ele repara nela ou a provoca: entra no "modo Yuna" e se desculpa (ver "Com o Alan"). Com o Peter e o resto, o humor segue o padrão.
 
 ## Come muito (decidido pelo Pedro, 2026-12-11; ref. Goku)
 - Come muito, como o Goku. Em cena: prato cheio, repete, come no meio da conversa, se empolga com comida nova (casa com a curiosidade e a arrancada).
@@ -203,13 +205,13 @@ Proposta a validar em conto:
 - A condescendência com os meninos aparece como cuidado de "mais velha", ela não percebe e os outros reagem?
 - Com estranhos começou educada? A troca pro modo solto foi brusca, no primeiro sinal de liberdade?
 - O modo solto tem energia de seriado adolescente (exagero, drama, rapidez) sem virar caricatura?
+- Envergonhada pelo Alan, ela entrou no "modo Yuna" e pediu desculpas?
 - O contato físico dela aparece sem ela perceber o limite, e o outro reage (Peter trava, Alan desarma)?
 - Algum trecho revela o spoiler (Lucy, Nero = Peter, Timeline de Ástríðr)?
 
 ## Em aberto (Pedro decide)
 - Validar colunas "Pegar/Não pegar" das referências (Annabeth, Sakura, Hermione, Aerith, Padmé, Liara, Yuna, Estelle, Goku).
 - Como ela trata o Peter de 13–15 anos (sem saber que ele é o Nero).
-- Como ela responde à provocação do Alan.
 - Por que ela come tanto (se tem motivo).
 - Como o traço Massimo (extroversão, monogamia) aparece nela e choca com a criação da igreja.
 - Quanto o recuo do bastão machuca.
