@@ -124,6 +124,8 @@ Peter não perguntou por que o Sam não ia deixar. Pela primeira vez naquela tar
 Ninguém naquela casa conhecia o nome que a lâmina tinha recebido no mar. O garoto ia dar a ela outro, e ela ia atender por ele sem reclamar, como atendem as boas ferramentas. Não ia durar para sempre. Mas ia durar o bastante.
 
 ## Liberdades tomadas
+> Revisão do Pedro (2026-12-11): todas as liberdades com impacto no canon aprovadas como proposta pro vault (ver `propostas-vault.md`). Detalhes de cenário (escada, bancada) ficam só no conto.
+
 - Cecilie e Diane saem juntas pra investigação, às duas da tarde; Diane é quem recusa levar o Peter — o vault diz "as irmãs", sem nomear quem saiu — afeta `Personagens/Peter Nero Caelis.md` (seção "Com as irmãs").
 - Lâmina embrulhada em pano encerado, no fundo do último baú, sob uma lona — o vault diz só "nas tralhas do Dom, no sótão" — `Artefatos/Sickleblade.md`.
 - Sótão com cacos de cerâmica marcados com φ, cartas, mapas de rota, remo, redes, âncora pequena — o Dom coleciona relíquias thalassianas, mas os itens são invenção — `Personagens/Dominic Caelis.md`.

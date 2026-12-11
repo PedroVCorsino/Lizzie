@@ -8,7 +8,7 @@ eixos:
   narrador: [persona, neutro]   # persona no modo cronista, neutro no modo focal
   distancia: variavel           # afastada no cronista, proxima no focal
   momento: cronista
-  interlocutor: nenhum          # a confirmar: cronista pode falar com o leitor?
+  interlocutor: nenhum
   rotacao_pov: por-cena
   tom: [deboche-dos-personagens, cronista-sobrio]
   antecipacao: leve
@@ -21,6 +21,10 @@ eixos:
 - Narrador híbrido: **modo focal** (3ª próxima, estilo Heróis do Olimpo) quando a cena tem um personagem de POV; **modo cronista** (narrador com persona de fora do mundo, estilo O Hobbit) quando a cena não tem POV específico.
 - Deboche vem dos personagens, não do narrador.
 - Cronista é de fora do mundo da Cosmogonia.
+- Diálogo com travessão (padrão literário pt-BR).
+- Fala mental do Sam (fase tulpa) em itálico, sem travessão.
+- Cronista não fala com o leitor (sem "vocês", sem "você").
+- Antecipação do cronista: leve, no máximo uma por conto.
 
 ## Modo focal
 - 3ª pessoa, passado, um focal por seção.
@@ -38,12 +42,6 @@ eixos:
 ## Transição entre modos
 - Trocar de modo só em quebra de seção (linha com `---`). Nunca no meio do parágrafo.
 - Trocar de focal também só em quebra de seção.
-
-## Convenções provisórias (a confirmar pelo Pedro)
-- Diálogo com travessão (padrão literário pt-BR).
-- Fala mental do Sam (fase tulpa) em itálico, sem travessão.
-- Cronista não fala com o leitor ("vocês") por enquanto.
-- Antecipação do cronista: leve, no máximo uma por conto.
 
 ## A decidir
 - Checkpoint do Peter: o que o leitor sabe das tentativas esquecidas; se o cronista pode contar.
