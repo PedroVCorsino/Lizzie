@@ -111,9 +111,9 @@ Peter mudou a mão de lugar no cabo, um pouco mais para trás. Firmou os pés. N
 
 — Cinco — disse ele. — E esse eu ganho.
 
-— Tu não ganhas nem em cinquenta, nanico.
+— Tu não ganhas nem em cem, nanico.
 
-— Cinquenta e um, velhote.
+— Cento e um, velhote.
 
 Alan não sorriu dessa vez. Ergueu a Chrisward com as duas mãos.
 

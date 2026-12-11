@@ -1,5 +1,5 @@
 ---
-titulo: Cinquenta e um
+titulo: Cento e um
 era: 4
 tipo: fechado
 personagens: [Peter Nero Caelis, Alan Thomas Lake, Sam Caelis]
@@ -101,9 +101,9 @@ Peter mudou a mão de lugar no cabo, um pouco mais para trás. Firmou os pés. N
 
 — Cinco — disse ele. — E esse eu ganho.
 
-— Tu não ganhas nem em cinquenta, nanico.
+— Tu não ganhas nem em cem, nanico.
 
-— Cinquenta e um, velhote.
+— Cento e um, velhote.
 
 Alan não sorriu dessa vez. Ergueu a Chrisward com as duas mãos.
 
@@ -117,9 +117,9 @@ Peter já não sentia os dedos da mão direita. Sentia o cabo, o que era diferen
 
 A lua estava baixa, atrás do Alan, e transformava ele numa forma escura com uma lâmina fosca que quase não aparecia. A Chrisward não brilhava nem de dia. De noite, era um pedaço de escuro mais escuro que o resto.
 
-— Quarenta e oito — disse Alan. A voz tinha perdido a pose em algum momento depois da janta que nenhum dos dois foi comer.
+— Noventa e oito — disse Alan. A voz tinha perdido a pose em algum momento depois da janta que nenhum dos dois foi comer.
 
-— Quarenta e sete. O trinta e dois foi empate.
+— Noventa e sete. O setenta e dois foi empate.
 
 — Não houve empate.
 
@@ -155,7 +155,7 @@ O Alan entrou. Peter não viu a Chrisward. Ouviu: o ar cortado, baixo, vindo da 
 
 Ficaram assim um tempo. Os dois respirando alto.
 
-— Cinquenta e um — disse Peter.
+— Cento e um — disse Peter.
 
 ---
 
@@ -213,7 +213,7 @@ Alan não terminou a frase que tinha começado a fazer na cabeça. Começou outr
 
 Se o Chris não fosse doente.
 
-Se o Chris não fosse doente, talvez fosse assim. Os dois na grama de Borealis, que era mais fria que esta, com as costas molhadas e as mãos em carne viva, discutindo se o trigésimo segundo tinha sido empate. O Chris diria que tinha. O Chris sempre dava o empate. A Chrisward teria sido forjada para os dois lutarem lado a lado, e não para um ficar de pé na frente do outro.
+Se o Chris não fosse doente, talvez fosse assim. Os dois na grama de Borealis, que era mais fria que esta, com as costas molhadas e as mãos em carne viva, discutindo se o septuagésimo segundo tinha sido empate. O Chris diria que tinha. O Chris sempre dava o empate. A Chrisward teria sido forjada para os dois lutarem lado a lado, e não para um ficar de pé na frente do outro.
 
 Seria todo dia. Ele não ia se cansar disso. Teve certeza, deitado ali, de que não ia se cansar nunca.
 

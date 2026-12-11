@@ -1,5 +1,5 @@
 ---
-titulo: Cinquenta e um
+titulo: Cento e um
 era: 4
 versao: 5
 personagens: [Peter Nero Caelis, Alan Thomas Lake, Sam Caelis]
@@ -35,9 +35,9 @@ Peter já não sentia os dedos da mão direita. Sentia o cabo, o que era diferen
 
 A lua estava baixa, atrás do Alan, e transformava ele numa forma escura com uma lâmina fosca que quase não aparecia. A Chrisward não brilhava nem de dia. De noite, era um pedaço de escuro mais escuro que o resto.
 
-— Quarenta e oito — disse Alan. A voz tinha perdido a pose em algum momento depois da janta que nenhum dos dois foi comer.
+— Noventa e oito — disse Alan. A voz tinha perdido a pose em algum momento depois da janta que nenhum dos dois foi comer.
 
-— Quarenta e sete. O trinta e dois foi empate.
+— Noventa e sete. O setenta e dois foi empate.
 
 — Não houve empate.
 
@@ -73,7 +73,7 @@ O Alan entrou. Peter não viu a Chrisward. Ouviu: o ar cortado, baixo, vindo da 
 
 Ficaram assim um tempo. Os dois respirando alto.
 
-— Cinquenta e um — disse Peter.
+— Cento e um — disse Peter.
 
 ---
 
@@ -131,7 +131,7 @@ Alan não terminou a frase que tinha começado a fazer na cabeça. Começou outr
 
 Se o Chris não fosse doente.
 
-Se o Chris não fosse doente, talvez fosse assim. Os dois na grama de Borealis, que era mais fria que esta, com as costas molhadas e as mãos em carne viva, discutindo se o trigésimo segundo tinha sido empate. O Chris diria que tinha. O Chris sempre dava o empate. A Chrisward teria sido forjada para os dois lutarem lado a lado, e não para um ficar de pé na frente do outro.
+Se o Chris não fosse doente, talvez fosse assim. Os dois na grama de Borealis, que era mais fria que esta, com as costas molhadas e as mãos em carne viva, discutindo se o septuagésimo segundo tinha sido empate. O Chris diria que tinha. O Chris sempre dava o empate. A Chrisward teria sido forjada para os dois lutarem lado a lado, e não para um ficar de pé na frente do outro.
 
 Seria todo dia. Ele não ia se cansar disso. Teve certeza, deitado ali, de que não ia se cansar nunca.
 
@@ -165,7 +165,7 @@ O Pete fungou dormindo.
 
 ## Liberdades tomadas
 - Os dois treinam da tarde até o amanhecer seguidos, sem jantar, sem nenhum adulto vir buscar — premissa decidida pelo Pedro; ninguém aparecer é invenção.
-- Placar da noite contado em voz alta (golpes, não treinos): o Peter ganha o golpe "cinquenta e um", ecoando o "cinquenta e um, velhote" do conto anterior — detalhe de cena.
+- Placar da noite contado em voz alta (golpes, não treinos): o Peter ganha o golpe "cento e um", ecoando o "cento e um, velhote" do conto anterior (título trocado pelo Pedro: piada com "101" de disciplina introdutória) — detalhe de cena.
 - Bolha estourada na mão direita do Peter e o cordão do cabo manchado — detalhe de cena.
 - No escuro a Chrisward fosca quase não aparece; o Peter acha o golpe pelo som e encosta a argola no peito do Alan — usa a lâmina fosca e a argola do canon; o golpe é invenção.
 - Fala do Alan sobre o céu de Borealis (frio, ar limpo, mais estrelas) — invenção; afeta Borealis (clima) se aprovada.
