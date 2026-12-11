@@ -1,7 +1,7 @@
 ---
 personagem: Peter Nero Caelis
 nota_vault: Personagens/Peter Nero Caelis.md
-canon: 1b1222f
+canon: 9fd9f20
 fases:
   13-anos: validada (conto-piloto)
   15-16-anos: rascunho (só canon, sem conto)
@@ -51,6 +51,8 @@ Expressivo com quem conhece, fechado com quem não conhece. Literal, honesto, me
 ## Com o Alan (decidido pelo Pedro, 2026-12-11)
 - Melhores amigos que não sabem que são amigos (Naruto/Sasuke clássico, Sora/Riku KH1). O Peter é expressivo e implicante com o Alan como com os próximos, mas nega que sejam amigos ("a gente só treina").
 - Rivais de verdade: o Peter quer ganhar do Alan, conta as derrotas, provoca de volta. Admira o Alan (técnica, firmeza) e nunca diz; a admiração aparece só no focal dele, às vezes misturada com raiva de não chegar lá (distimia: "não sou suficiente", sem discurso).
+- Quer ser melhor que o Alan **sozinho** (decidido pelo Pedro, 2026-12-11): recusa ajuda e dica do Sam na disputa com o Alan; a vitória só vale se for dele. O Sam respeita e se orgulha.
+- O maior elogio pro Peter é o Alan ficar sério (ex.: usar as duas mãos) contra ele.
 - O Peter nota que o Alan é diferente perto dele (sorri fora de hora), sem tirar conclusão.
 
 ## Fala (diálogo)

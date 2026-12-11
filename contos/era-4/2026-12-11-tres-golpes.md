@@ -1,7 +1,7 @@
 ---
 titulo: Três golpes
 era: 4
-versao: 3
+versao: 4
 personagens: [Alan Thomas Lake, Peter Nero Caelis, Sam Caelis]
 artefatos: [Chrisward, Sickleblade]
 locais: []
@@ -18,11 +18,11 @@ fontes:
     - guia/vozes/peter-nero-caelis.md
     - guia/vozes/sam-caelis.md
   chats:
-    - Fichas da Lizzie — voz do Alan (2026-12-11): Peter 13, Alan 15, um focal de cada, sem freio na cena
-canon: b4182b3
+    - Fichas da Lizzie — voz do Alan (2026-12-11): Peter 13, Alan 15, um focal de cada, sem freio na cena; releituras v1–v3 (amigos que não sabem, rivais, admiração não dita, Peter quer vencer sozinho, Alan fica sério pra não perder)
+canon: 9fd9f20
 guia: narrativa v0
 status: rascunho
-palavras: 1345
+palavras: 1315
 ---
 
 Há duelos que decidem guerras e duelos que decidem jantares. Os mais honestos são os que não decidem nada: dois garotos, duas lâminas, uma tarde sem nenhum adulto prestando atenção. Ninguém ganha coisa alguma com eles, e é por isso que cada um dos dois dá tudo o que tem.
@@ -37,147 +37,129 @@ A lâmina era estranha, curva feito as de além-mar, com um gancho no dorso pert
 
 — Três golpes — disse Alan. — Termino em três.
 
-— Três seus ou três meus?
+— Você disse quatro semana passada.
 
-— Meus. Os teus não contam.
+— Semana passada tu eras pior.
 
-Peter não respondeu. Inclinou a cabeça como quem anota a frase para conferir depois, e Alan sorriu.
+Peter não respondeu. Inclinou a cabeça como quem anota a frase para cobrar depois, e Alan sorriu.
 
 Com quase todo mundo, ele sabia exatamente onde o sorriso cabia numa conversa, do mesmo jeito que sabia onde cabia a reverência diante do pai e o agradecimento diante do cozinheiro. Fazia tudo isso direito e não sentia nada fazendo. Com o Caelis não funcionava assim, e Alan não saberia dizer desde quando. Aquele sorriso tinha saído antes de ele decidir dar.
 
-Ergueu a Chrisward numa mão só. A esquerda ficou livre, aberta ao lado do corpo, e ele nem pensou nisso; havia dois anos que a esquerda ficava livre sozinha.
+Ergueu a Chrisward numa mão só. A esquerda ficou livre, aberta ao lado do corpo; havia dois anos que a esquerda ficava livre sozinha.
 
 O primeiro golpe foi alto, de cima, para ver o que o garoto faria. Peter não aparou. Saiu de lado, curto, e a lâmina curva passou num arco largo pela altura das costelas de Alan, longe demais para acertar, perto demais para ser descuido.
 
 — Arco largo — disse Alan, para ninguém. — Corta em roda. Não estoca. A ponta não lhe serve de nada ainda.
 
-O segundo foi para confirmar. Alan entrou reto, Peter girou de novo, e de novo o corte veio em arco. Previsível. O garoto tinha força de ombro e nenhuma paciência no pulso.
+O segundo foi para confirmar. Alan entrou reto, Peter girou de novo, e de novo o corte veio em arco. O garoto tinha força de ombro e nenhuma paciência no pulso.
 
 — Gira para a direita, sempre. Defende com a distância, não com o ferro. — Alan recuou meio passo. — Decerto aprendeu sozinho.
 
-— Você tá narrando? — perguntou Peter.
+— Você tá narrando?
 
 — Penso melhor quando me ouço.
 
-— Beleza. Só não conta isso como golpe.
+— Pensa mais baixo. Tô tentando ganhar.
 
 Alan riu. Não era a hora certa de rir, e ele riu assim mesmo.
 
-O terceiro ia ser o último. Ele já sabia onde: o garoto girava para a direita, então Alan fintaria alto e desceria pela esquerda, por baixo do arco, e pousaria a ponta da Chrisward no peito dele com toda a educação do mundo. Estava tão certo disso que viu acontecer antes de acontecer.
+O terceiro ia ser o último. O garoto girava para a direita, então Alan fintaria alto e desceria pela esquerda, por baixo do arco, e pousaria a ponta da Chrisward no peito dele com toda a educação do mundo. Estava tão certo disso que viu acontecer antes de acontecer.
 
-Fintou alto. Peter não girou para a direita.
+Fintou alto. Peter não girou.
 
-Ficou parado. Levantou a espada curva não para aparar, mas para enganchar, e Alan sentiu a Chrisward escorregar pelo dorso daquela lâmina estranha e parar, presa, no fundo do gancho. Um puxão. O pulso de Alan torceu. A Chrisward não saiu da mão dele, mas a ponta foi parar no chão, a um palmo da bota do garoto, e por um instante longo o príncipe de Borealis ficou ali, curvado, com a espada enterrada na grama.
+Ficou parado. Levantou a espada curva não para aparar, mas para enganchar, e Alan sentiu a Chrisward escorregar pelo dorso daquela lâmina estranha e parar, presa, no fundo do gancho. Um puxão. O pulso torceu. A Chrisward não saiu da mão dele, mas a ponta foi parar no chão, a um palmo da bota do garoto, e por um instante longo o príncipe de Borealis ficou ali, curvado, com a espada enterrada na grama.
 
 E então aconteceu a coisa.
 
-O coração dele bateu forte. O ar ficou mais frio na garganta. A grama, que até ali era só grama, ficou verde, de um verde que doía. Ele ouviu o próprio sangue. Ouviu um passarinho num galho atrás deles, que devia estar cantando a tarde toda.
+O coração bateu forte. O ar ficou mais frio na garganta. A grama, que até ali era só grama, ficou verde, de um verde que doía. Ele ouviu o próprio sangue. Ouviu um passarinho num galho atrás deles, que devia estar cantando a tarde toda.
 
-Durou o tempo de uma respiração. Depois a tarde voltou a ser a tarde.
+Durou o tempo de uma respiração.
 
-Alan soltou a lâmina do gancho com um giro de pulso, endireitou-se e encostou a ponta da Chrisward no ombro de Peter, devagar. Não precisava de pressa. O garoto tinha gastado o truque.
+Alan soltou a lâmina do gancho com um giro seco e saltou para trás, fora de alcance. Em dois anos, ninguém tinha prendido a Chrisward. Nem os homens do pai, com o dobro do tamanho do garoto e dez vezes os anos de espada. Um menino de treze anos, com uma faca de barco crescida, tinha achado o caminho na terceira troca. Alan guardou isso num lugar de onde não precisasse sair em voz alta.
 
-Em dois anos, ninguém tinha prendido a Chrisward. Nem os homens do pai, com o dobro do tamanho do garoto e dez vezes os anos de espada. Um menino de treze anos, com uma faca de barco crescida, tinha achado o caminho na terceira troca. Alan guardou isso num lugar de onde não precisasse sair em voz alta.
+Depois levou a mão esquerda ao cabo.
+
+Parou de falar. Parou de sorrir. Não analisou mais nada em voz alta, porque não havia mais nada para dizer a ninguém; havia só o garoto, o gancho e a distância entre os dois. O quarto golpe não foi finta nem teste. Foi a Chrisward inteira, nas duas mãos, por dentro do arco, antes que a lâmina curva tivesse tempo de voltar. Parou encostada no ombro de Peter.
 
 — Quatro — disse Alan.
 
-E percebeu que queria mais um.
+Estava respirando mais rápido do que precisava. E queria mais um.
 
 ---
 
-Peter sentiu o ferro frio encostar no ombro e não se mexeu. Ia ser falta de educação se mexer.
+Peter sentiu o ferro frio encostar no ombro e não se mexeu.
 
-*Gancho*, disse o Sam, na cabeça dele. *Eu falei do gancho. Três dias falando do gancho.*
+Duas mãos. O Alan tinha usado as duas mãos.
 
-*Falou*, pensou Peter. *Obrigado.*
+Ele não usava as duas mãos com ninguém. Peter tinha visto o Alan treinar com os soldados, com os mais velhos, com gente que tinha espada desde antes de ele nascer, e a esquerda ficava sempre solta, sobrando, como se fosse falta de educação usar as duas. Agora tinha usado. Contra ele.
 
-*De nada, irmãozinho. Da próxima vez, solta antes. Você ficou segurando igual quem segura panela.*
+Peter perdeu, e alguma coisa no peito dele ficou quente assim mesmo.
+
+*Gancho*, disse o Sam. *Boa, irmãozinho. Foi ideia sua, hein. Eu nem tinha pensado nisso.*
+
+*Eu sei que foi minha*, pensou Peter.
 
 — Quatro — repetiu Peter, em voz alta. — Você falou três.
 
-— Disse que terminava em três. — Alan baixou a espada. Tinha um jeito de falar que Peter não conhecia de ninguém, como gente de livro velho. — O terceiro não terminou. Mereceste o quarto.
+— O terceiro foi sorte tua. — Alan baixou a espada. Tinha um jeito de falar que Peter não conhecia de ninguém, como gente de livro velho. — Não conta.
 
-— Não mereci, você que errou o terceiro.
+— Sorte não prende espada.
 
-— Dá no mesmo.
+— Prendeu a minha uma vez. Não prende de novo.
 
-— Não dá. Se eu mereci, o mérito é meu. Se você errou, o erro é seu. Não é a mesma coisa.
+— Prende sim. Você só não sabe quando.
 
 Alan olhou para ele por um tempo. Depois sorriu. Peter já tinha visto o Alan perto de outras pessoas: lá ele sorria exatamente quando uma pessoa sorriria, nem um segundo antes, nem um depois, o sorriso mais pontual que Peter conhecia. Aqui não. Aqui o Alan sorria fora de hora, no meio de uma frase sem graça nenhuma. Peter não sabia o que fazer com essa informação, então só guardou.
 
-Na conta que ele fazia de cabeça desde o primeiro treino, aquilo deixava o placar em dezenove a três. Para o Alan. Peter não tinha contado a conta pra ninguém, nem pro Sam, que sabia mesmo assim.
+Na conta que ele fazia de cabeça desde o primeiro treino, o placar estava em dezenove a três. Para o Alan. Peter não tinha contado a conta pra ninguém, nem pro Sam, que sabia mesmo assim.
 
-Mas, um pouco antes, com a ponta da Chrisward presa no chão, o rosto do Alan tinha feito outra coisa. Não era sorriso. Era mais parecido com quem acorda.
+— Mais um — disse Alan. Já estava de volta à guarda, e dessa vez as duas mãos ficaram no cabo. — E deixa de girar para a direita, que isso eu sei de cor desde o primeiro golpe.
 
-*Ele gostou de perder*, disse o Sam.
+Peter olhou para os próprios pés. Era verdade. Ele não tinha percebido, e ficou bravo de não ter percebido, e mais bravo ainda com o Alan por ter percebido primeiro e falado em voz alta.
 
-*Ele não perdeu*, pensou Peter.
+Depois olhou aquela guarda, e a raiva mudou de lugar. Era a coisa mais firme que ele já tinha visto alguém fazer com uma espada: nada sobrando, nada faltando, o corpo inteiro parado em volta de uma lâmina que não tremia. Ele tinha passado tardes no quintal tentando ficar daquele jeito. Nunca ia dizer isso pro Alan.
 
-*Gostou de quase perder, então. Esse aí é estranho, Pete.*
+*Quer uma dica?*, perguntou o Sam. *Ele tá protegendo demais o lado...*
 
-*Você é uma voz na minha cabeça*, Peter pensou de volta.
+*Não*, pensou Peter. *Esse eu faço sozinho.*
 
-*E sou a voz mais normal desse campo. Pensa nisso.*
+O Sam ficou quieto um segundo.
 
-Peter não riu em voz alta. Quase.
+*Esse é meu irmão*, disse. *Vai lá. Seu amigo tá esperando.*
 
-— Mais um — disse Alan. Já estava de volta à guarda, a espada numa mão, a esquerda solta. — Agora sem o gancho.
-
-Peter olhou aquela guarda e sentiu a mesma raiva de sempre. Era a coisa mais firme que ele já tinha visto alguém fazer com uma espada: nada sobrando, nada faltando, o corpo inteiro parado em volta de uma lâmina que não tremia. Ele tinha passado tardes no quintal tentando ficar daquele jeito. Nunca ia dizer isso pro Alan.
-
-— Por que sem o gancho?
-
-— Porque já o conheço.
-
-— Então não muda nada, ué. Você já conhece. Não vai cair de novo.
-
-Alan pensou nisso. Peter viu ele pensar: os olhos foram para o gancho, voltaram, e a boca ficou séria por um instante, sem pressa nenhuma de sorrir.
-
-— Tens razão — disse Alan. — Com o gancho, então. E tu deixas de girar sempre para a direita, que isso eu já sei de cor desde o primeiro golpe.
-
-— Eu giro pra direita?
-
-— Como um cata-vento em dia de vento sul.
-
-Peter olhou para os próprios pés. Era verdade. Ele não tinha percebido, e ficou meio bravo de não ter percebido, e meio bravo com o Alan por ter percebido primeiro.
-
-*Ele tá certo*, disse o Sam. *Você gira pra direita.*
-
-*Eu sei. Acabei de saber*, pensou Peter.
-
-*Te seguro se cair, tá? Vai lá. Seu amigo tá esperando.*
-
-*Ele não é meu amigo*, pensou Peter. *A gente só treina.*
+*Ele não é meu amigo. A gente só treina.*
 
 *Claro, irmãozinho.*
 
-Peter levantou a Sickleblade, segurando um pouco mais para trás no cabo, do jeito que o Sam tinha mostrado, e dessa vez se obrigou a ficar parado no lugar.
+Peter mudou a mão de lugar no cabo, um pouco mais para trás, do jeito que vinha testando sozinho havia três dias e ainda não tinha mostrado pra ninguém. Firmou os pés. Não girou.
 
-— Cinco — disse ele. — Contando o seu erro. E esse eu ganho.
+Ele ia ganhar do Alan. Não ia ser hoje, provavelmente. Mas ia ser ele, sem ajuda de ninguém, e o Alan ia ter que usar as duas mãos desde o começo.
+
+— Cinco — disse ele. — E esse eu ganho.
 
 — Tu não ganhas nem em cinquenta.
 
 — Cinquenta e um, então.
 
-Alan não respondeu. Mas, antes de atacar, sorriu de novo, sem motivo nenhum, do jeito que só sorria ali. Peter guardou isso também.
+Alan não respondeu. Também não sorriu dessa vez. Ficou sério, as duas mãos no cabo, olhando para Peter como olhava para gente grande.
+
+Foi o melhor elogio que Peter já tinha recebido dele.
 
 ## Liberdades tomadas
-- Peter (13) e Alan (15) já se conhecem e treinam juntos com frequência; já são melhores amigos sem admitir (decidido pelo Pedro na releitura da v1) — o quando e o como se conheceram continuam inventados por omissão — Personagens/Peter Nero Caelis.md, Personagens/Alan Thomas Lake.md.
+- Peter (13) e Alan (15) já se conhecem e treinam juntos com frequência; são melhores amigos sem admitir, rivais de verdade, com admiração não dita (decidido pelo Pedro nas releituras) — quando e como se conheceram continua fora do texto — Personagens/Peter Nero Caelis.md, Personagens/Alan Thomas Lake.md.
 - Treino com lâminas reais, sem adulto por perto, numa área gramada sem nome — contorna onde estão.
-- O Sam já tinha avisado o Peter sobre usar o gancho (a foice) pra prender a lâmina do adversário, e mostrou uma pegada mais atrás no cabo — Personagens/Sam Caelis.md (Sam ensinando esgrima ao Peter).
-- O Peter gira sempre pra direita; o Alan nota no primeiro golpe — detalhe de cena.
-- O momento de "acordar" do Alan quando quase perde (o mundo ganha cor por uma respiração) — aplicação da ficha (busca de intensidade), somado ao bem-estar genuíno com o Peter.
-- O Alan percebe que "queria mais um" — idem.
-- O Peter nota que o sorriso do Alan é pontual com os outros e fora de hora com ele — mostra a performance e a exceção (com o Peter, o Alan sente de verdade).
-- O Sam chama o Alan de "seu amigo" e o Peter nega — mostra os amigos que não sabem que são.
-- Placar de cabeça do Peter: dezenove a três pro Alan — mostra a rivalidade (decidido pelo Pedro na releitura da v2: rivais de verdade); o número é invenção.
-- Admiração não dita dos dois lados: o Alan pela foice (ninguém tinha prendido a Chrisward em dois anos, nem os homens do rei Thomas), o Peter pela guarda do Alan (treina escondido no quintal pra copiar) — decidido pelo Pedro; detalhes inventados.
-- O Alan aceita o argumento do Peter ("Tens razão") — mostra que o Peter, mesmo sem ser freio de propósito, consegue frear com argumento.
+- O gancho (a foice da Sickleblade) é ideia do próprio Peter; o Sam não tinha pensado nisso — aplica "Peter quer vencer o Alan sozinho" (decidido pelo Pedro, v3).
+- O Peter recusa a dica do Sam ("esse eu faço sozinho") e o Sam se orgulha — reforça o Peter não submisso ao Sam.
+- O Alan treina com os soldados e os mais velhos e nunca usa as duas mãos com eles; com o Peter, depois do gancho, passa a usar — sinal de que ficou sério pra não perder (decidido pelo Pedro, v3). Coerente com a fase de transição da Chrisward (quase sempre uma mão). O Peter já viu esses treinos: invenção.
+- Ninguém tinha prendido a Chrisward em dois anos, nem os homens do rei Thomas — detalhe inventado.
+- Placar de cabeça do Peter: dezenove a três pro Alan; o Peter treina a guarda do Alan escondido no quintal e testa sozinho uma pegada nova no cabo — detalhes inventados.
+- O "você disse quatro semana passada" — implica treinos semanais; detalhe de cena.
+- O momento de "acordar" do Alan quando quase perde — aplicação da ficha (busca de intensidade) somada ao bem-estar genuíno com o Peter.
 
 ## Em aberto contornado
-- Quando e onde Peter e Alan se conhecem — o conto não diz; só "nos outros treinos".
-- Quem freia o Alan — ninguém na cena; o Peter rebate, mas a ficha continua em aberto.
-- Instinto mnemônico — o Alan não usa; a esquerda fica livre só por hábito (fase de transição da Chrisward).
+- Quando e onde Peter e Alan se conhecem — o conto não diz.
+- Quem freia o Alan — ninguém na cena; a arrogância aparece ("Semana passada tu eras pior", "Não prende de novo") e a ficha continua em aberto.
+- Instinto mnemônico — o Alan não usa; a esquerda livre é só hábito.
 - Inscrição da Chrisward (provisória) — não aparece.
 - Troca de controle Peter/Sam — não acontece.
 - O que o Alan pensa do trono e do Chris — o Chris não é citado.
