@@ -1,7 +1,7 @@
 ---
 personagem: Alan Thomas Lake
 nota_vault: Personagens/Alan Thomas Lake.md
-canon: 9fd9f20
+canon: 4970bd8
 fases:
   13-anos: rascunho (só canon, sem conto)
   adolescente: rascunho (só canon, sem conto)
@@ -145,6 +145,7 @@ Proposta a validar em conto:
 - **Rivais de verdade** (decidido pelo Pedro, 2026-12-11): a amizade não apaga a disputa. Os dois querem ganhar um do outro, contam vitória, se provocam nos dois sentidos.
 - **Admiração mútua não dita:** cada um admira algo no outro e nunca diz. O Alan admira no Peter o que ele faz sem talento de berço (o esforço, as soluções improvisadas). A admiração aparece só no focal de quem admira, nunca em fala.
 - **Quando o Peter o impressiona, o Alan fica sério pra não perder** (decidido pelo Pedro, 2026-12-11): para de falar, de analisar em voz alta e de sorrir; usa tudo o que tem (ex.: as duas mãos na Chrisward). Nunca elogia em voz alta; o "elogio" é a seriedade.
+- Apelidos ocasionais de provocação, nunca bullying: o Alan chama o Peter de "nanico"; o Peter chama o Alan de "velhote" (decidido 2026-12-11).
 - **Exceção à anedonia:** o Peter é uma das poucas pessoas com quem o Alan se sente bem de verdade, e até feliz. Com ele, o Alan não performa: o sorriso sai fora de hora, a risada escapa, a provocação é prazer real.
 - Na narração focal do Alan: o contraste entre o vazio com os outros e o bem-estar com o Peter, sem nomear como amizade nem como felicidade. Ele mesmo não entende bem.
 - Vista do Peter: ele nota que o Alan é diferente perto dele, sem tirar conclusão.

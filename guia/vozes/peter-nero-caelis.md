@@ -1,7 +1,7 @@
 ---
 personagem: Peter Nero Caelis
 nota_vault: Personagens/Peter Nero Caelis.md
-canon: 9fd9f20
+canon: 4970bd8
 fases:
   13-anos: validada (conto-piloto)
   15-16-anos: rascunho (só canon, sem conto)
@@ -53,6 +53,7 @@ Expressivo com quem conhece, fechado com quem não conhece. Literal, honesto, me
 - Rivais de verdade: o Peter quer ganhar do Alan, conta as derrotas, provoca de volta. Admira o Alan (técnica, firmeza) e nunca diz; a admiração aparece só no focal dele, às vezes misturada com raiva de não chegar lá (distimia: "não sou suficiente", sem discurso).
 - Quer ser melhor que o Alan **sozinho** (decidido pelo Pedro, 2026-12-11): recusa ajuda e dica do Sam na disputa com o Alan; a vitória só vale se for dele. O Sam respeita e se orgulha.
 - O maior elogio pro Peter é o Alan ficar sério (ex.: usar as duas mãos) contra ele.
+- Apelidos ocasionais de provocação, nunca bullying: o Peter chama o Alan de "velhote"; o Alan chama o Peter de "nanico" (decidido 2026-12-11).
 - O Peter nota que o Alan é diferente perto dele (sorri fora de hora), sem tirar conclusão.
 
 ## Fala (diálogo)
@@ -105,7 +106,8 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 
 ## Com o Sam (fase tulpa)
 - Mistura falar em voz alta e falar só na mente com o Sam (decidido 2026-12-11). O Sam responde sempre na mente (itálico).
-  - Proposta de padrão (a validar em conto): sozinho ou distraído, mais voz alta; com estranhos, tenta ficar só na mente (masking) e às vezes escapa em voz alta, o que faz os outros o verem falando sozinho.
+  - **Na frente de outras pessoas, nunca em voz alta**: só na mente (decidido 2026-12-11). Voz alta com o Sam só quando está sozinho.
+  - **Hiperfoco:** quando o Sam entra no meio do raciocínio, o Peter fica rude, curto e seco ("Não, cala a boca!"). Não é maldade nem rejeição; o Sam sabe disso e não leva pro pessoal (decidido 2026-12-11).
 - **Padrão da relação, vale em toda cena entre os dois** (decidido 2026-12-11):
   - Se provocam como irmãos, nos dois sentidos: o Peter com ironia, o Sam com sarcasmo. O Peter também puxa a implicância, não só rebate.
   - Momentos wholesome frequentes: o Peter agradece o Sam por estar com ele, de quem aprecia não estar enfrentando as coisas sozinho (tema solidão e abandono). Agradecimento simples e sincero, sem discurso.

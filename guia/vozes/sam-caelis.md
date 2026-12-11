@@ -1,7 +1,7 @@
 ---
 personagem: Sam Caelis
 nota_vault: Personagens/Sam Caelis.md
-canon: b4536de
+canon: 4970bd8
 fases:
   tulpa: rascunho (validada em parte no conto-piloto)
   humano: rascunho (só canon, sem conto)
@@ -60,6 +60,7 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
   - Cuidado (regra do vault: o Sam não é o lado mau): o intrusivo é o defeito do Sam, não uma ameaça ou um controle. Nunca usar como twist nem como sinal de que o Sam é perigoso.
 
 ## Fala
+- Quando o Peter está em hiperfoco e o corta seco ("Não, cala a boca!"), o Sam não leva pro pessoal: sabe como o irmão é. Espera, ou solta uma piada curta e sai do caminho (decidido 2026-12-11).
 - Mais solto e mais seguro que o Peter; frase curta e afirmativa, às vezes imperativa ("Amanhã. Hoje você só olha.").
 - Sarcasmo: alvo é quem está na frente, quase sempre o Peter; exagero, pergunta retórica, elogio falso. Nunca humilha de verdade.
 - Coloquial, um pouco mais de gíria que o Peter (ainda sem regionalismo marcado).

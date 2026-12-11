@@ -27,6 +27,9 @@ eixos:
 - Cronista não fala com o leitor (sem "vocês", sem "você").
 - Antecipação do cronista: leve, no máximo uma por conto.
 
+- Não reforçar traços de um personagem pela percepção ou análise de outro. O traço aparece na ação e na fala; o leitor percebe sozinho (decidido 2026-12-11, releitura de "Três golpes").
+- A narração não explica o significado da cena ("foi o melhor elogio", "ficou quente no peito"). Confia na ação.
+
 ## Modo focal
 - 3ª pessoa, passado, um focal por seção.
 - Voz do focal via discurso indireto livre; humor e deboche vêm daqui e do diálogo.
