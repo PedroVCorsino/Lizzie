@@ -50,11 +50,12 @@ Indicadas pelo Pedro (2026-12-11): **a típica menina numa história de meninos.
 | Aerith (FFVII) | Bondade com leveza, sem solenidade; sente que tem algo diferente nela; presença que puxa o grupo; ligação com flores e vida (eco das flores de amendoeira do bastão); provocação doce com os rapazes | O destino trágico como dela (o "sim e não" é da Lucia da Timeline de Ástríðr; ver Spoiler); vendedora de flores; romance com o protagonista |
 
 ### Personalidade: Padmé e Liara (decidido pelo Pedro, 2026-12-11)
-A personalidade da Lucia busca traços de Padmé e Liara, e da Yuna no sacrifício. As referências acima (Annabeth, Sakura, Hermione, Aerith) dão o papel dela no trio; estas duas dão quem ela é.
+A personalidade da Lucia busca traços de Padmé, Liara e Estelle Bright, e da Yuna no sacrifício. As referências acima (Annabeth, Sakura, Hermione, Aerith) dão o papel dela no trio; estas duas dão quem ela é.
 
 | Referência | Pegar | Não pegar |
 | --- | --- | --- |
 | Padmé Amidala (Star Wars) | Jovem com papel público enorme, criada pra dever e política; diplomática, idealista, firme sem gritar; a figura pública (rainha, a "santa") e a pessoa real por trás (eco da dupla face); luta quando precisa; se apaixona por quem tem atração pela escuridão (eco do Alan) | Perder a vontade de viver; morte trágica; gravidez; ser só interesse romântico |
+| Estelle Bright (Trails in the Sky; decidido pelo Pedro, 2026-12-11) | Personalidade que bate bem com a Lucia: energia, calor e extroversão (eco do traço Massimo); honesta e determinada; luta com bastão (eco do jō); enxerga através da fachada educada do parceiro e não larga ele; é a luz que puxa quem flerta com a escuridão. Eco do nome: Bright ↔ BB (Bright Babe) | Moleca comilona e ruim de estudo; irmandade adotiva com o par romântico; arcos e cenas do jogo |
 | Yuna (Final Fantasy X; decidido pelo Pedro, 2026-12-11) | **Não percebe quando está se sacrificando além da conta pelos outros**; papel religioso e dever desde menina, aceito com sorriso; gentileza firme; carrega o peso sem reclamar | Peregrinação pra morrer; revelar a igreja como fraude (não decidir pela Igreja da Chama Púrpura); romance com o protagonista; fase X-2 |
 | Liara T'Soni (Mass Effect) | Gentileza e empatia sinceras; curiosidade genuína pelo mundo e pelas pessoas; poder grande que parece não combinar com a doçura; amadurece de delicada pra firme sem perder a bondade | Timidez travada e fala atropelada da Liara do ME1 (a Lucia é extrovertida); frieza de Shadow Broker; cientista isolada |
 
@@ -63,6 +64,13 @@ A personalidade da Lucia busca traços de Padmé e Liara, e da Yuna no sacrifíc
 - Casa com o canon: não consegue se pôr na frente dos outros; engole calado a pressão mesmo quando faz mal; aceita o santuário da igreja.
 - Na escrita (proposta a validar em conto): ela cede, assume, aguenta e sorri; a narração no focal dela trata o sacrifício como óbvio, sem drama. Quem percebe é quem está de fora (focal do Peter ou do Alan, ou alguém que reage).
 - Par com a condescendência: os dois são pontos cegos. Ela vê os outros como quem precisa de cuidado e não vê que ela mesma precisa.
+
+### Com o Alan: Estelle e Joshua (decidido pelo Pedro, 2026-12-11)
+- Referência da dupla: Estelle Bright e Joshua Bright (Trails in the Sky), com o Joshua como o Alan.
+- Joshua ↔ Alan: calmo, educado, sorriso no lugar certo cobrindo um vazio e um passado/destino escuro que ele esconde (eco da anedonia, da performance e do spoiler Lúcifer).
+- Estelle ↔ Lucia (proposta a validar em conto): percebe que tem algo errado por trás da educação dele antes de qualquer um; insiste, provoca de volta, não deixa ele se fechar; a luz dela é o contrapeso da atração dele pela escuridão.
+- Casa com o canon: amor mútuo não dito; a provocação do Alan tem a Lucia como alvo secundário; Padmé também se apaixona por quem é atraído pela escuridão.
+- Não pegar: os dois serem irmãos adotivos; o Joshua ir embora e ela correr atrás (arco do SC); a declaração dela (o amor deles continua não dito até o Pedro decidir).
 
 ### Maturidade (decidido pelo Pedro, 2026-12-11)
 - No início da história oficial: Lucia 17, Alan 15, Peter 13. Ela é a mais velha do trio e mais madura que os dois.
@@ -121,7 +129,7 @@ Proposta a validar em conto:
 | Público, igreja, crentes, pai | A santa: serena, perfeita, diz sim |
 | Estranhos fora do papel (ex.: o Nero aos 13) | A real escapa: curiosa, empolgada, faz pergunta demais |
 | Peter | Em aberto: o "Nero" do passado é o Peter; ela não sabe (aos 17 o Peter é outro, mais novo que o Nero) |
-| Alan | Amor não dito; alvo da provocação dele |
+| Alan | Amor não dito; alvo da provocação dele. Dinâmica Estelle/Joshua (ver seção) |
 | Mike | Irmã mais velha que ele finge não gostar |
 | Max | Discípula: Roshi/Miyagi na base, depois treino entre dois divinos |
 | Mary | Detesta (opostos; a vê como vilã) |
@@ -154,7 +162,7 @@ Proposta a validar em conto:
 - Algum trecho revela o spoiler (Lucy, Nero = Peter, Timeline de Ástríðr)?
 
 ## Em aberto (Pedro decide)
-- Validar colunas "Pegar/Não pegar" das referências (Annabeth, Sakura, Hermione, Aerith, Padmé, Liara, Yuna).
+- Validar colunas "Pegar/Não pegar" das referências (Annabeth, Sakura, Hermione, Aerith, Padmé, Liara, Yuna, Estelle).
 - Fala: registro, regionalismo, marcadores.
 - Humor: tipo, alvo, tom.
 - Como ela trata o Peter de 13–15 anos (sem saber que ele é o Nero).
