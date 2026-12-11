@@ -18,10 +18,10 @@ fontes:
     - guia/vozes/sam-caelis.md
   chats:
     - Versão mais recente do repo (redesenho da Sickleblade, 2026-12-08)
-canon: b4536de
+canon: cd4fe96
 guia: narrativa v0
 status: rascunho
-palavras: 1525
+palavras: 1584
 ---
 
 Muito antes de existir um sótão para guardá-la, a lâmina foi feita para não precisar de lugar nenhum. Um marinheiro de Thalassia a desenhou para andar presa ao corpo e fazer sozinha o serviço de tudo o que um homem carrega num barco: faca, facão, gancho, podão. Ela cortou cabo, limpou peixe, ajudou a subir costado e, quando foi preciso, cortou outras coisas. Depois o marinheiro morreu, como morrem os marinheiros, e a lâmina continuou, como continuam as boas ferramentas.
@@ -40,7 +40,7 @@ Cecilie e Diane saíram às duas da tarde. Peter sabia a hora exata porque tinha
 
 — Tá. Só confirmando qual parte era o respeito.
 
-A Cecilie riu da porta. A Diane não. Ela bagunçou o cabelo dele do jeito que ele odiava e que ela sabia que ele odiava, prometeu trazer alguma coisa bonita da caverna, e as duas foram.
+A Cecilie riu da porta. A Diane não. Ela levantou a mão como quem ia bagunçar o cabelo dele, lembrou, e em vez disso apontou pra ele da porta, o dedo dizendo *fica*. Prometeu trazer alguma coisa bonita da caverna, e as duas foram.
 
 A porta fechou. Os passos sumiram na rua.
 
@@ -72,7 +72,7 @@ Espada custava dinheiro. Peter não tinha dinheiro. O pai tinha, ou devia ter. D
 
 *Agora sim.*
 
-— Que bom que você aprova. Eu tava preocupado.
+— Eu ia subir de qualquer jeito. Você só falou primeiro.
 
 A escada do sótão rangia no quarto degrau e no sétimo. Peter pisou no quarto, lembrou, e pulou o sétimo com um cuidado que não serviu pra nada, porque não tinha ninguém em casa pra ouvir.
 
@@ -156,13 +156,15 @@ Peter olhou pra viga, depois pro toco quebrado do gancho, depois pro chão, que 
 
 *Ela tava num baú, debaixo de uma lona. Ninguém sente falta de coisa debaixo de lona.*
 
-— Isso não é verdade. A gente não sabe se ele sente falta.
+— Isso não é verdade. A gente não sabe se ele sente falta. — Peter passou o dedo pelo sinal na haste. — Vou perguntar pra ele quando ele voltar. Até lá eu cuido dela.
 
-*Então pergunta pra ele quando ele voltar. E até ele voltar, cuida dela melhor do que o baú cuidou.*
+*Ele vai dizer sim.*
 
-Era um argumento melhor. Peter pensou nele o tempo que ele merecia e decidiu que aceitava.
+— Você não sabe disso.
 
-— Beleza.
+*Sei que você vai cuidar melhor do que o baú cuidou.*
+
+Isso Peter não discutiu.
 
 Embrulhou a lâmina de novo no pano encerado, com mais cuidado do que tinha desembrulhado, e desceu. Pisou no quarto degrau. Pulou o sétimo.
 
@@ -174,21 +176,27 @@ Na bancada do pai, deixou a lâmina deitada sob a lâmpada e ficou olhando. A pe
 
 *Amanhã*, disse o Sam. *Hoje você só olha.*
 
-— Por quê?
+— Não. Hoje eu limpo. — Peter já estava enchendo a bacia. — Água e sabão. Só isso.
 
-*Porque você vai querer lixar tudo, e eu não vou deixar.*
+*Você vai querer lixar.*
 
-Peter não perguntou por que o Sam não ia deixar. Achou que o irmão sabia exatamente o que estava fazendo.
+— Vou. Amanhã. Hoje eu limpo.
+
+*Teimoso.*
+
+— Aprendi com alguém.
+
+Ele lavou a lâmina devagar, a espuma ficando cinza e depois limpa, a pátina escura aparecendo sem o pó por cima. O Sam resmungou mais uma vez e depois ficou quieto, só ali, do jeito que ele ficava quando tinha perdido a discussão e não se importava tanto.
 
 — Valeu, Sam.
 
-*Pelo quê?*
+*Por eu ter perdido?*
 
 — Por tá aqui. Sério.
 
 O Sam demorou um pouco pra responder, o que era raro.
 
-*Amanhã quem lixa é você. Eu fico do lado. Vai no seu ritmo, e se escorregar eu seguro. Sempre seguro.*
+*Amanhã a gente lixa. Você vai no seu ritmo, e se escorregar eu seguro. Sempre seguro.*
 
 Peter ficou mais um tempo olhando a lâmina sob a lâmpada. Pela primeira vez naquela tarde, não estava irritado.
 
@@ -203,6 +211,8 @@ Detalhes de cena (nenhum afeta o vault):
 - A Cecilie ri da piada do Peter; a Diane bagunça o cabelo dele e promete trazer algo bonito da caverna.
 - Conteúdo dos dois pensamentos intrusivos do Sam: um machista leve e protetor (deixar duas minas irem sozinhas é perigoso) e um de risco (pendurar no gancho quebrado). Os dois recusados.
 - Dois momentos de agradecimento do Peter (no sótão e na bancada) e a resposta do Sam no padrão "vai que eu seguro".
+- A Diane quase bagunça o cabelo do Peter, lembra que ele não gosta, e aponta pra ele em vez disso.
+- O Peter limpa a lâmina com água e sabão no mesmo dia, contra a sugestão do Sam (o vault diz que ele limpa só com água e sabão, sem dizer quando).
 - Fecho focal ecoando o "estava bastante irritado" do cronista.
 
 ## Em aberto contornado

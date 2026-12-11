@@ -1,7 +1,7 @@
 ---
 personagem: Peter Nero Caelis
 nota_vault: Personagens/Peter Nero Caelis.md
-canon: 5b4b3f0
+canon: cd4fe96
 fases:
   13-anos: validada (conto-piloto)
   15-16-anos: rascunho (só canon, sem conto)
@@ -33,6 +33,9 @@ Expressivo com quem conhece, fechado com quem não conhece. Literal, honesto, me
 - Ordem e método aparecem como ação (abrir caixa por caixa, da esquerda pra direita), nunca como explicação.
 - Emoção forte: depende de quem está na cena (ver "Expressão por público"). Com estranhos, nomear que existe e que ele não mostra. Com quem é próximo, ele mostra: se empolga, brinca, reclama, abraça, fica bravo em voz alta. Nunca lágrimas fáceis.
 - Autocrítica: aparece como constatação seca sobre si mesmo, curta. Nunca monólogo de autopiedade.
+
+## Contato físico
+- Não gosta de contato físico sem motivo (decidido 2026-12-11). A família sabe e respeita (ex.: a Diane não bagunça o cabelo dele). Contato com motivo (ajuda, treino, consolo pedido) é outra coisa.
 
 ## Expressão por público
 | Quem está na cena | Como o Peter é |
@@ -102,6 +105,7 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
   - O Sam responde reforçando que está ali pra qualquer coisa, como um pai ensinando o filho a andar de bicicleta sem rodinhas: deixa o Peter ir, garante que segura se cair.
   - Fase tulpa: o Sam não divide os olhos com o Peter; é como se estivesse assistindo o Peter do subconsciente. O Peter reconhece quando o Sam muda pro tom sério ("voz do abrigo").
 - Irritação e confiança ao mesmo tempo: o Sam é irritante e geralmente funciona.
+- **Não é submisso nem busca aprovação** (decidido 2026-12-11): o Peter decide por conta própria, inclusive contra o Sam. Ouve, pesa e às vezes faz diferente. Se sente bem de ter o Sam com ele mesmo quando faz algo que o Sam não concorda. Nunca escrever o Peter pedindo permissão ou validação ao Sam.
 
 ## Variação por fase
 - **13 anos (com as irmãs):** validada no piloto. Mais ingênuo nas fantasias (pai pirata, mapa com X), sabe que são fantasias mas não abre mão delas.
@@ -116,6 +120,8 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 - Peter genial ou talentoso por natureza.
 - Sarcasmo mordaz na boca do Peter (é do Sam).
 - Peter mentindo.
+- Peter buscando aprovação ou obedecendo o Sam por padrão.
+- Gente próxima encostando no Peter sem motivo como gesto de carinho casual.
 
 ## Checagens do revisor
 - Alguma frase do Peter é imprecisa ou mente? (não deveria)
