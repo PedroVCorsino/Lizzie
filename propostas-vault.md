@@ -6,9 +6,9 @@ Liberdades tomadas nos contos e aprovadas pelo Pedro na releitura, esperando vir
 
 | Conto | Proposta | Nota do vault afetada | Status |
 | --- | --- | --- | --- |
-| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | Cecilie e Diane saem juntas pras investigações; a Diane é quem recusa levar o Peter | Personagens/Peter Nero Caelis.md (Com as irmãs) | aprovada, aguardando registro |
-| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | A lâmina estava embrulhada em pano encerado, no fundo do último baú do sótão, debaixo de uma lona | Artefatos/Sickleblade.md (Como o Peter encontra a lâmina) | aprovada, aguardando registro |
-| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | Entre as coisas do Dom no sótão: cacos de cerâmica thalassiana com φ, cartas, mapas de rota, remo, redes, âncora pequena | Personagens/Dominic Caelis.md (Notas) | aprovada, aguardando registro |
-| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | Aos 13 anos o Peter não reconhece o φ de Thalassia | Personagens/Peter Nero Caelis.md | aprovada, aguardando registro |
-| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | O Peter decide pedir ao Dom, quando ele voltar, pra ficar com a lâmina | Artefatos/Sickleblade.md / Personagens/Dominic Caelis.md | aprovada, aguardando registro |
-| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | O Sam tem uma "voz do abrigo": muda de tom quando para de brincar | Personagens/Sam Caelis.md | aprovada, aguardando registro |
+| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | Cecilie e Diane saem juntas pras investigações; a Diane é quem recusa levar o Peter | Personagens/Peter Nero Caelis.md (Com as irmãs) | registrada no vault (`3bc62ac`) |
+| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | A lâmina estava embrulhada em pano encerado, no fundo do último baú do sótão, debaixo de uma lona | Artefatos/Sickleblade.md (Como o Peter encontra a lâmina) | registrada no vault (`3bc62ac`) |
+| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | Entre as coisas do Dom no sótão: cacos de cerâmica thalassiana com φ, cartas, mapas de rota, remo, redes, âncora pequena | Personagens/Dominic Caelis.md (Notas) | registrada no vault (`3bc62ac`) |
+| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | Aos 13 anos o Peter não reconhece o φ de Thalassia | Personagens/Peter Nero Caelis.md | registrada no vault (`3bc62ac`) |
+| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | O Peter decide pedir ao Dom, quando ele voltar, pra ficar com a lâmina | Artefatos/Sickleblade.md / Personagens/Dominic Caelis.md | registrada no vault (`3bc62ac`) |
+| `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | O Sam tem uma "voz do abrigo": muda de tom quando para de brincar | Personagens/Sam Caelis.md | registrada no vault (`3bc62ac`) |
