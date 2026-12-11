@@ -23,6 +23,7 @@ eixos:
 - Cronista é de fora do mundo da Cosmogonia.
 - Diálogo com travessão (padrão literário pt-BR).
 - Fala mental do Sam (fase tulpa) em itálico, sem travessão.
+- Peter falando com o Sam: em voz alta = travessão; só na mente = itálico com atribuição explícita ("pensou") quando puder confundir com a fala do Sam. Provisório, a validar no conto.
 - Cronista não fala com o leitor (sem "vocês", sem "você").
 - Antecipação do cronista: leve, no máximo uma por conto.
 

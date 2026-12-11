@@ -94,7 +94,8 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 - Chooser One aparece em escolhas pequenas e explícitas, nunca anunciadas como tema.
 
 ## Com o Sam (fase tulpa)
-- Discute em voz alta com o Sam mesmo sozinho; o Sam responde em itálico.
+- Mistura falar em voz alta e falar só na mente com o Sam (decidido 2026-12-11). O Sam responde sempre na mente (itálico).
+  - Proposta de padrão (a validar em conto): sozinho ou distraído, mais voz alta; com estranhos, tenta ficar só na mente (masking) e às vezes escapa em voz alta, o que faz os outros o verem falando sozinho.
 - O Sam provoca, o Peter rebate com literalidade. O Peter reconhece quando o Sam muda pro tom sério ("voz do abrigo").
 - Irritação e confiança ao mesmo tempo: o Sam é irritante e geralmente funciona.
 
@@ -123,5 +124,4 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 
 ## Em aberto (Pedro decide)
 - Como a voz muda aos 15–16 e aos 20+.
-- Se o Peter fala sozinho em voz alta também na frente dos outros (o que os outros veem quando ele fala com o Sam).
 - Como o masking aparece em cena pública (contraste com cenas sozinho).

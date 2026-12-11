@@ -1,6 +1,7 @@
 ---
 titulo: A coisa no sótão
 era: 4
+versao: 2
 personagens: [Peter Nero Caelis, Sam Caelis, Diane Caelis, Cecilie Caelis, Dominic Caelis]
 artefatos: [Sickleblade]
 locais: [casa dos Caelis]
@@ -11,12 +12,16 @@ fontes:
     - Personagens/Sam Caelis.md
     - Personagens/Dominic Caelis.md
     - Personagens/Diane Caelis.md
+  guia:
+    - guia/narrativa.md
+    - guia/vozes/peter-nero-caelis.md
+    - guia/vozes/sam-caelis.md
   chats:
     - Versão mais recente do repo (redesenho da Sickleblade, 2026-12-08)
-canon: df3f85a
+canon: b3abaf2
 guia: narrativa v0
-status: relido
-palavras: 1199
+status: rascunho
+palavras: 1426
 ---
 
 Muito antes de existir um sótão para guardá-la, a lâmina foi feita para não precisar de lugar nenhum. Um marinheiro de Thalassia a desenhou para andar presa ao corpo e fazer sozinha o serviço de tudo o que um homem carrega num barco: faca, facão, gancho, podão. Ela cortou cabo, limpou peixe, ajudou a subir costado e, quando foi preciso, cortou outras coisas. Depois o marinheiro morreu, como morrem os marinheiros, e a lâmina continuou, como continuam as boas ferramentas.
@@ -27,15 +32,27 @@ Ficou ali muito tempo, embrulhada, esperando alguém que precisasse dela. Esse a
 
 ---
 
-Cecilie e Diane saíram às duas da tarde. Peter sabia a hora exata porque tinha ficado olhando o relógio da cozinha enquanto a Diane explicava, pela terceira vez, que a caverna era perigosa, que as criaturas eram perigosas e que ele, com todo o respeito, também era um perigo, principalmente para si mesmo.
+Cecilie e Diane saíram às duas da tarde. Peter sabia a hora exata porque tinha ficado olhando o relógio da cozinha enquanto a Diane explicava, pela terceira vez, que a caverna era perigosa, que as criaturas eram perigosas e que ele, com todo o respeito, também era um perigo, principalmente pra si mesmo.
 
-Ela disse "com todo o respeito". Peter registrou. Era o tipo de frase que as pessoas usavam quando o respeito não era a parte principal.
+— Com todo o respeito — repetiu Peter.
+
+— É.
+
+— Tá. Só confirmando qual parte era o respeito.
+
+A Cecilie riu da porta. A Diane não. Ela bagunçou o cabelo dele do jeito que ele odiava e que ela sabia que ele odiava, disse que trazia alguma coisa bonita da caverna pra ele, e as duas foram.
 
 A porta fechou. Os passos sumiram na rua.
 
-*Pronto*, disse o Sam. *Agora a gente faz o que eu falei.*
+*Caverna não é lugar pra menina*, veio, sem ninguém chamar.
 
-— Você falou um monte de coisa — disse Peter, em voz alta, para a cozinha vazia.
+Peter fez uma careta pra cozinha vazia.
+
+— Elas são bruxas, Sam. Se der ruim, são elas que vão me tirar da caverna.
+
+*Eu sei. Esquece. Foi mal.* Uma pausa curta, e depois o tom de sempre: *Mas agora a gente faz o que eu falei, né, irmãozinho?*
+
+— Você falou um monte de coisa.
 
 *Eu falei uma coisa só, várias vezes. Você é que não ouviu.*
 
@@ -49,41 +66,61 @@ O Sam não respondeu, o que queria dizer que ele já tinha pensado nisso e estav
 
 Espada custava dinheiro. Peter não tinha dinheiro. O pai tinha, ou devia ter. Dominic Caelis passava meses no mar e voltava com o casaco cheirando a sal e histórias que nunca contava inteiras. Corsário, ele dizia, quando alguém perguntava. Peter conhecia a palavra e sabia que não era a mesma coisa que pirata, mas uma parte dele, a parte que ainda achava que mapa tinha X, se recusava a aceitar a diferença.
 
-Pirata tem tesouro. E tesouro, se existisse, estaria no sótão.
+— Pirata tem tesouro — disse ele, já levantando.
 
-A escada do sótão rangia no quarto degrau e no sétimo. Peter pisou no quarto, lembrou, e pulou o sétimo com um cuidado que não serviu para nada, porque não havia ninguém em casa para ouvir.
+*Agora sim.*
 
-Lá em cima, o calor ficava preso nas telhas. A luz entrava por uma janela pequena e mostrava a poeira boiando devagar, como se vivesse em outra velocidade. Havia caixas, baús, um remo rachado, redes velhas enroladas feito bicho morto e uma âncora pequena que não seguraria nada maior que uma banheira.
+A escada do sótão rangia no quarto degrau e no sétimo. Peter pisou no quarto, lembrou, e pulou o sétimo com um cuidado que não serviu pra nada, porque não tinha ninguém em casa pra ouvir.
+
+*Muito furtivo. O ninja da casa vazia.*
+
+*Cala a boca*, pensou Peter, e subiu o resto.
+
+Lá em cima, o calor ficava preso nas telhas. A luz entrava por uma janela pequena e mostrava a poeira boiando devagar, como se vivesse em outra velocidade. Tinha caixas, baús, um remo rachado, redes velhas enroladas feito bicho morto e uma âncora pequena que não seguraria nada maior que uma banheira.
 
 *Tesouro*, disse o Sam.
 
 — Ainda não.
 
-Ele abriu tudo com método: da esquerda para a direita, de cima para baixo, fechando cada caixa antes de abrir a próxima. O Sam reclamou da lentidão duas vezes e depois desistiu, porque conhecia o Peter o bastante para saber que o método não estava em negociação.
+Ele abriu tudo com método: da esquerda pra direita, de cima pra baixo, fechando cada caixa antes de abrir a próxima. O Sam reclamou da lentidão duas vezes e depois desistiu, porque conhecia o Peter o bastante pra saber que o método não estava em negociação.
 
-Não havia dinheiro. Havia cartas amarradas com barbante, que Peter não leu, porque não eram dele. Havia mapas, sim, mas de rota, não de tesouro, cheios de números a lápis. Havia cacos de cerâmica com ondas pintadas e um sinal que ele não conhecia, repetido em quase tudo: um círculo cortado por um risco.
+*Você vai achar o tesouro em ordem alfabética, Pete.*
 
-No fundo do último baú, debaixo de uma lona dobrada, havia uma coisa comprida enrolada num pano encerado.
+— Se tiver tesouro, ele vai estar no mesmo lugar daqui a cinco minutos.
+
+Não tinha dinheiro. Tinha cartas amarradas com barbante, que Peter não leu, porque não eram dele. Tinha mapas, sim, mas de rota, não de tesouro, cheios de números a lápis.
+
+— Olha isso. Mapa de verdade e nenhum X. Que tipo de pirata é esse.
+
+*Do tipo que paga imposto.*
+
+Tinha cacos de cerâmica com ondas pintadas e um sinal que ele não conhecia, repetido em quase tudo: um círculo cortado por um risco.
+
+No fundo do último baú, debaixo de uma lona dobrada, tinha uma coisa comprida enrolada num pano encerado.
 
 Peter desembrulhou devagar.
 
-Primeiro achou que fosse ferro velho. O metal era escuro, quase preto, com um reflexo azulado quando a luz da janela batia de lado. Tinha uns cinquenta centímetros de lâmina curva, de um gume só, e perto da ponta, no dorso, nascia um gancho em C, como se alguém tivesse começado uma foice e mudado de ideia no meio. A ponta do gancho estava quebrada, um toco irregular. Não tinha cabo. Onde devia haver cabo, havia uma haste de metal nua, ovalada, cheia de sulcos, e no fim dela uma argola do tamanho de um dedo.
+Primeiro achou que fosse ferro velho. O metal era escuro, quase preto, com um reflexo azulado quando a luz da janela batia de lado. Tinha uns cinquenta centímetros de lâmina curva, de um gume só, e perto da ponta, no dorso, nascia um gancho em C, como se alguém tivesse começado uma foice e mudado de ideia no meio. A ponta do gancho estava quebrada, um toco irregular. Não tinha cabo. Onde devia haver cabo, tinha uma haste de metal nua, ovalada, cheia de sulcos, e no fim dela uma argola do tamanho de um dedo.
 
 Na haste, o mesmo sinal dos cacos: o círculo cortado pelo risco.
 
-*Isso*, disse o Sam, e a voz dele mudou.
+— Sam. — A voz saiu mais alta do que ele queria. — Sam, olha isso. Olha isso.
 
-Peter conhecia aquela mudança. Era a voz que o Sam usava no abrigo, quando parava de brincar.
+*Tô olhando. A gente divide os olhos, lembra?*
 
-— É uma espada?
+— É uma espada. Né? É uma espada.
 
 *É melhor que uma espada.*
 
-— Isso não quer dizer nada.
+— Isso não quer dizer nada. Fala direito.
 
-*Quer dizer que dá pra cortar, puxar, enganchar e subir em coisa com ela. Olha o gancho. Olha onde ele tá. Isso não é enfeite.*
+O Sam ficou quieto meio segundo, e quando voltou a voz tinha mudado. Peter conhecia aquela mudança. Era a voz que o Sam usava no abrigo, quando parava de brincar.
 
-Peter olhou. O gume estava cego, mordido em vários pontos, como se tivesse batido em coisa dura muitas vezes. A parte de dentro do gancho tinha uma curva que parecia ter sido afiada um dia. Quando ele segurou pela haste, o peso puxou para a frente, mas menos do que ele esperava. A mão fechou em volta do metal e sobrou espaço: a haste era fina demais para empunhar.
+*Quer dizer que dá pra cortar, puxar, enganchar e subir em coisa com ela. Olha o gancho. Olha onde ele tá. Isso não é enfeite. Alguém pensou muito nisso.*
+
+Peter olhou. O gume estava cego, mordido em vários pontos, como se tivesse batido em coisa dura muitas vezes. A parte de dentro do gancho tinha uma curva que parecia ter sido afiada um dia. Quando ele segurou pela haste, o peso puxou pra frente, mas menos do que ele esperava. A mão fechou em volta do metal e sobrou espaço: a haste era fina demais pra empunhar.
+
+Ele riu. Não conseguiu evitar e também não tentou. Era uma risada meio boba, de quem achou exatamente a coisa que não sabia que estava procurando.
 
 — Não tem cabo.
 
@@ -93,21 +130,37 @@ Peter olhou. O gume estava cego, mordido em vários pontos, como se tivesse bati
 
 *A gente não sabia fazer um monte de coisa.*
 
-Era um argumento ruim. Peter não disse isso. Ficou olhando a lâmina no colo, o reflexo azul indo e voltando conforme ele respirava, e sentiu uma coisa que não sabia nomear, grande demais para o tamanho do sótão. Não mostrou. Ninguém estava vendo, e mesmo assim ele não mostrou.
+— Esse argumento é ruim e você sabe.
 
-— Ela é do pai.
+*É ruim. Mas você tá sorrindo.*
+
+Ele estava. Ficou olhando a lâmina no colo, o reflexo azul indo e voltando conforme ele respirava, com uma coisa no peito grande demais pro tamanho do sótão. Não tentou esconder. Era só o Sam ali.
+
+*Testa o gancho na viga*, veio, rápido, sem ninguém chamar. *Pendura nele. Vê se aguenta.*
+
+Peter olhou pra viga, depois pro toco quebrado do gancho, depois pro chão, que ficava bem longe pra quem caísse de costas.
+
+— Não.
+
+*Não. Tá certo. Ignora.*
+
+— Ela é do pai — disse Peter, depois de um tempo.
 
 *Ela tava num baú, debaixo de uma lona. Ninguém sente falta de coisa debaixo de lona.*
 
 — Isso não é verdade. A gente não sabe se ele sente falta.
 
-O Sam ficou quieto um tempo. Depois disse, noutro tom:
-
 *Então pergunta pra ele quando ele voltar. E até ele voltar, cuida dela melhor do que o baú cuidou.*
 
 Era um argumento melhor. Peter pensou nele o tempo que ele merecia e decidiu que aceitava.
 
+— Beleza.
+
 Embrulhou a lâmina de novo no pano encerado, com mais cuidado do que tinha desembrulhado, e desceu. Pisou no quarto degrau. Pulou o sétimo.
+
+*De novo, ninja.*
+
+— É costume, Sam. Costume não precisa fazer sentido.
 
 Na bancada do pai, deixou a lâmina deitada sob a lâmpada e ficou olhando. A pedra de amolar estava ali. A lixa d'água estava ali. O cinto velho do pai, rachado, que ninguém usava mais, também.
 
@@ -124,19 +177,17 @@ Peter não perguntou por que o Sam não ia deixar. Pela primeira vez naquela tar
 Ninguém naquela casa conhecia o nome que a lâmina tinha recebido no mar. O garoto ia dar a ela outro, e ela ia atender por ele sem reclamar, como atendem as boas ferramentas. Não ia durar para sempre. Mas ia durar o bastante.
 
 ## Liberdades tomadas
-> Revisão do Pedro (2026-12-11): todas as liberdades com impacto no canon aprovadas como proposta pro vault (ver `propostas-vault.md`). Detalhes de cenário (escada, bancada) ficam só no conto.
+> Da versão 1, já aprovadas e registradas no vault: Cecilie e Diane saindo juntas e a Diane recusando; pano encerado no último baú; itens do sótão; Peter não reconhece o φ; Peter decide pedir ao Dom; "voz do abrigo" do Sam.
 
-- Cecilie e Diane saem juntas pra investigação, às duas da tarde; Diane é quem recusa levar o Peter — o vault diz "as irmãs", sem nomear quem saiu — afeta `Personagens/Peter Nero Caelis.md` (seção "Com as irmãs").
-- Lâmina embrulhada em pano encerado, no fundo do último baú, sob uma lona — o vault diz só "nas tralhas do Dom, no sótão" — `Artefatos/Sickleblade.md`.
-- Sótão com cacos de cerâmica marcados com φ, cartas, mapas de rota, remo, redes, âncora pequena — o Dom coleciona relíquias thalassianas, mas os itens são invenção — `Personagens/Dominic Caelis.md`.
-- Peter não reconhece o φ — sem canon sobre o que ele sabe de Thalassia aos 13 — `Personagens/Peter Nero Caelis.md`.
-- Peter decide perguntar ao Dom se pode ficar com a lâmina quando ele voltar — implica uma conversa futura com o Dom — `Artefatos/Sickleblade.md` / `Personagens/Dominic Caelis.md`.
-- Escada do sótão rangendo no quarto e no sétimo degrau; bancada do pai com lâmpada — detalhe de cenário.
-- Sam usa "a voz do abrigo" quando fica sério — liga ao arco do abrigo sem revelar nada — `Personagens/Sam Caelis.md`.
+Novas na versão 2:
+- A Cecilie ri da piada do Peter; a Diane bagunça o cabelo dele, gesto que ele odeia, e promete trazer algo bonito da caverna. Detalhe de cena.
+- Conteúdo dos dois pensamentos intrusivos do Sam: um machista (caverna não é lugar pra menina) e um de risco (pendurar no gancho quebrado). Os dois recusados. Detalhe de cena.
+- O Sam diz "a gente divide os olhos": na fase tulpa, o Sam vê o que o Peter vê mesmo sem estar no controle. Afeta `Personagens/Sam Caelis.md`.
 
 ## Em aberto contornado
 - Momento do nome "Sickleblade" — a lâmina não é nomeada; o cronista só diz que o garoto ia dar outro nome.
 - Se a Caelisblade estava junto — não aparece no sótão.
-- Como o avô achou a lâmina — o cronista fala de "mãos que não sabiam o que tinham", sem dizer quais.
-- Nome Polýtropos — o cronista diz que ninguém na casa conhecia o nome original, sem revelar qual.
-- O loop dos fragmentos — o cronista diz que ela não dura pra sempre, sem dizer como nem por quê.
+- Como o avô achou a lâmina — o cronista fala de "mãos que não sabiam o que tinham".
+- Nome Polýtropos — o cronista diz que ninguém na casa conhecia o nome original.
+- O loop dos fragmentos — o cronista diz que ela não dura pra sempre, sem dizer como.
+- Se o Sam sabe que é tulpa — "a gente divide os olhos" não responde isso.
