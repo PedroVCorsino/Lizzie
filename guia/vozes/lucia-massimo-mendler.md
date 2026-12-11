@@ -71,6 +71,7 @@ A personalidade da Lucia busca traços de Padmé, Liara, Estelle Bright e Son Go
 - Joshua ↔ Alan: calmo, educado, sorriso no lugar certo cobrindo um vazio e um passado/destino escuro que ele esconde (eco da anedonia, da performance e do spoiler Lúcifer).
 - Estelle ↔ Lucia (proposta a validar em conto): percebe que tem algo errado por trás da educação dele antes de qualquer um; insiste, provoca de volta, não deixa ele se fechar; a luz dela é o contrapeso da atração dele pela escuridão.
 - Casa com o canon: amor mútuo não dito; a provocação do Alan tem a Lucia como alvo secundário; Padmé também se apaixona por quem é atraído pela escuridão.
+- **Vergonha com o Alan** (decidido pelo Pedro, 2026-12-11): ela ainda é uma menina. Quando o Alan repara nela (o quanto come, o jeito, o que faz), ela fica envergonhada. A pose de mais velha e condescendente racha só com ele.
 - Não pegar: os dois serem irmãos adotivos; o Joshua ir embora e ela correr atrás (arco do SC); a declaração dela (o amor deles continua não dito até o Pedro decidir).
 
 ### Maturidade (decidido pelo Pedro, 2026-12-11)
@@ -156,6 +157,7 @@ Energia e exagero de seriado (Estelle, Goku, seriado Disney) misturados com a co
 ## Come muito (decidido pelo Pedro, 2026-12-11; ref. Goku)
 - Come muito, como o Goku. Em cena: prato cheio, repete, come no meio da conversa, se empolga com comida nova (casa com a curiosidade e a arrancada).
 - Contraste com a imagem de santa: em público come pouco e com modos; no modo solto, a fome aparece.
+- **Alan reparando a deixa envergonhada** (decidido pelo Pedro, 2026-12-11): ela ainda é uma menina. Se o Alan nota quanto ela come, ela fica sem graça; com o Peter ou com a família, não liga.
 - Motivo (corpo de proto-anjo, outra coisa ou nenhum): em aberto. Não explicar na narração.
 - Eco a não explicar: a Lucy (semi clone dela) também come muito sem engordar.
 
@@ -167,7 +169,7 @@ Proposta a validar em conto:
 | Público, igreja, crentes, pai | A santa: serena, perfeita, diz sim |
 | Estranhos | Educada, gentil, distância de protocolo. No primeiro sinal de liberdade, arrancada pro modo solto (aos 13 com o Nero: curiosa, empolgada, faz pergunta demais) |
 | Peter | Em aberto: o "Nero" do passado é o Peter; ela não sabe (aos 17 o Peter é outro, mais novo que o Nero) |
-| Alan | Amor não dito; alvo da provocação dele. Dinâmica Estelle/Joshua (ver seção) |
+| Alan | Amor não dito; alvo da provocação dele; fica envergonhada quando ele repara nela. Dinâmica Estelle/Joshua (ver seção) |
 | Mike | Irmã mais velha que ele finge não gostar |
 | Max | Discípula: Roshi/Miyagi na base, depois treino entre dois divinos |
 | Mary | Detesta (opostos; a vê como vilã) |

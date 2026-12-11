@@ -158,6 +158,7 @@ Proposta a validar em conto:
 - Ela é alvo secundário da provocação dele; ela provoca de volta e não deixa ele se fechar (proposta).
 - A luz dela é contrapeso da atração dele pela escuridão. Nunca nomear isso na narração nem ligar ao spoiler.
 - A Lucia é dois anos mais velha (17 × 15 no início) e condescendente; isso irrita o Alan e alimenta a provocação (ver ficha da Lucia).
+- Quando o Alan repara nela (ex.: o quanto ela come), ela fica envergonhada: a pose de mais velha racha só com ele (decidido pelo Pedro, 2026-12-11).
 - Não pegar: irmãos adotivos; o Joshua ir embora e ela correr atrás; declaração de amor (segue não dito até o Pedro decidir).
 
 ## Com o Chris
