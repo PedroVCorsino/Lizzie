@@ -45,7 +45,7 @@ Indicadas pelo Pedro (2026-12-11; Geralt acrescentado no mesmo dia). Pegar traç
 | Vegeta (Dragon Ball Z) | Orgulho de príncipe; rivalidade obsessiva com um "igual" que ele acha que deveria superar (o Peter); se define por ser o mais forte; respeito relutante que vira amizade | Crueldade, massacre, gritos e bordões; desprezo por fracos (o código de honra de Borealis não deixa) |
 | Sasuke (Naruto clássico, não Shippuden) | Prodígio frio e competitivo; provoca o rival pra ganhar; atração por poder quando o normal não basta; família e herança como peso | Vingança como motor; deserção e traição; arco do Shippuden |
 | Riku (Kingdom Hearts) | Melhor amigo e rival do protagonista; corrida pra ver quem é melhor; atração pela escuridão e consciência dela; protetor de quem ama | Ser possuído; redenção como arco central |
-| Geralt de Rívia (The Witcher 3) | Caçador de monstros por linhagem e ofício (eco dos Gwargbeist e do instinto mnemônico: o corpo mudado pelo que enfrenta); postura contida, calma diante do perigo; visto como "sem emoção" pelos outros (no Geralt é falso; no Alan a fachada é a oposta, ele mostra o que não sente); figura de mentor e quase pai de uma menina com poder de sangue que ele treina (eco direto da Lizzie, como a Ciri); código pessoal acima da política; desconforto com trono e intriga | Fala monossilábica e grunhidos (a fala do Alan é antiquada e meio poética); romances e conquistas; aparência e bordões |
+| Geralt de Rívia (The Witcher 3) | Caçador de monstros por linhagem e ofício (eco dos Gwargbeist e do instinto mnemônico: o corpo mudado pelo que enfrenta); postura contida, calma diante do perigo; visto como "sem emoção" pelos outros (no Geralt é falso; no Alan a fachada é a oposta, ele mostra o que não sente); figura de mentor e quase pai de uma menina com poder de sangue que ele treina (eco direto da Lizzie, como a Ciri); código pessoal acima da política; desconforto com trono e intriga; **fala sozinho analisando as coisas** (decidido pelo Pedro, 2026-12-11; ver "Fala sozinho") | Fala monossilábica e grunhidos (a fala do Alan é antiquada e meio poética); romances e conquistas; aparência e bordões |
 
 ### Como isso se encaixa
 - Allen Walker dá a superfície (educação, sorriso no lugar certo). Vegeta e Sasuke dão o que aparece quando a superfície racha (orgulho e disputa). Riku dá a amizade com o Peter e a escuridão que ele conhece. Geralt dá o caçador e o mentor da fase adulta: a postura no combate e a relação com a Lizzie (Geralt/Ciri).
@@ -73,6 +73,13 @@ Marcadores (proposta a validar em conto):
 - Às vezes meio poeta: imagem ou metáfora no meio de uma frase comum, dita com naturalidade ("O mar está de mau humor hoje"). Ele não percebe que soa bonito.
 - Sem mesóclise e sem "vós": antiquado, não arcaico de teatro.
 - Os outros notam. Pode virar munição de provocação entre ele e o Peter (quem usa e como: decidir em conto).
+
+### Fala sozinho (decidido pelo Pedro, 2026-12-11; ref. Geralt)
+- Pensa em voz alta quando analisa: rastro, ferida, cena de luta, monstro, um problema. Narra o que vê e tira conclusão, sem interlocutor ("Sangue seco. Foi arrastado para lá. Não sozinho... decerto eram dois.").
+- Frases curtas, uma pista por frase, conclusão no fim. Mantém o registro antiquado (tu, formas inteiras), só mais enxuto.
+- Proposta (a validar): casa com a dislexia e a memória auditiva. Ouvir o próprio raciocínio ajuda ele a organizar e guardar.
+- Diferente do Peter: o Peter fala em voz alta com o Sam (tem interlocutor). O Alan fala com ninguém.
+- Faz isso também na frente dos outros, sem constrangimento; quem está junto pode responder ou não.
 
 Base de personalidade (Allen Walker + Vegeta + Sasuke, indicada pelo Pedro):
 - **Padrão: educado e cortês.** Frase completa, cortesia de corte ("Com licença", "Agradeço-te, de verdade").
@@ -105,7 +112,7 @@ Proposta a validar em conto:
 | Corte, estranhos, autoridade | Príncipe perfeito: cortês, sorriso certo, discurso decorado. Performance completa |
 | Peter (e depois a Lucia) | Rival: provoca, disputa, solta o orgulho. É onde ele é mais vivo |
 | Chris | Protetor: atento, sério, quase sem performance. Dever, não prazer |
-| Sozinho / diante do espelho | O vazio aparece; o medo de estar enlouquecendo |
+| Sozinho / diante do espelho | Fala sozinho analisando; o vazio aparece; o medo de estar enlouquecendo |
 
 ## Com o Chris
 - A proteção é identidade, não escolha recente: criado pra isso. A Chrisward é o juramento.
@@ -134,6 +141,7 @@ Proposta a validar em conto:
 - A provocação é de rival (disputa) e não sarcasmo (Sam) ou ironia (Peter)?
 - Algum trecho revela ou explica o spoiler?
 - Texto escrito aparece como esforço pra ele?
+- Quando analisa algo, ele pensa em voz alta (pista por pista, conclusão no fim)?
 
 ## Em aberto (Pedro decide)
 - O que o Alan pensa do isolacionismo de Borealis e do papel do rei Thomas.
