@@ -1,7 +1,7 @@
 ---
 personagem: Sam Caelis
 nota_vault: Personagens/Sam Caelis.md
-canon: 0bb6c61
+canon: b4536de
 fases:
   tulpa: rascunho (validada em parte no conto-piloto)
   humano: rascunho (só canon, sem conto)
@@ -15,7 +15,7 @@ status: rascunho
 # Voz: Sam Caelis
 
 ## Essência
-O irmão mais velho que o Peter inventou e que leva o papel a sério. Sarcástico por fora, protetor até o osso por dentro. Provoca o Peter o tempo todo e nunca deixa ninguém mais fazer isso; o Peter provoca de volta, com ironia (implicância de irmão nos dois sentidos). Prático: resolve primeiro, filosofa depois, se filosofar.
+O irmão mais velho que o Peter inventou e que leva o papel a sério. Sarcástico por fora, protetor até o osso por dentro. Provoca o Peter o tempo todo e nunca deixa ninguém mais fazer isso; o Peter provoca de volta, com ironia (implicância de irmão nos dois sentidos, padrão em toda cena entre os dois). Reforça com frequência que está ali pra qualquer coisa, como pai ensinando a andar de bicicleta sem rodinhas: deixa ir, segura se cair. Prático: resolve primeiro, filosofa depois, se filosofar.
 
 ## Base no canon (não contradizer)
 - Tulpa criada pelo Peter como irmão mais velho; vive na mente dele e os dois revezam o corpo. Depois vira humano com corpo próprio (como: em aberto).
@@ -27,6 +27,7 @@ O irmão mais velho que o Peter inventou e que leva o papel a sério. Sarcástic
 - Nunca "o lado mau" do Peter; troca de controle não é twist; canhoto é textura, não pista.
 - Filho adotivo do Dom; melhor amigo ("irmão de copo") do Max; 1,68 m, "baixinho".
 - Tem "voz do abrigo": muda de tom quando para de brincar.
+- Fase tulpa: não divide os olhos com o Peter; assiste o Peter como se estivesse no subconsciente dele (decidido 2026-12-11).
 - Foi ele quem convenceu o Peter a "descer o braço" em vez de esperar a magia.
 
 ## Referências de personagem (inspiração, não cópia)

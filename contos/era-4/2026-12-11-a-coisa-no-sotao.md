@@ -18,10 +18,10 @@ fontes:
     - guia/vozes/sam-caelis.md
   chats:
     - Versão mais recente do repo (redesenho da Sickleblade, 2026-12-08)
-canon: b3abaf2
+canon: b4536de
 guia: narrativa v0
 status: rascunho
-palavras: 1426
+palavras: 1487
 ---
 
 Muito antes de existir um sótão para guardá-la, a lâmina foi feita para não precisar de lugar nenhum. Um marinheiro de Thalassia a desenhou para andar presa ao corpo e fazer sozinha o serviço de tudo o que um homem carrega num barco: faca, facão, gancho, podão. Ela cortou cabo, limpou peixe, ajudou a subir costado e, quando foi preciso, cortou outras coisas. Depois o marinheiro morreu, como morrem os marinheiros, e a lâmina continuou, como continuam as boas ferramentas.
@@ -108,7 +108,7 @@ Na haste, o mesmo sinal dos cacos: o círculo cortado pelo risco.
 
 — Sam. — A voz saiu mais alta do que ele queria. — Sam, olha isso. Olha isso.
 
-*Tô olhando. A gente divide os olhos, lembra?*
+*Tô vendo, Pete. Tô sempre aqui atrás, lembra?*
 
 — É uma espada. Né? É uma espada.
 
@@ -172,7 +172,19 @@ Na bancada do pai, deixou a lâmina deitada sob a lâmpada e ficou olhando. A pe
 
 *Porque você vai querer lixar tudo, e eu não vou deixar.*
 
-Peter não perguntou por que o Sam não ia deixar. Pela primeira vez naquela tarde, achou que o irmão sabia exatamente o que estava fazendo.
+Peter não perguntou por que o Sam não ia deixar. Achou que o irmão sabia exatamente o que estava fazendo.
+
+— Valeu, Sam.
+
+*Pelo quê?*
+
+— Por tá aqui. Sério.
+
+O Sam demorou um pouco pra responder, o que era raro.
+
+*Amanhã você lixa e eu fico do lado. Se der errado, eu tô aqui. Sempre tô.*
+
+Peter ficou mais um tempo olhando a lâmina sob a lâmpada. Pela primeira vez naquela tarde, não estava irritado.
 
 ---
 
@@ -184,7 +196,7 @@ Ninguém naquela casa conhecia o nome que a lâmina tinha recebido no mar. O gar
 Novas na versão 2:
 - A Cecilie ri da piada do Peter; a Diane bagunça o cabelo dele, gesto que ele odeia, e promete trazer algo bonito da caverna. Detalhe de cena.
 - Conteúdo dos dois pensamentos intrusivos do Sam: um machista leve e protetor (deixar duas minas irem sozinhas é perigoso) e um de risco (pendurar no gancho quebrado). Os dois recusados. Detalhe de cena.
-- O Sam diz "a gente divide os olhos": na fase tulpa, o Sam vê o que o Peter vê mesmo sem estar no controle. Afeta `Personagens/Sam Caelis.md`.
+- Diálogo de agradecimento na bancada (momento wholesome) e o fecho focal ecoando o "estava bastante irritado" do cronista. Detalhe de cena.
 
 ## Em aberto contornado
 - Momento do nome "Sickleblade" — a lâmina não é nomeada; o cronista só diz que o garoto ia dar outro nome.
@@ -192,4 +204,4 @@ Novas na versão 2:
 - Como o avô achou a lâmina — o cronista fala de "mãos que não sabiam o que tinham".
 - Nome Polýtropos — o cronista diz que ninguém na casa conhecia o nome original.
 - O loop dos fragmentos — o cronista diz que ela não dura pra sempre, sem dizer como.
-- Se o Sam sabe que é tulpa — "a gente divide os olhos" não responde isso.
+- Se o Sam sabe que é tulpa — "tô sempre aqui atrás" não responde isso.
