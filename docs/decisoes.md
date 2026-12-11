@@ -51,4 +51,4 @@
 
 **Consequências:** o cronista fica sóbrio e curto (moldura, transição, panorama); o humor mora no indireto livre e no diálogo. Troca de modo só em quebra de seção. Detalhes e convenções provisórias em `guia/narrativa.md`.
 
-**Risco:** costura de tom entre os dois modos. O conto-piloto serve pra testar isso.
+**Risco:** costura de tom entre os dois modos. Validado pelo Pedro no conto-piloto "A coisa no sótão" (2026-12-11): a troca funciona.
