@@ -1,7 +1,7 @@
 ---
 personagem: Sam Caelis
 nota_vault: Personagens/Sam Caelis.md
-canon: 781d082
+canon: 9bad704
 fases:
   tulpa: rascunho (validada em parte no conto-piloto)
   humano: rascunho (só canon, sem conto)
@@ -48,6 +48,10 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 - **Autodestruição:** do Dean. Descuido consigo mesmo, risco desnecessário, achar que o próprio valor é ser útil.
 - Regra de escrita (a mesma do vault: explicar, não justificar): a narração não endossa nem condena; mostra o defeito em ação e deixa outros personagens reagirem. O defeito tem custo na história.
 - Não anulam o resto: o Sam continua protetor, leal e carinhoso. Defeito ≠ "lado mau".
+- **Fase tulpa: os defeitos aparecem como pensamentos intrusivos do Sam** (decidido 2026-12-11). Comentários machistas ou impulsos de risco surgem na cabeça do Peter sem ser chamados, na voz do Sam.
+  - Formato: itálico como a fala mental do Sam, mas curtos, soltos, fora da conversa, sem o Peter ter perguntado.
+  - O Peter pode discordar, ignorar ou se incomodar; o pensamento não manda nele. O Sam às vezes recua ou disfarça com piada.
+  - Cuidado (regra do vault: o Sam não é o lado mau): o intrusivo é o defeito do Sam, não uma ameaça ou um controle. Nunca usar como twist nem como sinal de que o Sam é perigoso.
 
 ## Fala
 - Mais solto e mais seguro que o Peter; frase curta e afirmativa, às vezes imperativa ("Amanhã. Hoje você só olha.").
@@ -56,6 +60,7 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 - Explica estratégia de forma concreta e funcional (o que a coisa faz, onde, por quê), como soldado, não como professor.
 - Faz o Peter chegar sozinho na resposta em vez de dar a resposta pronta, quando dá tempo.
 - Na fase tulpa: fala mental em itálico, sem travessão.
+- Chama o Peter de **"irmãozinho"** ou **"Pete"** (decidido 2026-12-11). "Irmãozinho" pra provocar ou proteger; "Pete" no dia a dia. Na "voz do abrigo", pode usar o nome inteiro ou nenhum.
 
 ## Modo "voz do abrigo"
 - Quando o assunto fica sério (perigo, algo que importa de verdade pro Peter), o sarcasmo some.
@@ -65,6 +70,15 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 ## Humor
 - Sarcasmo (ver tabela na ficha do Peter): mordaz, aberto, de irmão mais velho se divertindo.
 - Leveza tipo Jake no caos: faz piada quando as coisas estão piores, pra baixar a tensão do Peter.
+
+## Expressão por público (decidido 2026-12-11)
+| Quem está na cena | Como o Sam é |
+| --- | --- |
+| Estranhos | Charme fácil estilo Dean + humor como defesa: simpático, solto, piada pronta; ninguém chega no que ele sente. Oposto do Peter, que fecha |
+| Família e amigos (Peter, Dom, Max...) | Sarcasmo carinhoso, implicância, proteção; afeto por ação |
+| Quando importa de verdade | "Voz do abrigo": sem piada |
+
+- Na fase tulpa, "estranhos" só aparecem quando o Sam está no controle do corpo: o Peter de 13 anos de repente fica charmoso e piadista com desconhecidos, o que pode estranhar quem conhece o Peter.
 
 ## Afeto
 - Mostra carinho por ação e proteção, quase nunca em palavras. Quando diz em palavras, é na "voz do abrigo".
@@ -80,7 +94,7 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 - **Humano (corpo próprio):** rascunho. Deixa de mudar conforme a crença do Peter. Pistola na esquerda, Sam's Muramasa no quadril direito, Caelisblade. Amizade com o Max. A validar em conto.
 
 ## Evitar
-- Sam como lado sombrio, voz intrusiva ou ameaça ao Peter.
+- Sam como lado sombrio ou ameaça ao Peter (os pensamentos intrusivos são defeito dele, não ameaça).
 - Sarcasmo que humilha ou machuca de verdade.
 - Grosseria (o machismo dele não é ofensa aberta).
 - Narração endossando o machismo ou tratando a autodestruição como coisa legal.
@@ -96,9 +110,7 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 - Machismo/autodestruição aparecem como defeito com custo, sem endosso da narração e sem virar grosseria?
 
 ## Em aberto (Pedro decide)
-- Como machismo e autodestruição aparecem na fase tulpa, dentro da cabeça e do corpo de um garoto de 13 anos. Ideia: o machismo vem da imagem de "cara durão" que uma criança tem de irmão mais velho (crença manifesta realidade); a autodestruição seria arriscar o corpo que divide com o Peter, o que bate de frente com a proteção.
+- De onde vêm os defeitos na tulpa: ideia (não decidida) de que o machismo vem da imagem de "cara durão" que uma criança tem de irmão mais velho (crença manifesta realidade).
 - Como os dois defeitos aparecem na fase humano (ex.: "irmão de copo" do Max).
-- Expressão por público: como o Sam é com estranhos? Proposta: charme social fácil (estilo Dean) como masking dele, oposto do Peter que fecha.
-- O Sam tem apelido pro Peter?
 - O Sam sabe que é tulpa? (já em aberto no vault)
 - Como a voz muda quando ele vira humano.
