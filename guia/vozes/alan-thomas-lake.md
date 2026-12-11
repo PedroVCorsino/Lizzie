@@ -70,6 +70,7 @@ Indicadas pelo Pedro (2026-12-11; Geralt acrescentado no mesmo dia). Pegar traç
 | Sasuke (Naruto clássico, não Shippuden) | Prodígio frio e competitivo; provoca o rival pra ganhar; atração por poder quando o normal não basta; família e herança como peso | Vingança como motor; deserção e traição; arco do Shippuden |
 | Riku (Kingdom Hearts) | Melhor amigo e rival do protagonista; corrida pra ver quem é melhor; atração pela escuridão e consciência dela; protetor de quem ama | Ser possuído; redenção como arco central |
 | Geralt de Rívia (The Witcher 3) | Caçador de monstros por linhagem e ofício (eco dos Gwargbeist e do instinto mnemônico: o corpo mudado pelo que enfrenta); postura contida, calma diante do perigo; visto como "sem emoção" pelos outros (no Geralt é falso; no Alan a fachada é a oposta, ele mostra o que não sente); figura de mentor e quase pai de uma menina com poder de sangue que ele treina (eco direto da Lizzie, como a Ciri); código pessoal acima da política; desconforto com trono e intriga; **fala sozinho analisando as coisas** (decidido pelo Pedro, 2026-12-11; ver "Fala sozinho") | Fala monossilábica e grunhidos (a fala do Alan é antiquada e meio poética); romances e conquistas; aparência e bordões |
+| Joshua Bright (Trails in the Sky; decidido pelo Pedro, 2026-12-11) | Calmo, educado, sorriso no lugar certo cobrindo um vazio; passado/destino escuro escondido; a parceira (Estelle ↔ Lucia) é quem enxerga através da fachada e o puxa da escuridão | Passado de assassino; ser irmão adotivo do par romântico; ir embora (arco do SC) |
 
 ### Como isso se encaixa
 - Allen Walker dá a superfície (educação, sorriso no lugar certo). Vegeta e Sasuke dão o que aparece quando a superfície racha (orgulho e disputa). Riku dá a amizade com o Peter e a escuridão que ele conhece. Geralt dá o caçador e o mentor da fase adulta: a postura no combate e a relação com a Lizzie (Geralt/Ciri).
@@ -135,7 +136,7 @@ Proposta a validar em conto:
 | --- | --- |
 | Corte, estranhos, autoridade | Príncipe perfeito: cortês, sorriso certo, discurso decorado. Performance completa |
 | Peter | Melhor amigo que não admite: provoca, disputa, solta o orgulho. Não performa; sente de verdade (bem-estar, às vezes felicidade) |
-| Lucia | Rival na provocação; amor mútuo não dito (detalhar em conto) |
+| Lucia | Rival na provocação; amor mútuo não dito. Dinâmica Joshua/Estelle (ver "Com a Lucia") |
 | Chris | Protetor: atento, sério, quase sem performance. Dever, não prazer |
 | Sozinho / diante do espelho | Fala sozinho analisando; o vazio aparece; o medo de estar enlouquecendo |
 
@@ -149,6 +150,15 @@ Proposta a validar em conto:
 - **Exceção à anedonia:** o Peter é uma das poucas pessoas com quem o Alan se sente bem de verdade, e até feliz. Com ele, o Alan não performa: o sorriso sai fora de hora, a risada escapa, a provocação é prazer real.
 - Na narração focal do Alan: o contraste entre o vazio com os outros e o bem-estar com o Peter, sem nomear como amizade nem como felicidade. Ele mesmo não entende bem.
 - Vista do Peter: ele nota que o Alan é diferente perto dele, sem tirar conclusão.
+
+## Com a Lucia (decidido pelo Pedro, 2026-12-11)
+- Dinâmica de referência: Joshua e Estelle Bright (Trails in the Sky), com o Alan como Joshua e a Lucia como Estelle.
+- Amor mútuo, não dito. A Lucia é prometida ao Chris por estratégia política, e o Alan reprime o que sente por honra (canon).
+- Ela é das poucas que enxergam através da fachada educada dele: percebe que tem algo errado por trás do sorriso certo. Ele não sabe lidar com isso (proposta a validar em conto).
+- Ela é alvo secundário da provocação dele; ela provoca de volta e não deixa ele se fechar (proposta).
+- A luz dela é contrapeso da atração dele pela escuridão. Nunca nomear isso na narração nem ligar ao spoiler.
+- A Lucia é dois anos mais velha (17 × 15 no início) e condescendente; isso irrita o Alan e alimenta a provocação (ver ficha da Lucia).
+- Não pegar: irmãos adotivos; o Joshua ir embora e ela correr atrás; declaração de amor (segue não dito até o Pedro decidir).
 
 ## Com o Chris
 - A proteção é identidade, não escolha recente: criado pra isso. A Chrisward é o juramento.
