@@ -34,3 +34,13 @@
 **Decisão:** POV e tempo verbal saem da pesquisa de estilo, mas a decisão final e as exceções ficam em `guia/narrativa.md`.
 
 **Por quê:** mecânicas da Cosmogonia pesam na escolha. O checkpoint do Peter (sem memória das tentativas) e a troca de controle com o Sam funcionam de jeitos muito diferentes conforme a pessoa e a distância do narrador.
+
+## D-005 — Documentos de consulta escritos pra IA
+
+**Decisão:** perfis, guia e fichas de voz são escritos pra IA ler, não pra humano. Quando o Pedro quiser saber o conteúdo, pede ao Claude um relato.
+
+**Formato:** eixos no frontmatter com vocabulário fechado (definido em `perfis/_modelo.md`), corpo em regras imperativas, checagens pro revisor e demonstração original. Sem prosa explicativa nem comparativos pra leitura humana; comparações saem do frontmatter.
+
+**Limite:** otimizar é tirar explicação e deixar instrução direta, não abreviar ou comprimir texto. Abreviação e notação críptica pioram a leitura do modelo.
+
+**Fora do escopo:** `README.md` e `docs/` continuam pra humano.

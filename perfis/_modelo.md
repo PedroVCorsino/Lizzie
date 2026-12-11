@@ -1,49 +1,50 @@
+<!-- Gerado com IA (Claude). Formato para leitura por IA. -->
+# Modelo de perfil de estilo
+
+## Uso
+- Um arquivo por obra/autor: `perfis/<id>.md`.
+- Frontmatter = eixos com valores do vocabulário abaixo (lint e composição leem daqui).
+- Corpo = regras imperativas pra quem escreve + checagens pra quem revisa + demonstração.
+- Proibido guardar trecho da obra. Demonstração sempre original. Cena de teste fixa: garoto percebe que o professor substituto não tem sombra.
+
+## Vocabulário dos eixos
+- `pessoa`: `1` | `2` | `3`
+- `tempo`: `passado` | `presente`
+- `narrador`: `protagonista` | `personagem-secundario` | `neutro` (sem identidade) | `persona` (identidade própria, fora da trama)
+- `distancia`: `colada` (só o que o focal percebe) | `proxima` (focal + indireto livre) | `variavel` | `afastada`
+- `momento`: `simultaneo` | `retrospectivo-proximo` | `retrospectivo-distante` | `cronista` (sabe tudo, conta depois) | `indefinido`
+- `interlocutor`: `leitor` | `personagem` | `nenhum`
+- `rotacao_pov`: `nenhuma` | `por-capitulo` | `por-cena` | `livre` (narrador sai do focal quando quer)
+- `tom`: lista livre de rótulos curtos
+- `antecipacao`: `nenhuma` | `leve` | `explicita`
+- `metricas`: `medidas` | `nao-medidas`
+
+## Esqueleto
+```
 ---
-obra: 
-autor: 
-ano: 
-idioma_original: 
-fontes: []      # conhecimento do modelo, crítica consultada, trechos analisados (não guardados)
-metricas: nao-medidas   # medidas | nao-medidas
+id:
+obra:
+autor:
+ano:
+fontes: []
+metricas: nao-medidas
+eixos:
+  pessoa:
+  tempo:
+  narrador:
+  distancia:
+  momento:
+  interlocutor:
+  rotacao_pov:
+  tom: []
+  antecipacao:
 ---
-
-# Perfil: <obra ou autor>
-
-> Documento gerado com IA (Claude). Análise para inspiração; não contém trechos da obra.
-
-## Em uma frase
-
-## Eixos
-
-| Eixo | Valor |
-| --- | --- |
-| Pessoa | |
-| Tempo verbal | |
-| Quem narra | |
-| Distância | |
-| Momento da narração | |
-| Interlocutor | |
-| Rotação de POV | |
-| Tom | |
-
-## Detalhamento
-
-### Voz e tom
-### Ritmo e estrutura
-### Diálogo e exposição
-### Descrição e interioridade
-### Truques recorrentes
-
-## O que o estilo evita
-
-## Riscos ao adaptar
-
-## Notas pra Cosmogonia
-
+## Essência
+## Regras
+## Evitar
+## Modulação
+## Checagens do revisor
+## Ganchos Cosmogonia
 ## Métricas
-
-Comprimento médio de frase, variância, tamanho de parágrafo, proporção de diálogo. Só preencher se houver texto real medido.
-
-## Passagem de demonstração (original)
-
-Cena de teste comum a todos os perfis: um garoto percebe que o professor substituto não tem sombra.
+## Demonstração
+```

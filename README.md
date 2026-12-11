@@ -16,7 +16,7 @@ Ferramenta de escrita da Cosmogonia. Aqui ficam a prosa (contos e capítulos) e 
 
 | Pasta | Conteúdo |
 | --- | --- |
-| `perfis/` | Perfis de estilo por autor ou obra, mais o modelo e o comparativo |
+| `perfis/` | Perfis de estilo por autor ou obra, no formato pra IA (`_modelo.md`) |
 | `guia/` | Estilo e narrativa da Cosmogonia (em definição) |
 | `contos/` | Contos por era |
 | `capitulos/` | Capítulos montados a partir dos contos |
