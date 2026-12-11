@@ -1,7 +1,7 @@
 ---
 personagem: Sam Caelis
 nota_vault: Personagens/Sam Caelis.md
-canon: bc75cc2
+canon: a660dad
 fases:
   tulpa: rascunho (validada em parte no conto-piloto)
   humano: rascunho (só canon, sem conto)
@@ -47,6 +47,9 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 - **Machismo:** do Dean, mas **leve**: paternalista e protetor, não depreciativo (decidido 2026-12-11). Ele não diz que mulher não pode ou não consegue; diz que é perigoso deixá-las sozinhas, que alguém (homem) devia ir junto. Sem grosseria, sem ofensa aberta.
   - Certo: "Deixar duas minas irem sozinhas pra uma caverna é perigoso."
   - Errado (pesado demais): "Caverna não é lugar pra menina."
+- **Mulherengo** (decidido 2026-12-11): ama mulheres, gosta de flertar, charme fácil estilo Dean. O paternalismo vem desse gostar, não de desprezo.
+  - Mostrar como charme, flerte e galanteio, nunca como objetificação grosseira (regra de não ser grosseiro).
+  - Fase tulpa: o corpo é de um garoto de 13 anos. O lado mulherengo fica no máximo em comentário leve na mente do Peter; o Sam não flerta usando o corpo do Peter. O mulherengo de fato é da fase humano.
 - **Autodestruição:** do Dean. Descuido consigo mesmo, risco desnecessário, achar que o próprio valor é ser útil.
 - Regra de escrita (a mesma do vault: explicar, não justificar): a narração não endossa nem condena; mostra o defeito em ação e deixa outros personagens reagirem. O defeito tem custo na história.
 - Não anulam o resto: o Sam continua protetor, leal e carinhoso. Defeito ≠ "lado mau".
