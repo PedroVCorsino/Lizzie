@@ -50,12 +50,13 @@ Indicadas pelo Pedro (2026-12-11): **a típica menina numa história de meninos.
 | Aerith (FFVII) | Bondade com leveza, sem solenidade; sente que tem algo diferente nela; presença que puxa o grupo; ligação com flores e vida (eco das flores de amendoeira do bastão); provocação doce com os rapazes | O destino trágico como dela (o "sim e não" é da Lucia da Timeline de Ástríðr; ver Spoiler); vendedora de flores; romance com o protagonista |
 
 ### Personalidade: Padmé e Liara (decidido pelo Pedro, 2026-12-11)
-A personalidade da Lucia busca traços de Padmé, Liara e Estelle Bright, e da Yuna no sacrifício. As referências acima (Annabeth, Sakura, Hermione, Aerith) dão o papel dela no trio; estas duas dão quem ela é.
+A personalidade da Lucia busca traços de Padmé, Liara, Estelle Bright e Son Goku (clássico), e da Yuna no sacrifício. As referências acima (Annabeth, Sakura, Hermione, Aerith) dão o papel dela no trio; estas duas dão quem ela é.
 
 | Referência | Pegar | Não pegar |
 | --- | --- | --- |
 | Padmé Amidala (Star Wars) | Jovem com papel público enorme, criada pra dever e política; diplomática, idealista, firme sem gritar; a figura pública (rainha, a "santa") e a pessoa real por trás (eco da dupla face); luta quando precisa; se apaixona por quem tem atração pela escuridão (eco do Alan) | Perder a vontade de viver; morte trágica; gravidez; ser só interesse romântico |
 | Estelle Bright (Trails in the Sky; decidido pelo Pedro, 2026-12-11) | Personalidade que bate bem com a Lucia: energia, calor e extroversão (eco do traço Massimo); honesta e determinada; luta com bastão (eco do jō); enxerga através da fachada educada do parceiro e não larga ele; é a luz que puxa quem flerta com a escuridão. Eco do nome: Bright ↔ BB (Bright Babe) | Moleca comilona e ruim de estudo; irmandade adotiva com o par romântico; arcos e cenas do jogo |
+| Son Goku (Dragon Ball clássico; decidido pelo Pedro, 2026-12-11) | Energia sem fim; empolgação com tudo que é novo e com aventura; sem noção de espaço pessoal nem de certas regras sociais, sem segunda intenção (eco direto do espaço pessoal); força absurda com jeito leve; amizade instantânea; aprendiz do Mestre Kame (↔ Max); bastão como o nyoibo (o vault já cita o nyoibo no Bastão da Lucia) | Ingenuidade total ou burrice (a Lucia é madura e diplomática); gula; gosto por lutar e ficar mais forte (ela odeia machucar); gags de nudez e de contato inadequado |
 | Yuna (Final Fantasy X; decidido pelo Pedro, 2026-12-11) | **Não percebe quando está se sacrificando além da conta pelos outros**; papel religioso e dever desde menina, aceito com sorriso; gentileza firme; carrega o peso sem reclamar | Peregrinação pra morrer; revelar a igreja como fraude (não decidir pela Igreja da Chama Púrpura); romance com o protagonista; fase X-2 |
 | Liara T'Soni (Mass Effect) | Gentileza e empatia sinceras; curiosidade genuína pelo mundo e pelas pessoas; poder grande que parece não combinar com a doçura; amadurece de delicada pra firme sem perder a bondade | Timidez travada e fala atropelada da Liara do ME1 (a Lucia é extrovertida); frieza de Shadow Broker; cientista isolada |
 
@@ -194,7 +195,7 @@ Proposta a validar em conto:
 - Algum trecho revela o spoiler (Lucy, Nero = Peter, Timeline de Ástríðr)?
 
 ## Em aberto (Pedro decide)
-- Validar colunas "Pegar/Não pegar" das referências (Annabeth, Sakura, Hermione, Aerith, Padmé, Liara, Yuna, Estelle).
+- Validar colunas "Pegar/Não pegar" das referências (Annabeth, Sakura, Hermione, Aerith, Padmé, Liara, Yuna, Estelle, Goku).
 - Humor: tipo, alvo, tom.
 - Como ela trata o Peter de 13–15 anos (sem saber que ele é o Nero).
 - Como ela responde à provocação do Alan.
