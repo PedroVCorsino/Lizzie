@@ -105,11 +105,38 @@ A personalidade da Lucia busca traços de Padmé, Liara e Estelle Bright, e da Y
 - Recuo do bastão: dor física proporcional ao dano. Quanto dói está em aberto no vault; não decidir.
 
 ## Fala (diálogo)
-**Em aberto (Pedro decide).** Proposta a validar em conto, só derivada do canon:
-- Padrão em público: educada, frase completa, gentil. Registro de quem foi criada pra aparecer.
-- Com quem é próximo: mais solta e rápida, entusiasmada, extrovertida (traço Massimo).
-- Regionalismo ou registro: em aberto. New Kingdom é país tecnológico e militar; o pai é formal. Decidir se ela fala como "menina de capital", como princesa formal ou mistura.
-- Mentira: a partir dos 13, sabe mentir e se safar. Decidir se mente bem e com calma ou se denuncia por algum tique.
+**Decidido pelo Pedro (2026-12-11):** muito energética; fala como uma típica adolescente de seriado da Disney dos anos 2000. Muito educada com quem não conhece; no primeiro sinal de liberdade, em vez de dar um passo, dá uma arrancada.
+- Plausibilidade (canon): ela vê muita TV e é fã de pop. Aprendeu a falar "normal" com a TV, a mesma cultura que o pai despreza. A fala solta é a Lucia real vazando; a formal é a criação.
+
+### Dois registros
+| Registro | Quando | Como |
+| --- | --- | --- |
+| Educada (santa/princesa) | Estranhos, público, igreja, autoridade, pai | Frase completa, gentil, cortês, serena. Sem gíria |
+| Solta (seriado Disney) | Primeiro sinal de liberdade: alguém ri, relaxa, dá abertura | Rápida, alta, entusiasmada, dramática |
+
+- A troca é brusca, não gradual: uma frase educada e, na seguinte, já está no modo solto. Quem acabou de conhecê-la estranha.
+- Combina com o traço Massimo (extroversão extrema).
+
+### Marcadores do modo solto (proposta a validar em conto)
+- Exagero e drama: "Isso foi, tipo, a pior coisa da minha vida." sobre algo pequeno.
+- Exclamações e reações rápidas ("Ai, não!", "Que demais!", "Sério?!").
+- "Tipo" como muleta, com moderação (tempero, não toda frase).
+- Pergunta em sequência, sem esperar resposta.
+- Referência a música, série ou artista do mundo dela, como as personagens de seriado citam celebridades.
+- Sem gíria datada do mundo real nem nome de seriado real: o efeito é o ritmo e a energia, não o vocabulário de época.
+- A condescendência entra no modo solto também ("Ai, vocês dois…", explicar devagar pro Peter).
+
+### Mentira
+- A partir dos 13, sabe mentir e se safar. Em aberto (Pedro decide): se mente bem e com calma (registro educado ajuda) ou se se denuncia por algum tique.
+
+## Espaço pessoal (decidido pelo Pedro, 2026-12-11)
+- Dificuldade com limites físicos e espaço pessoal: pra ela, isso não existe. Abraça, pega no braço, puxa pela mão, se apoia, chega perto demais pra falar.
+- Some no modo educado com estranhos (a santa mantém a distância de protocolo) e aparece junto com a arrancada.
+- Não é flerte nem sexualização: é o jeito dela, sem segunda intenção. A narração nunca trata como sedução.
+- Atrito em cena (proposta a validar em conto):
+  - **Peter:** não gosta de contato físico sem motivo (ficha do Peter). Ela não percebe ou não acredita; ele trava, aguenta ou reclama. Fonte de humor e de incômodo real.
+  - **Alan:** cortesia de protocolo de Borealis e ela prometida ao irmão: contato dela o desarma, e ele não sabe onde pôr a mão. Casa com Estelle/Joshua.
+  - Ela não percebe que passou do limite (mesma família dos outros pontos cegos: condescendência e sacrifício).
 
 ## Humor
 **Em aberto (Pedro decide).** Comparação com os já definidos:
@@ -127,7 +154,7 @@ Proposta a validar em conto:
 | Quem está na cena | Como a Lucia é |
 | --- | --- |
 | Público, igreja, crentes, pai | A santa: serena, perfeita, diz sim |
-| Estranhos fora do papel (ex.: o Nero aos 13) | A real escapa: curiosa, empolgada, faz pergunta demais |
+| Estranhos | Educada, gentil, distância de protocolo. No primeiro sinal de liberdade, arrancada pro modo solto (aos 13 com o Nero: curiosa, empolgada, faz pergunta demais) |
 | Peter | Em aberto: o "Nero" do passado é o Peter; ela não sabe (aos 17 o Peter é outro, mais novo que o Nero) |
 | Alan | Amor não dito; alvo da provocação dele. Dinâmica Estelle/Joshua (ver seção) |
 | Mike | Irmã mais velha que ele finge não gostar |
@@ -149,6 +176,8 @@ Proposta a validar em conto:
 - Condescendência como desprezo ou maldade (pra ela é cuidado); Lucia sem condescendência nenhuma com o Peter e o Alan.
 - Narração tratando a igreja como vilã explícita (ela não vê ambição na igreja; o texto mostra, não acusa).
 - Confundir com outra Lucia/Lucy.
+- Contato físico da Lucia narrado como flerte ou sedução.
+- Modo solto com gíria datada do mundo real ou caricatura ("tipo" em toda frase).
 - Copiar falas, cenas ou o destino da Aerith.
 
 ## Checagens do revisor
@@ -159,11 +188,13 @@ Proposta a validar em conto:
 - O traço Massimo (extroversão extrema) aparece com quem é próxima?
 - O sacrifício excessivo dela passa despercebido por ela e é notado por outros?
 - A condescendência com os meninos aparece como cuidado de "mais velha", ela não percebe e os outros reagem?
+- Com estranhos começou educada? A troca pro modo solto foi brusca, no primeiro sinal de liberdade?
+- O modo solto tem energia de seriado adolescente (exagero, drama, rapidez) sem virar caricatura?
+- O contato físico dela aparece sem ela perceber o limite, e o outro reage (Peter trava, Alan desarma)?
 - Algum trecho revela o spoiler (Lucy, Nero = Peter, Timeline de Ástríðr)?
 
 ## Em aberto (Pedro decide)
 - Validar colunas "Pegar/Não pegar" das referências (Annabeth, Sakura, Hermione, Aerith, Padmé, Liara, Yuna, Estelle).
-- Fala: registro, regionalismo, marcadores.
 - Humor: tipo, alvo, tom.
 - Como ela trata o Peter de 13–15 anos (sem saber que ele é o Nero).
 - Como ela responde à provocação do Alan.
