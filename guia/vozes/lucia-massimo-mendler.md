@@ -1,0 +1,127 @@
+---
+personagem: Lucia Massimo Mendler
+nota_vault: Personagens/Lucia Massimo Mendler.md
+canon: 4d8f5f6
+fases:
+  13-anos: rascunho (só canon, sem conto; backstory da fuga)
+  17-anos: rascunho (só canon, sem conto; início da história oficial)
+  adulta: rascunho (só canon, sem conto)
+fontes:
+  vault: [Personagens/Lucia Massimo Mendler.md, Artefatos/Bastão da Lucia.md, Artefatos/Colar da mariposa.md, Conceitos/Glossário - Lucias.md, Dinastias Sanguíneas/Maximus.md, Artefatos/Espadas do Max.md]
+  contos: []
+status: rascunho
+---
+<!-- Gerado com IA (Claude). Formato para leitura por IA. -->
+
+# Voz: Lucia Massimo Mendler (Lucia BB)
+
+## Identificação (não confundir)
+- "Lucia" sozinho = esta personagem (Lucia BB). Nunca confundir com Lucia Koch Maximus (esposa do Max), Lucia Massimo da Timeline de Ástríðr, Lucy Maximus, Lucy Lake ou Lucy Iovis. Ver `Conceitos/Glossário - Lucias.md` no vault.
+- A confusão entre as Lucias é intencional pro leitor, nunca pra quem escreve. Quando duas Lucias estiverem na mesma cena, a narração usa o nome que desambigua (ex.: "Lucia Koch" pra esposa do Max).
+
+## Essência
+A santa que todo mundo vê e a menina aventureira e boêmia que ela é por dentro. Boa de verdade, não santa: tem momentos de egoísmo e de altruísmo. Ajuda todo mundo, até quem não merece. Não consegue se pôr na frente dos outros: decidir a favor de si mesma parece egoísmo. A história dela é aprender a viver por si.
+
+## Base no canon (não contradizer)
+- Proto-anjo: nunca se machuca, e quem se fere perto dela se cura. Tem "cheiro de anjo" que atrai monstros ("quanto mais perto da luz, maior a sua sombra"). Na fuga aos 13 não sabe que é proto-anjo, só que tem algo diferente nela.
+- Filha de Reinhard Mendler (líder militar do New Kingdom, chamado de *führer* pelos militares) e de Bridgit Massimo. Irmã mais velha do Mike (Michael Massimo Mendler).
+- Criada como "a princesa do rei": muito mimada, tudo o que quer desde que não contrarie a agenda política do pai. Exibida ao público desde menina; filas quilométricas de crentes em busca de cura.
+- Pressão pra ser perfeita: engole calado, mesmo quando faz mal.
+- Complexo de salvadora: atraída por quem está perdido; toma como missão pôr a pessoa de volta no caminho. Nem sempre dá certo.
+- Gosta de música, vê muita TV, fã de artistas pop. Sonho de menina: Ponente (país boêmio, meio LA/Hollywood), que o pai chama de "país de tolos devassos".
+- Aos 13: foge pra Ponente, conhece o "Nero" (Peter viajando no tempo), primeiro sentimento de gostar de alguém, aprende a mentir (diz que o estranho a sequestrou). A mentira não é queda: é ela começando a ser quem é. Depois aceita o santuário da Igreja da Chama Púrpura e recebe da Bridgit o colar de mariposa.
+- A história oficial começa quando ela tem **17 anos**.
+- "BB" = Bright Babe: "elogio" bobo sobre como os monstros se atraem por ela. Usado primeiro pelo Nero, depois pelo Alan, por fim pelo Peter. Vira apelido.
+- Arma: bastão de amendoeira do tipo Virga (jō de aikidô). Usa porque ele a ajuda a se controlar: odeia machucar, mais ainda matar; o recuo proporcional ao dano faz ela sentir o que causa. Não nomeia armas.
+- Discípula do Max ("Mestre"). Força análoga à de um kryptoniano.
+- Com o Alan: amor mútuo, não dito. Prometida ao Christopher por estratégia política.
+- Opostos temáticos: Mary (luz e sombra). Detestou a Mary à primeira vista aos 13.
+- Sangue Massimo (Iovis/Maximus): traço de linhagem de **extroversão extrema** e **dificuldade de entender a monogamia**. Não é transtorno. Na Lucia, choca com a criação na Igreja da Chama Púrpura.
+- Arquétipo (vault/memória do Pedro): começa clériga/maga branca, termina monja; a "princesa" que todos protegem e que se mete em encrenca protegendo os outros; diplomática, magnética. "Meio que a Aerith" (FFVII), puxada pra ser mais protagonista.
+
+## Referência de personagem (inspiração, não cópia)
+Indicada pelo Pedro: **Aerith (Final Fantasy VII)**. Outras referências: em aberto (Pedro decide).
+
+| Referência | Pegar | Não pegar |
+| --- | --- | --- |
+| Aerith (FFVII) | Bondade com leveza, sem solenidade; sabe algo sobre si que os outros não sabem (ou sente que tem algo); presença que puxa o grupo; ligação com flores e vida (eco das flores de amendoeira do bastão); provocação doce com os rapazes | O destino trágico como dela (o "sim e não" é da Lucia da Timeline de Ástríðr; ver Spoiler); vendedora de flores; romance com o protagonista (ela termina com o Alan) |
+
+## Dupla face (proposta a validar em conto)
+| Camada | Como aparece |
+| --- | --- |
+| A santa (imagem) | Educada, serena, perfeita em público. Sorriso pra fila de crentes. Diz sim antes de pensar em si |
+| A real (aventureira e boêmia) | Curiosa, impulsiva, cantarola música pop, fala de série e de artista. Quer ver o mundo. Fica empolgada com coisa proibida |
+| A culpa no meio | Cada vez que a real aparece, ela se pergunta se está sendo egoísta |
+
+- Diferente do Alan: o Alan performa emoção que não sente. A Lucia sente tudo e esconde a parte que acha errada (o desejo próprio). Não é vazio, é repressão.
+- O arco aparece na voz: aos 13 a santa domina e a real vaza; aos 17 a real já sabe que existe; adulta, as duas convivem.
+
+## No modo focal (proposta a validar em conto)
+- O mundo chega pelas pessoas: ela nota quem está machucado, triste ou perdido antes de notar o lugar.
+- Desejo próprio aparece em pensamento rápido e logo cortado pela culpa ("Queria ir. Não, que egoísmo.").
+- Referências de cultura pop do mundo dela (música, TV, artista de Ponente) como forma de ver as coisas.
+- O poder de cura e o "não se machucar" entram como fato do cotidiano, não como espanto (aos 13 ela ainda não sabe o que é; a narração não explica).
+- Recuo do bastão: dor física proporcional ao dano. Quanto dói está em aberto no vault; não decidir.
+
+## Fala (diálogo)
+**Em aberto (Pedro decide).** Proposta a validar em conto, só derivada do canon:
+- Padrão em público: educada, frase completa, gentil. Registro de quem foi criada pra aparecer.
+- Com quem é próximo: mais solta e rápida, entusiasmada, extrovertida (traço Massimo).
+- Regionalismo ou registro: em aberto. New Kingdom é país tecnológico e militar; o pai é formal. Decidir se ela fala como "menina de capital", como princesa formal ou mistura.
+- Mentira: a partir dos 13, sabe mentir e se safar. Decidir se mente bem e com calma ou se denuncia por algum tique.
+
+## Humor
+**Em aberto (Pedro decide).** Comparação com os já definidos:
+
+| | Peter: ironia | Sam: sarcasmo | Alan: provocação de rival | Lucia: ? |
+| --- | --- | --- | --- | --- |
+| Alvo | a situação, ele mesmo | quem está na frente | o rival (Peter) | ? |
+| Tom | baixo | aberto, de irmão | seguro, orgulhoso | ? |
+
+- Canon: o Alan tem a Lucia como alvo secundário da provocação dele. Como ela responde define parte do humor dela.
+
+## Expressão por público
+Proposta a validar em conto:
+
+| Quem está na cena | Como a Lucia é |
+| --- | --- |
+| Público, igreja, crentes, pai | A santa: serena, perfeita, diz sim |
+| Estranhos fora do papel (ex.: o Nero aos 13) | A real escapa: curiosa, empolgada, faz pergunta demais |
+| Peter | Em aberto: o "Nero" do passado é o Peter; ela não sabe (aos 17 o Peter é outro, mais novo que o Nero) |
+| Alan | Amor não dito; alvo da provocação dele |
+| Mike | Irmã mais velha que ele finge não gostar |
+| Max | Discípula: Roshi/Miyagi na base, depois treino entre dois divinos |
+| Mary | Detesta (opostos; a vê como vilã) |
+
+## Spoiler (nunca revelar na narração)
+- Lucy Maximus nasce do fruto dourado que a Lucia come em transe, virgem e sem gravidez (semi clone dela). Lucia demora a falar com a Lucy; depois ficam muito importantes uma pra outra.
+- O "Nero" é o Peter. Ela termina com o Alan.
+- A Lucia da Timeline de Ástríðr e o destino tipo Aerith.
+- Incógnitas da obra: se as Lucys são a Lucia Iovis renascendo e se a Lucia é a arcanjo destinada. Não registrar, não sugerir.
+
+## Evitar
+- Lucia santa perfeita, sem egoísmo nem desejo próprio.
+- Lucia tola ou ingênua por ser bondosa; ela é diplomática e magnética.
+- "Donzela em perigo" passiva: ela se mete em encrenca protegendo os outros, e luta (força kryptoniana, bastão).
+- Lucia cruel ou que gosta de bater (odeia machucar).
+- Narração tratando a igreja como vilã explícita (ela não vê ambição na igreja; o texto mostra, não acusa).
+- Confundir com outra Lucia/Lucy.
+- Copiar falas, cenas ou o destino da Aerith.
+
+## Checagens do revisor
+- É a Lucia BB, sem mistura com outra Lucia/Lucy?
+- A bondade dela tem leveza e tem custo (culpa, egoísmo pontual), ou virou santidade?
+- O desejo próprio aparece e é cortado pela culpa (até ela aprender a viver por si)?
+- Ela age (protege, luta, decide) em vez de só ser protegida?
+- O traço Massimo (extroversão extrema) aparece com quem é próxima?
+- Algum trecho revela o spoiler (Lucy, Nero = Peter, Timeline de Ástríðr)?
+
+## Em aberto (Pedro decide)
+- Referências de personagem além da Aerith.
+- Fala: registro, regionalismo, marcadores.
+- Humor: tipo, alvo, tom.
+- Como ela trata o Peter de 13–15 anos (sem saber que ele é o Nero).
+- Como ela responde à provocação do Alan.
+- Como o traço Massimo (extroversão, monogamia) aparece nela e choca com a criação da igreja.
+- Quanto o recuo do bastão machuca.
+- Como a voz muda entre 13, 17 e adulta.

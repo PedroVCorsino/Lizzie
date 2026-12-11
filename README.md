@@ -26,6 +26,6 @@ Ferramenta de escrita da Cosmogonia. Aqui ficam a prosa (contos e capítulos) e 
 ## Estado
 
 - Perfis iniciais: Percy Jackson, Heróis do Olimpo, O Hobbit.
-- Guia de narrativa v0 (narrador híbrido cronista + focal, ver D-006). Guia de estilo e fichas de voz: pendentes.
+- Guia de narrativa v0 (narrador híbrido cronista + focal, ver D-006). Guia de estilo: pendente. Fichas de voz (rascunho): Peter, Sam, Alan, Lucia BB, Max.
 - Skill de conto: `skills/conto/SKILL.md`. Conto-piloto: `contos/era-4/2026-12-11-a-coisa-no-sotao.md`.
 - Skill de reescrita e lint de estilo: ainda não começaram.
