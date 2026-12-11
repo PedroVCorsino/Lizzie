@@ -1,0 +1,129 @@
+---
+personagem: Alan Thomas Lake
+nota_vault: Personagens/Alan Thomas Lake.md
+canon: cd4fe96
+fases:
+  13-anos: rascunho (só canon, sem conto)
+  adolescente: rascunho (só canon, sem conto)
+  adulto: rascunho (só canon, sem conto)
+fontes:
+  vault: [Personagens/Alan Thomas Lake.md, Artefatos/Chrisward.md, Personagens/Peter Nero Caelis.md, Dinastias Sanguíneas/Lake.md, Claude outputs/Cosmogonia_Parte_01.md]
+  contos: []
+status: rascunho
+---
+<!-- Gerado com IA (Claude). Formato para leitura por IA. -->
+
+# Voz: Alan Thomas Lake
+
+## Essência
+Príncipe criado desde criança pra ser o escudo do irmão gêmeo. Educado, orgulhoso, competitivo. Faz tudo certo, sorri na hora certa, e por dentro quase nada chega. Corre atrás de intensidade (luta, risco, poder, ganhar do Peter) porque é ali que ainda sente alguma coisa.
+
+## Base no canon (não contradizer)
+- Segundo gêmeo, minutos mais novo que o [[Christopher Thomas Lake|Christopher]] (Chris), herdeiro frágil. Alan é o mais forte, saudável e talentoso; criado como protetor do irmão.
+- Pais: rei Thomas e Bonnie. Casa Lake, reino-ilha de Borealis: código de honra muito forte (paralelo com a cultura japonesa).
+- Traços Lake: pele clara, cabelo loiro escuro, olhos verdes intensos. Adulto: ~1,92–1,93 m, porte robusto.
+- Chrisward: "a guarda do Chris". Forjada pelos gêmeos aos 13 anos, com o sangue dos dois; só morre se os dois morrerem. Lâmina fosca: o poder do Alan "não grita".
+- Instinto mnemônico (herança Lake/Gwargbeist): assimila traços de quem derrota. Ativação consciente, consome mana, transformações complexas doem.
+- Dislexia: dificuldade fonológica, não de inteligência. Pesou porque o herdeiro tinha obrigação de ler (tutoria com vergonha e punição). Compensa com memória auditiva forte, decorando discursos, dependendo de escriba ou conselheiro.
+- Depressão com anedonia: ausência de prazer, não tristeza. Sabe o que deveria sentir e não sente.
+- Percepções reais lidas como loucura: na Era 4, a cultura chama de loucura, maldição, possessão ou profecia. Custo: não ser acreditado e ter medo de estar enlouquecendo.
+- Com o Peter: melhores amigos e rivais. Com a Lucia: amor mútuo, não dito. Vê a Mary como vilã.
+- Com a Lizzie (depois): ensina a ela o instinto mnemônico; ensina o que ninguém ensinou a ele.
+
+## Spoiler (nunca revelar na narração)
+- Alan é o último rei Lake e reencarnação de Lúcifer. Incógnita pública: ele vai ser rei ou não, já que o Chris é o herdeiro.
+- Alguém o assombra no espelho (outra vida? Gilgamesh?).
+- Profecia Lake: o último rei Lake de Borealis trará paz ou ruína.
+- O texto pode mostrar o espelho, o vazio e a atração pela intensidade. Nunca nomear Lúcifer, Gilgamesh nem ligar os pontos pelo leitor.
+
+## Referências de personagem (inspiração, não cópia)
+Indicadas pelo Pedro (2026-12-11). Pegar traços, nunca falas, bordões, cenas ou arcos.
+
+| Referência | Pegar | Não pegar |
+| --- | --- | --- |
+| Allen Walker (D.Gray-man) | Cortesia e fala educada como fachada; sorriso que cobre o que não sente; vê coisas que os outros não veem (eco das percepções reais); alguém que aparece no reflexo e não é ele (eco do espelho) | Ingenuidade e bondade abnegada; criação por mestre abusivo; arco do 14º |
+| Vegeta (Dragon Ball Z) | Orgulho de príncipe; rivalidade obsessiva com um "igual" que ele acha que deveria superar (o Peter); se define por ser o mais forte; respeito relutante que vira amizade | Crueldade, massacre, gritos e bordões; desprezo por fracos (o código de honra de Borealis não deixa) |
+| Sasuke (Naruto clássico, não Shippuden) | Prodígio frio e competitivo; provoca o rival pra ganhar; atração por poder quando o normal não basta; família e herança como peso | Vingança como motor; deserção e traição; arco do Shippuden |
+| Riku (Kingdom Hearts) | Melhor amigo e rival do protagonista; corrida pra ver quem é melhor; atração pela escuridão e consciência dela; protetor de quem ama | Ser possuído; redenção como arco central |
+
+### Como isso se encaixa
+- Allen Walker dá a superfície (educação, sorriso no lugar certo). Vegeta e Sasuke dão o que aparece quando a superfície racha (orgulho e disputa). Riku dá a amizade com o Peter e a escuridão que ele conhece.
+- Espelha o Peter: os dois são o "melhor amigo e rival" da dupla Sora/Riku, Naruto/Sasuke, Goku/Vegeta. O Peter é o lado que sente demais e mostra pouco (com estranhos); o Alan é o lado que mostra o que não sente.
+
+## Anedonia em cena (decidido pelo Pedro, 2026-12-11)
+- **Performa emoção.** Sorri, agradece, elogia e consola no tempo certo, porque aprendeu como se faz. Ninguém percebe a diferença. O focal do Alan percebe: a narração registra que ele sabe qual é a reação certa e a executa.
+- **Busca intensidade.** Luta, risco, aposta alta, poder, vencer o Peter. Nesses momentos ele sente algo, e a narração deixa isso aparecer como contraste (o mundo ganha cor por alguns segundos).
+- A busca escala com o tempo. Conversa com a trajetória de Lúcifer, sem nunca nomear (ver Spoiler).
+
+### No modo focal
+- Emoções aparecem como constatação de ausência ("deveria estar feliz; sabia disso"), nunca como tristeza ou choro.
+- O que chega de verdade: adrenalina, dor física, a vitória, o perigo, e a proteção do Chris (dever, não prazer). Escrever essas partes com mais textura sensorial que o resto.
+- Percepções reais (o espelho, o que os outros não veem) entram como fato na narração focal. Sem confirmar nem desmentir se é sobrenatural; o medo dele é estar enlouquecendo.
+- Dislexia no focal: texto escrito é esforço e vergonha (carta, decreto, mapa com legenda). Ele prefere ouvir. Memoriza o que ouve e cita de memória.
+
+## Fala (diálogo)
+Proposta a validar em conto (base: Allen Walker + Vegeta + Sasuke, indicada pelo Pedro):
+- **Padrão: educado e correto.** Fala de quem foi treinado pra corte: frase completa, vocabulário cuidado, cortesia ("Com licença", "Obrigado, de verdade"). Usa menos contração coloquial que o Peter ("para", "está", menos "pra/tá/tô"). Contraste deliberado com o Peter coloquial.
+- **Quando racha (orgulho, rival, provocação):** curto, cortante, seguro de si. Afirmação, não pergunta. Orgulho de príncipe sem grito.
+- Discurso decorado: memória auditiva forte; em público pode soar ensaiado, porque é.
+- Não grita, não xinga em público. A ameaça dele é calma.
+- Nunca grosseiro com quem é mais fraco (código de honra de Borealis). O desprezo dele, quando existe, é pela fraqueza de quem deveria ser forte.
+
+## Humor (decidido pelo Pedro, 2026-12-11: provocação de rival)
+- Competitivo: cutuca pra ganhar, transforma qualquer coisa em disputa ("Chega em segundo de novo?").
+- Alvo principal: o Peter. Depois a Lucia e, de um jeito mais leve, o Chris.
+- Tom: seguro, um pouco arrogante, com prazer real (é uma das poucas coisas que ele sente).
+
+| | Peter: ironia | Sam: sarcasmo | Alan: provocação de rival |
+| --- | --- | --- | --- |
+| Alvo | a situação, ele mesmo | quem está na frente | o rival (Peter) |
+| Intenção | constatar, aliviar | cutucar, testar | ganhar, medir forças |
+| Forma | literal seco | exagero, elogio falso | desafio, comparação, "de novo?" |
+| Tom | baixo | aberto, de irmão | seguro, orgulhoso |
+
+- Exemplos ilustrativos (não são canon):
+  - Alan, depois de vencer o Peter num treino: "Melhor de três. Pra você ter a chance de empatar."
+  - Peter, no mesmo contexto: "Você ganhou duas de cinco. Tá contando errado."
+
+## Expressão por público
+Proposta a validar em conto:
+
+| Quem está na cena | Como o Alan é |
+| --- | --- |
+| Corte, estranhos, autoridade | Príncipe perfeito: cortês, sorriso certo, discurso decorado. Performance completa |
+| Peter (e depois a Lucia) | Rival: provoca, disputa, solta o orgulho. É onde ele é mais vivo |
+| Chris | Protetor: atento, sério, quase sem performance. Dever, não prazer |
+| Sozinho / diante do espelho | O vazio aparece; o medo de estar enlouquecendo |
+
+## Com o Chris
+- A proteção é identidade, não escolha recente: criado pra isso. A Chrisward é o juramento.
+- O Chris é o herdeiro e o frágil; o Alan é o capaz e o segundo. Muita gente acha que o Chris deveria renunciar. O que o Alan pensa disso: em aberto (Pedro decide).
+
+## Variação por fase
+- **13 anos (forja da Chrisward):** rascunho. Tutoria de leitura com vergonha e punição ainda presente.
+- **Adolescente (com Peter e Lucia):** rascunho. Rivalidade com o Peter no auge; afastamento quando o Peter fica do lado da Mary.
+- **Adulto:** rascunho. Mentor da Lizzie no instinto mnemônico. Questão do trono.
+
+## Evitar
+- Alan triste, chorão ou melancólico (anedonia ≠ tristeza; a melancolia é do Peter).
+- Alan cruel ou vilão anunciado. A escuridão é atração e risco, não maldade.
+- Revelar ou insinuar demais o spoiler (Lúcifer, Gilgamesh, profecia).
+- Dislexia como burrice ou como "letras invertidas".
+- Rótulos clínicos ou explicação de anedonia, dislexia ou esquizofrenia na narração (Era 4 não tem os termos).
+- Tratar as percepções como prova de loucura ou como prova do sobrenatural; o texto não decide pelo leitor. Lembrar que no mundo existe psicose real que não é sobrenatural.
+- Vegeta literal: gritos, insultos, desprezo pelos fracos.
+- Alan coloquial como o Peter (a fala dele é mais formal).
+
+## Checagens do revisor
+- A emoção mostrada pelo Alan é performance (sabida pelo focal) ou foi escrita como sentida de verdade sem motivo de intensidade?
+- O que ele sente de verdade vem de intensidade (luta, risco, vitória, perigo) ou do dever com o Chris?
+- A fala está mais formal que a do Peter? Rachou pra orgulho só diante do rival ou de provocação?
+- A provocação é de rival (disputa) e não sarcasmo (Sam) ou ironia (Peter)?
+- Algum trecho revela ou explica o spoiler?
+- Texto escrito aparece como esforço pra ele?
+
+## Em aberto (Pedro decide)
+- O que o Alan pensa do isolacionismo de Borealis e do papel do rei Thomas.
+- O que ele acha da ideia de o Chris renunciar.
+- Como e quando a performance dele falha em público.
+- Como a voz muda da adolescência pra fase adulta.
