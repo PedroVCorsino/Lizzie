@@ -1,7 +1,7 @@
 ---
 titulo: Cinquenta e um
 era: 4
-versao: 4
+versao: 5
 personagens: [Peter Nero Caelis, Alan Thomas Lake, Sam Caelis]
 artefatos: [Sickleblade, Chrisward]
 locais: []
@@ -21,10 +21,10 @@ fontes:
     - contos/era-4/2026-12-11-tres-golpes.md
   chats:
     - Fichas da Lizzie — voz do Alan (2026-12-11): continuação de "Três golpes", madrugada, os dois sem parar desde a tarde
-canon: 4970bd8
+canon: 8fc61be
 guia: narrativa v0
 status: rascunho
-palavras: 1227
+palavras: 1235
 ---
 
 O sol foi embora e nenhum dos dois reparou. A lua subiu e nenhum dos dois reparou também. Em algum momento entre uma coisa e outra, o treino deixou de ser treino e virou só teimosia, que é um tipo de treino que ninguém ensina.
@@ -145,7 +145,7 @@ Dormiu antes de chegar no meio.
 
 ---
 
-Do lugar de onde o Sam via as coisas, que não era pelos olhos do Pete, os dois pareciam dois sacos de roupa largados na grama.
+O Sam estava sentado na grama do lado do Pete, onde tinha passado a noite inteira, e o sereno não molhava ele. Daquele ângulo, os dois pareciam dois sacos de roupa largados no chão.
 
 O nanico de boca aberta, a mão machucada em cima do peito. O príncipe do lado, de bota, com a espada fincada no chão perto da cabeça, como se alguém fosse roubar aquilo às cinco da manhã. O sereno caindo nos dois.
 
@@ -173,14 +173,15 @@ O Pete fungou dormindo.
 - O Alan aprende nessa noite a lutar pelo som da lâmina do Peter e percebe, pela primeira vez, que não é um favor unilateral (decidido pelo Pedro); ele não diz isso ao Peter.
 - O Chris lê o que o Alan não consegue ler, tosse quando o vento muda e "sempre dava o empate" — invenção; afeta Personagens/Christopher Thomas Lake.md se aprovado.
 - O Alan imagina os dois gêmeos treinando juntos na grama de Borealis e deseja essa vida (decidido pelo Pedro).
+- O Sam sentado na grama ao lado do Peter, presente a noite toda (canon: anda ao lado dele, invisível); o sereno não o molha — invenção.
 - Seção final com o Sam observando os dois, querendo cobrir o Peter contra o sereno, agradecendo o Alan sozinho e orgulhoso do irmão ter feito um amigo (decidido pelo Pedro). Apelido "principezinho" pro Alan: invenção.
 - Antes do Alan, o Peter não tinha ninguém que viesse buscá-lo — leitura do Sam sobre o abrigo, sem detalhe novo.
 - O Alan dorme de bota, com a Chrisward fincada perto da cabeça — detalhe de cena.
 - O Alan já entrou "por dentro" umas vinte vezes; os ombros caídos e o pé de trás arrastando — detalhes de cena.
 
 ## Em aberto contornado
-- Como o Sam (tulpa) percebe o mundo enquanto o Peter dorme — "do lugar de onde o Sam via as coisas, que não era pelos olhos do Pete"; não se explica.
 - Se o Sam pode assumir o corpo com o Peter dormindo — ele deseja ter braços próprios e não tenta.
+- Se o Sam pode tocar em coisas — o texto só mostra que o sereno não o molha e que ele não tem como cobrir o Peter.
 - Por que o Alan associa o Peter ao Chris — ele dorme antes de concluir (decidido pelo Pedro).
 - Doença do Chris — só "tossia quando o vento mudava", sem nomear condição.
 - Onde treinam — campo gramado com árvores, sem nome.

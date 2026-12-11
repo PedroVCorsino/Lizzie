@@ -1,7 +1,7 @@
 ---
 personagem: Alan Thomas Lake
 nota_vault: Personagens/Alan Thomas Lake.md
-canon: 4970bd8
+canon: 8fc61be
 fases:
   13-anos: rascunho (só canon, sem conto)
   adolescente: rascunho (só canon, sem conto)
