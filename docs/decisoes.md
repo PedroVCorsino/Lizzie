@@ -58,3 +58,9 @@
 **Decisão (Pedro, 2026-12-11):** o Claude pode fazer commit e push direto no `main` da Lizzie e do vault `cosmogonia`, sem perguntar antes. **Exceção:** qualquer deleção (arquivo, nota, seção ou conteúdo removido) exige aval antes.
 
 **Atualiza D-001:** a Lizzie continua sem escrever no vault por conta própria a partir de conto; registrar no vault segue o fluxo de propostas aprovadas pelo Pedro, mas o commit não precisa de nova confirmação.
+
+## D-008 — Contos-piloto são protótipos
+
+**Decisão (Pedro, 2026-12-11):** as versões do conto "A coisa no sótão" (v1 e v2) ficam como protótipos até segunda ordem. Não apagar, não promover a `aprovado`.
+
+**Status novo:** `prototipo` entra no ciclo do conto, fora da sequência `rascunho → relido → aprovado → absorvido`.

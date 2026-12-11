@@ -20,7 +20,7 @@ fontes:
     - Versão mais recente do repo (redesenho da Sickleblade, 2026-12-08)
 canon: b4536de
 guia: narrativa v0
-status: rascunho
+status: prototipo  # mantido até segunda ordem
 palavras: 1487
 ---
 
