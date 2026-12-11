@@ -59,7 +59,12 @@ A personalidade da Lucia busca traços de Padmé e Liara. As referências acima 
 
 ### Maturidade (decidido pelo Pedro, 2026-12-11)
 - No início da história oficial: Lucia 17, Alan 15, Peter 13. Ela é a mais velha do trio e mais madura que os dois.
-- Na escrita: ela vê os dois meninos como mais novos; a maturidade aparece como paciência, leitura das pessoas e decisão, não como superioridade.
+- Na escrita: ela vê os dois meninos como mais novos; a maturidade aparece como paciência, leitura das pessoas e decisão.
+- **Condescendente, e muito** (decidido pelo Pedro, 2026-12-11): tem uma pontinha de superioridade. Trata o Peter e o Alan como crianças que ela precisa guiar.
+  - Raiz (proposta, casa com o canon): mais velha do trio + criada como princesa e santa (acima dos outros desde menina) + complexo de salvadora (quem está "perdido" precisa dela pra voltar ao caminho).
+  - Manifestações (proposta a validar em conto): explica o óbvio com paciência exagerada; termina a briga dos dois como quem separa irmãos pequenos; elogia como se elogia criança; decide "pelo bem deles"; sorriso de quem já sabia.
+  - Ela não percebe que é condescendente: pra ela é cuidado. Os meninos percebem e se irritam (munição pra provocação do Alan; ironia seca do Peter).
+  - Não é desprezo nem crueldade. Mesma regra do Sam e do Alan: mostrar em ação, sem endosso nem condenação da narração; outros reagem; tem custo.
 - Ironia de fundo: aos 13 ela foi a "criança" pro Nero (beijo na testa); aos 17 ela é a mais velha perto do Peter de 13.
 
 ### Como isso se encaixa
@@ -125,6 +130,7 @@ Proposta a validar em conto:
 - Lucia tola ou ingênua por ser bondosa; ela é diplomática e magnética.
 - "Donzela em perigo" passiva: ela se mete em encrenca protegendo os outros, e luta (força kryptoniana, bastão).
 - Lucia cruel ou que gosta de bater (odeia machucar).
+- Condescendência como desprezo ou maldade (pra ela é cuidado); Lucia sem condescendência nenhuma com o Peter e o Alan.
 - Narração tratando a igreja como vilã explícita (ela não vê ambição na igreja; o texto mostra, não acusa).
 - Confundir com outra Lucia/Lucy.
 - Copiar falas, cenas ou o destino da Aerith.
@@ -135,6 +141,7 @@ Proposta a validar em conto:
 - O desejo próprio aparece e é cortado pela culpa (até ela aprender a viver por si)?
 - Ela age (protege, luta, decide) em vez de só ser protegida?
 - O traço Massimo (extroversão extrema) aparece com quem é próxima?
+- A condescendência com os meninos aparece como cuidado de "mais velha", ela não percebe e os outros reagem?
 - Algum trecho revela o spoiler (Lucy, Nero = Peter, Timeline de Ástríðr)?
 
 ## Em aberto (Pedro decide)
