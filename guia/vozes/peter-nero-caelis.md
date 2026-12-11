@@ -1,7 +1,7 @@
 ---
 personagem: Peter Nero Caelis
 nota_vault: Personagens/Peter Nero Caelis.md
-canon: 3bc62ac
+canon: 5b4b3f0
 fases:
   13-anos: validada (conto-piloto)
   15-16-anos: rascunho (só canon, sem conto)
@@ -21,7 +21,7 @@ Expressivo com quem conhece, fechado com quem não conhece. Literal, honesto, me
 ## Base no canon (não contradizer)
 - Autismo nível 1 de suporte; Era 4 não tem o rótulo, os outros o leem como estranho, frio ou arrogante.
 - Distimia: tudo custa mais; autocrítica constante; crença de fundo "não sou suficiente". Acha que isso é a personalidade dele.
-- Afeto contido, não anedonia: sente muito. Contido com estranhos e em público; com amigos e família é ele mesmo, expressivo (esclarecimento do Pedro, 2026-12-11; a nota do vault ainda diz só "não demonstra").
+- Afeto contido, não anedonia: sente muito. Contido com estranhos e em público; com amigos e família é ele mesmo, expressivo (decidido 2026-12-11, registrado no vault).
 - Literal e honesto: quando diz algo, é verdade.
 - Masking: funciona em público, paga depois, sozinho.
 - Esgrima como interesse específico: esforço obsessivo, não talento.
