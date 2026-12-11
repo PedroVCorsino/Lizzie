@@ -1,7 +1,7 @@
 ---
 personagem: Alan Thomas Lake
 nota_vault: Personagens/Alan Thomas Lake.md
-canon: bbd909b
+canon: 90ba779
 fases:
   13-anos: rascunho (só canon, sem conto)
   adolescente: rascunho (só canon, sem conto)
@@ -16,7 +16,7 @@ status: rascunho
 # Voz: Alan Thomas Lake
 
 ## Essência
-Príncipe criado desde criança pra ser o escudo do irmão gêmeo. Educado, orgulhoso, competitivo. Faz tudo certo, sorri na hora certa, e por dentro quase nada chega. Corre atrás de intensidade (luta, risco, poder, ganhar do Peter) porque é ali que ainda sente alguma coisa.
+Príncipe criado desde criança pra ser o escudo do irmão gêmeo. Educado, orgulhoso, competitivo. Faz tudo certo, sorri na hora certa, e por dentro quase nada chega. Seguro de si; sem freio, arrogante. Corre atrás de intensidade (luta, risco, poder, ganhar do Peter) porque é ali que ainda sente alguma coisa.
 
 ## Base no canon (não contradizer)
 - Segundo gêmeo, minutos mais novo que o [[Christopher Thomas Lake|Christopher]] (Chris), herdeiro frágil. Alan é o mais forte, saudável e talentoso; criado como protetor do irmão.
@@ -29,6 +29,13 @@ Príncipe criado desde criança pra ser o escudo do irmão gêmeo. Educado, orgu
 - Percepções reais lidas como loucura: na Era 4, a cultura chama de loucura, maldição, possessão ou profecia. Custo: não ser acreditado e ter medo de estar enlouquecendo.
 - Com o Peter: melhores amigos e rivais. Com a Lucia: amor mútuo, não dito. Vê a Mary como vilã.
 - Com a Lizzie (depois): ensina a ela o instinto mnemônico; ensina o que ninguém ensinou a ele.
+
+## Confiança e arrogância (decidido pelo Pedro, 2026-12-11)
+- Alan e Peter são confiantes. Diferença: o Peter não é seguro de si (no fundo acha que não é suficiente); o Alan é seguro de si. Não duvida do próprio valor nem da própria leitura das coisas.
+- Sem alguém pra freá-lo, o Alan vira arrogante: decide sozinho, subestima, se acha acima, passa por cima.
+- O freio é externo, uma pessoa presente na cena. Sozinho ou só com quem não o contraria, a arrogância cresce.
+- Na escrita: a arrogância aparece como certeza, não como grosseria (código de honra; ameaça calma). Tem custo na história.
+- Contraste com o Peter em cena: o Peter pesa os argumentos e aceita o melhor; o Alan já decidiu.
 
 ## Spoiler (nunca revelar na narração)
 - Alan é o último rei Lake e reencarnação de Lúcifer. Incógnita pública: ele vai ser rei ou não, já que o Chris é o herdeiro.
@@ -77,7 +84,7 @@ Marcadores (proposta a validar em conto):
 ### Fala sozinho (decidido pelo Pedro, 2026-12-11; ref. Geralt)
 - Pensa em voz alta quando analisa: rastro, ferida, cena de luta, monstro, um problema. Narra o que vê e tira conclusão, sem interlocutor ("Sangue seco. Foi arrastado para lá. Não sozinho... decerto eram dois.").
 - Frases curtas, uma pista por frase, conclusão no fim. Mantém o registro antiquado (tu, formas inteiras), só mais enxuto.
-- Proposta (a validar): casa com a dislexia e a memória auditiva. Ouvir o próprio raciocínio ajuda ele a organizar e guardar.
+- Decidido (Pedro aprovou, 2026-12-11): casa com a dislexia e a memória auditiva. Ouvir o próprio raciocínio ajuda ele a organizar e guardar.
 - Diferente do Peter: o Peter fala em voz alta com o Sam (tem interlocutor). O Alan fala com ninguém.
 - Faz isso também na frente dos outros, sem constrangimento; quem está junto pode responder ou não.
 
@@ -125,6 +132,7 @@ Proposta a validar em conto:
 
 ## Evitar
 - Alan triste, chorão ou melancólico (anedonia ≠ tristeza; a melancolia é do Peter).
+- Alan inseguro ou duvidando do próprio valor (a insegurança é do Peter).
 - Alan cruel ou vilão anunciado. A escuridão é atração e risco, não maldade.
 - Revelar ou insinuar demais o spoiler (Lúcifer, Gilgamesh, profecia).
 - Dislexia como burrice ou como "letras invertidas".
@@ -135,6 +143,7 @@ Proposta a validar em conto:
 - Alan caricato: arcaísmo em toda frase, "vós", mesóclise, teatro.
 
 ## Checagens do revisor
+- Tem alguém na cena freando o Alan? Se não, a arrogância apareceu (como certeza, não como grosseria)?
 - A emoção mostrada pelo Alan é performance (sabida pelo focal) ou foi escrita como sentida de verdade sem motivo de intensidade?
 - O que ele sente de verdade vem de intensidade (luta, risco, vitória, perigo) ou do dever com o Chris?
 - A fala usa "tu" com conjugação completa e soa antiquada sem virar caricatura? Rachou pra orgulho só diante do rival ou de provocação?
@@ -144,6 +153,7 @@ Proposta a validar em conto:
 - Quando analisa algo, ele pensa em voz alta (pista por pista, conclusão no fim)?
 
 ## Em aberto (Pedro decide)
+- Quem freia o Alan (Chris? Peter? Lucia?) e como.
 - O que o Alan pensa do isolacionismo de Borealis e do papel do rei Thomas.
 - O que ele acha da ideia de o Chris renunciar.
 - Como e quando a performance dele falha em público.
