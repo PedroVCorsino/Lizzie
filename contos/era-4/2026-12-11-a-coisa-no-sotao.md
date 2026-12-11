@@ -1,7 +1,7 @@
 ---
 titulo: A coisa no sótão
 era: 4
-versao: 2
+versao: 3
 personagens: [Peter Nero Caelis, Sam Caelis, Diane Caelis, Cecilie Caelis, Dominic Caelis]
 artefatos: [Sickleblade]
 locais: [casa dos Caelis]
@@ -20,8 +20,8 @@ fontes:
     - Versão mais recente do repo (redesenho da Sickleblade, 2026-12-08)
 canon: b4536de
 guia: narrativa v0
-status: prototipo  # mantido até segunda ordem
-palavras: 1487
+status: rascunho
+palavras: 1525
 ---
 
 Muito antes de existir um sótão para guardá-la, a lâmina foi feita para não precisar de lugar nenhum. Um marinheiro de Thalassia a desenhou para andar presa ao corpo e fazer sozinha o serviço de tudo o que um homem carrega num barco: faca, facão, gancho, podão. Ela cortou cabo, limpou peixe, ajudou a subir costado e, quando foi preciso, cortou outras coisas. Depois o marinheiro morreu, como morrem os marinheiros, e a lâmina continuou, como continuam as boas ferramentas.
@@ -40,7 +40,7 @@ Cecilie e Diane saíram às duas da tarde. Peter sabia a hora exata porque tinha
 
 — Tá. Só confirmando qual parte era o respeito.
 
-A Cecilie riu da porta. A Diane não. Ela bagunçou o cabelo dele do jeito que ele odiava e que ela sabia que ele odiava, disse que trazia alguma coisa bonita da caverna pra ele, e as duas foram.
+A Cecilie riu da porta. A Diane não. Ela bagunçou o cabelo dele do jeito que ele odiava e que ela sabia que ele odiava, prometeu trazer alguma coisa bonita da caverna, e as duas foram.
 
 A porta fechou. Os passos sumiram na rua.
 
@@ -48,9 +48,9 @@ A porta fechou. Os passos sumiram na rua.
 
 Peter fez uma careta pra cozinha vazia.
 
-— Elas são bruxas, Sam. Se der ruim, são elas que vão me tirar da caverna.
+— Elas são bruxas, Sam. Se der ruim, são elas que vão tirar a gente de lá.
 
-*Eu sei. Esquece. Foi mal.* Uma pausa curta, e depois o tom de sempre: *Mas agora a gente faz o que eu falei, né, irmãozinho?*
+*É. Foi mal. Esquece.* Uma pausa curta, e depois o tom de sempre: *Mas agora que elas foram, a gente faz o que eu falei, né, irmãozinho?*
 
 — Você falou um monte de coisa.
 
@@ -60,9 +60,11 @@ Peter tinha ouvido. Esse era o problema. O Sam tinha um argumento simples, e arg
 
 *Descer o braço*, repetiu o Sam, satisfeito, como se aquilo fosse um plano e não uma frase.
 
-— Descer o braço com o quê?
+— Descer o braço com o quê? Com o braço?
 
-O Sam não respondeu, o que queria dizer que ele já tinha pensado nisso e estava esperando o Peter chegar lá sozinho. Ele fazia isso. Era irritante e geralmente funcionava.
+*Engraçadinho.*
+
+O Sam não disse mais nada, o que queria dizer que ele já tinha pensado na resposta e estava esperando o Peter chegar lá sozinho. Ele fazia isso. Era irritante e geralmente funcionava.
 
 Espada custava dinheiro. Peter não tinha dinheiro. O pai tinha, ou devia ter. Dominic Caelis passava meses no mar e voltava com o casaco cheirando a sal e histórias que nunca contava inteiras. Corsário, ele dizia, quando alguém perguntava. Peter conhecia a palavra e sabia que não era a mesma coisa que pirata, mas uma parte dele, a parte que ainda achava que mapa tinha X, se recusava a aceitar a diferença.
 
@@ -124,6 +126,10 @@ Peter olhou. O gume estava cego, mordido em vários pontos, como se tivesse bati
 
 Ele riu. Não conseguiu evitar e também não tentou. Era uma risada meio boba, de quem achou exatamente a coisa que não sabia que estava procurando.
 
+— Ainda bem que você tava aqui pra ver isso.
+
+*Eu sempre tô aqui pra ver.* E logo, antes que ficasse sério demais: *Agora para de babar na lâmina.*
+
 — Não tem cabo.
 
 *Cabo a gente faz.*
@@ -182,7 +188,7 @@ Peter não perguntou por que o Sam não ia deixar. Achou que o irmão sabia exat
 
 O Sam demorou um pouco pra responder, o que era raro.
 
-*Amanhã você lixa e eu fico do lado. Se der errado, eu tô aqui. Sempre tô.*
+*Amanhã quem lixa é você. Eu fico do lado. Vai no seu ritmo, e se escorregar eu seguro. Sempre seguro.*
 
 Peter ficou mais um tempo olhando a lâmina sob a lâmpada. Pela primeira vez naquela tarde, não estava irritado.
 
@@ -191,12 +197,13 @@ Peter ficou mais um tempo olhando a lâmina sob a lâmpada. Pela primeira vez na
 Ninguém naquela casa conhecia o nome que a lâmina tinha recebido no mar. O garoto ia dar a ela outro, e ela ia atender por ele sem reclamar, como atendem as boas ferramentas. Não ia durar para sempre. Mas ia durar o bastante.
 
 ## Liberdades tomadas
-> Da versão 1, já aprovadas e registradas no vault: Cecilie e Diane saindo juntas e a Diane recusando; pano encerado no último baú; itens do sótão; Peter não reconhece o φ; Peter decide pedir ao Dom; "voz do abrigo" do Sam.
+> Já aprovadas e registradas no vault (v1): Cecilie e Diane saindo juntas e a Diane recusando; pano encerado no último baú; itens do sótão; Peter não reconhece o φ; Peter decide pedir ao Dom; "voz do abrigo" do Sam.
 
-Novas na versão 2:
-- A Cecilie ri da piada do Peter; a Diane bagunça o cabelo dele, gesto que ele odeia, e promete trazer algo bonito da caverna. Detalhe de cena.
-- Conteúdo dos dois pensamentos intrusivos do Sam: um machista leve e protetor (deixar duas minas irem sozinhas é perigoso) e um de risco (pendurar no gancho quebrado). Os dois recusados. Detalhe de cena.
-- Diálogo de agradecimento na bancada (momento wholesome) e o fecho focal ecoando o "estava bastante irritado" do cronista. Detalhe de cena.
+Detalhes de cena (nenhum afeta o vault):
+- A Cecilie ri da piada do Peter; a Diane bagunça o cabelo dele e promete trazer algo bonito da caverna.
+- Conteúdo dos dois pensamentos intrusivos do Sam: um machista leve e protetor (deixar duas minas irem sozinhas é perigoso) e um de risco (pendurar no gancho quebrado). Os dois recusados.
+- Dois momentos de agradecimento do Peter (no sótão e na bancada) e a resposta do Sam no padrão "vai que eu seguro".
+- Fecho focal ecoando o "estava bastante irritado" do cronista.
 
 ## Em aberto contornado
 - Momento do nome "Sickleblade" — a lâmina não é nomeada; o cronista só diz que o garoto ia dar outro nome.
