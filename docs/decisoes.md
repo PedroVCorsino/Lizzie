@@ -11,7 +11,7 @@
 **Consequências:**
 - O fluxo de leitura é vault → Lizzie.
 - A Lizzie nunca escreve no vault. O que um conto inventa e for aprovado vira proposta em `propostas-vault.md`.
-- **Pendente:** confirmar que o clone do vault só pra leitura, sem commit nem push, fica liberado como regra fixa deste projeto.
+- **Confirmado pelo Pedro (2026-12-11):** clonar o vault só pra leitura, sem commit nem push, é liberado como regra fixa da Lizzie.
 
 ## D-002 — Perfis de estilo por eixos, como inspiração
 
@@ -44,3 +44,11 @@
 **Limite:** otimizar é tirar explicação e deixar instrução direta, não abreviar ou comprimir texto. Abreviação e notação críptica pioram a leitura do modelo.
 
 **Fora do escopo:** `README.md` e `docs/` continuam pra humano.
+
+## D-006 — Narrador híbrido: cronista + focal
+
+**Decisão (Pedro):** cenas com personagem de POV usam 3ª pessoa próxima com focal por cena (estilo Heróis do Olimpo). Cenas sem POV específico usam um cronista com persona, de fora do mundo (estilo O Hobbit). O deboche vem dos personagens, não do narrador.
+
+**Consequências:** o cronista fica sóbrio e curto (moldura, transição, panorama); o humor mora no indireto livre e no diálogo. Troca de modo só em quebra de seção. Detalhes e convenções provisórias em `guia/narrativa.md`.
+
+**Risco:** costura de tom entre os dois modos. O conto-piloto serve pra testar isso.
