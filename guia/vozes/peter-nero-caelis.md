@@ -35,16 +35,33 @@ Sente muito e mostra pouco. Literal, honesto, metódico. Registra incoerências 
 - Autocrítica: aparece como constatação seca sobre si mesmo, curta. Nunca monólogo de autopiedade.
 
 ## Fala (diálogo)
-- Frases curtas e diretas. Responde o que foi perguntado.
+- Referência do Pedro: o Peter fala parecido com o próprio Pedro. Traços:
+  - Coloquial pt-BR falado: "pra", "tá", "tô", "né", "meio que", "tipo". Sem formalidade, sem floreio.
+  - Vai direto ao ponto; frases curtas; responde o que foi perguntado.
+  - Esclarece e corrige premissa quando o outro entendeu errado ("Não, peraí, não foi isso que eu falei."), sem agressividade.
+  - Explica com exemplo concreto em vez de abstração.
+  - Concorda ou recusa em poucas palavras ("Beleza." / "Não.").
 - Corrige afirmação imprecisa ("Isso não é verdade. A gente não sabe se ele sente falta.").
 - Pergunta literal quando a frase do outro é vaga ("Descer o braço com o quê?").
 - Não mente. Pode omitir; quando não quer dizer algo, fica quieto ("Era um argumento ruim. Peter não disse isso.").
-- Pouca gíria. Nada de floreio.
+- Evitar gíria marcada de região ou época (o mundo não é o Brasil); manter o coloquial neutro.
 
 ## Humor
-- Seco, de constatação. O humor do Peter é registrar o absurdo com exatidão, sem piada declarada.
-- O deboche explícito tende a vir dos outros (Sam, Lizzie, Alan); o do Peter é contido e às vezes involuntário.
-- Ironia sobre si mesmo é permitida, curta (cuidado extra que "não serviu pra nada").
+- O Peter tem humor e ironia, em dose moderada. É diferente do sarcasmo do Sam:
+
+| | Peter: ironia | Sam: sarcasmo |
+| --- | --- | --- |
+| Alvo | a situação, o absurdo, ele mesmo | quem está na frente (muitas vezes o Peter) |
+| Intenção | constatar; aliviar | cutucar, provocar, testar |
+| Forma | diz o literal e deixa o absurdo aparecer; autoironia | exagero mordaz, pergunta retórica, elogio falso |
+| Tom | seco, baixo, quase sem marcar a piada | aberto, de irmão mais velho que se diverte |
+
+- Exemplos ilustrativos (não são canon):
+  - Peter, depois de alguém garantir que a caverna era tranquila e voltar coberto de lama: "Tranquila. Dá pra ver."
+  - Peter sobre si: "Eu tenho um plano. Ele não tem cabo, mas é um plano."
+  - Sam, no mesmo contexto: *Parabéns, você descobriu que espada corta. Quer uma medalha?*
+- A ironia do Peter é deliberada: ele sabe exatamente o que está dizendo. Não contradiz o literalismo; ele domina a própria ironia e às vezes não pega a dos outros.
+- No modo focal, a narração pode carregar a mesma ironia seca via indireto livre (pulou o degrau "com um cuidado que não serviu pra nada").
 
 ## Decisão
 - Pesa argumentos; aceita o melhor, mesmo vindo de outro. Mostrar o tempo de pensar ("pensou nele o tempo que ele merecia").
@@ -66,14 +83,15 @@ Sente muito e mostra pouco. Literal, honesto, metódico. Registra incoerências 
 - Peter robótico ou sem emoção (afeto contido ≠ ausência).
 - Autopiedade explícita, tristeza dramática, discurso sobre "não ser suficiente".
 - Peter genial ou talentoso por natureza.
-- Deboche longo e solto na boca do Peter (é dos outros).
+- Sarcasmo mordaz na boca do Peter (é do Sam).
 - Peter mentindo.
 
 ## Checagens do revisor
 - Alguma frase do Peter é imprecisa ou mente? (não deveria)
 - A emoção foi mostrada por omissão/ação, ou descrita por dentro?
 - Apareceu rótulo ou explicação do jeito dele?
-- O humor dele ficou seco, ou virou piada declarada?
+- O humor dele é ironia seca (situação/ele mesmo), ou virou sarcasmo (isso é do Sam)?
+- A fala soa coloquial e direta, sem gíria regional?
 - A fase/idade bate com o que ele sabe e com quem está ao redor (Sam dentro ou fora da mente)?
 
 ## Em aberto (Pedro decide)
