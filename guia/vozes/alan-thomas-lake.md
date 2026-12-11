@@ -62,9 +62,20 @@ Indicadas pelo Pedro (2026-12-11). Pegar traços, nunca falas, bordões, cenas o
 - Dislexia no focal: texto escrito é esforço e vergonha (carta, decreto, mapa com legenda). Ele prefere ouvir. Memoriza o que ouve e cita de memória.
 
 ## Fala (diálogo)
-Proposta a validar em conto (base: Allen Walker + Vegeta + Sasuke, indicada pelo Pedro):
-- **Padrão: educado e correto.** Fala de quem foi treinado pra corte: frase completa, vocabulário cuidado, cortesia ("Com licença", "Obrigado, de verdade"). Usa menos contração coloquial que o Peter ("para", "está", menos "pra/tá/tô"). Contraste deliberado com o Peter coloquial.
-- **Quando racha (orgulho, rival, provocação):** curto, cortante, seguro de si. Afirmação, não pergunta. Orgulho de príncipe sem grito.
+**Decidido pelo Pedro (2026-12-11):** o Alan é de outro país, de um povo colonizador. A fala dele soa antiquada pra idade e às vezes meio poética. Referência: a impressão que um paulista tem de quem é de Belém do Pará (português "de antigamente", bonito e um pouco fora de época).
+- Plausibilidade: Borealis espalhou a língua pelo continente e depois se isolou. A ilha conservou a forma antiga; nas ex-colônias a língua mudou. Pros outros, o príncipe fala como os avós deles, ou como os livros.
+
+Marcadores (proposta a validar em conto):
+- **"Tu" com a conjugação completa** ("tu foste", "tu sabes", "não te preocupes"), onde o Peter diz "você" ou "cê". É o marcador principal; manter consistente.
+- Formas inteiras, sem contração: "para", "está", "estou", nunca "pra/tá/tô".
+- Vocabulário um pouco antigo ou de livro, sem virar caricatura: "deveras", "porventura", "outrora", "decerto". No máximo uma palavra dessas por fala; o efeito é tempero.
+- Às vezes meio poeta: imagem ou metáfora no meio de uma frase comum, dita com naturalidade ("O mar está de mau humor hoje"). Ele não percebe que soa bonito.
+- Sem mesóclise e sem "vós": antiquado, não arcaico de teatro.
+- Os outros notam. Pode virar munição de provocação entre ele e o Peter (quem usa e como: decidir em conto).
+
+Base de personalidade (Allen Walker + Vegeta + Sasuke, indicada pelo Pedro):
+- **Padrão: educado e cortês.** Frase completa, cortesia de corte ("Com licença", "Agradeço-te, de verdade").
+- **Quando racha (orgulho, rival, provocação):** curto, cortante, seguro de si. Afirmação, não pergunta. O registro antigo continua; fica só mais seco. Orgulho de príncipe sem grito.
 - Discurso decorado: memória auditiva forte; em público pode soar ensaiado, porque é.
 - Não grita, não xinga em público. A ameaça dele é calma.
 - Nunca grosseiro com quem é mais fraco (código de honra de Borealis). O desprezo dele, quando existe, é pela fraqueza de quem deveria ser forte.
@@ -82,7 +93,7 @@ Proposta a validar em conto (base: Allen Walker + Vegeta + Sasuke, indicada pelo
 | Tom | baixo | aberto, de irmão | seguro, orgulhoso |
 
 - Exemplos ilustrativos (não são canon):
-  - Alan, depois de vencer o Peter num treino: "Melhor de três. Pra você ter a chance de empatar."
+  - Alan, depois de vencer o Peter num treino: "Melhor de três, então. Para que tenhas ao menos a chance de empatar."
   - Peter, no mesmo contexto: "Você ganhou duas de cinco. Tá contando errado."
 
 ## Expressão por público
@@ -112,12 +123,13 @@ Proposta a validar em conto:
 - Rótulos clínicos ou explicação de anedonia, dislexia ou esquizofrenia na narração (Era 4 não tem os termos).
 - Tratar as percepções como prova de loucura ou como prova do sobrenatural; o texto não decide pelo leitor. Lembrar que no mundo existe psicose real que não é sobrenatural.
 - Vegeta literal: gritos, insultos, desprezo pelos fracos.
-- Alan coloquial como o Peter (a fala dele é mais formal).
+- Alan coloquial como o Peter (a fala dele é antiquada, com "tu" conjugado).
+- Alan caricato: arcaísmo em toda frase, "vós", mesóclise, teatro.
 
 ## Checagens do revisor
 - A emoção mostrada pelo Alan é performance (sabida pelo focal) ou foi escrita como sentida de verdade sem motivo de intensidade?
 - O que ele sente de verdade vem de intensidade (luta, risco, vitória, perigo) ou do dever com o Chris?
-- A fala está mais formal que a do Peter? Rachou pra orgulho só diante do rival ou de provocação?
+- A fala usa "tu" com conjugação completa e soa antiquada sem virar caricatura? Rachou pra orgulho só diante do rival ou de provocação?
 - A provocação é de rival (disputa) e não sarcasmo (Sam) ou ironia (Peter)?
 - Algum trecho revela ou explica o spoiler?
 - Texto escrito aparece como esforço pra ele?
