@@ -1,7 +1,7 @@
 ---
 titulo: Três golpes
 era: 4
-versao: 2
+versao: 3
 personagens: [Alan Thomas Lake, Peter Nero Caelis, Sam Caelis]
 artefatos: [Chrisward, Sickleblade]
 locais: []
@@ -22,7 +22,7 @@ fontes:
 canon: b4182b3
 guia: narrativa v0
 status: rascunho
-palavras: 1178
+palavras: 1345
 ---
 
 Há duelos que decidem guerras e duelos que decidem jantares. Os mais honestos são os que não decidem nada: dois garotos, duas lâminas, uma tarde sem nenhum adulto prestando atenção. Ninguém ganha coisa alguma com eles, e é por isso que cada um dos dois dá tudo o que tem.
@@ -77,6 +77,8 @@ Durou o tempo de uma respiração. Depois a tarde voltou a ser a tarde.
 
 Alan soltou a lâmina do gancho com um giro de pulso, endireitou-se e encostou a ponta da Chrisward no ombro de Peter, devagar. Não precisava de pressa. O garoto tinha gastado o truque.
 
+Em dois anos, ninguém tinha prendido a Chrisward. Nem os homens do pai, com o dobro do tamanho do garoto e dez vezes os anos de espada. Um menino de treze anos, com uma faca de barco crescida, tinha achado o caminho na terceira troca. Alan guardou isso num lugar de onde não precisasse sair em voz alta.
+
 — Quatro — disse Alan.
 
 E percebeu que queria mais um.
@@ -103,6 +105,8 @@ Peter sentiu o ferro frio encostar no ombro e não se mexeu. Ia ser falta de edu
 
 Alan olhou para ele por um tempo. Depois sorriu. Peter já tinha visto o Alan perto de outras pessoas: lá ele sorria exatamente quando uma pessoa sorriria, nem um segundo antes, nem um depois, o sorriso mais pontual que Peter conhecia. Aqui não. Aqui o Alan sorria fora de hora, no meio de uma frase sem graça nenhuma. Peter não sabia o que fazer com essa informação, então só guardou.
 
+Na conta que ele fazia de cabeça desde o primeiro treino, aquilo deixava o placar em dezenove a três. Para o Alan. Peter não tinha contado a conta pra ninguém, nem pro Sam, que sabia mesmo assim.
+
 Mas, um pouco antes, com a ponta da Chrisward presa no chão, o rosto do Alan tinha feito outra coisa. Não era sorriso. Era mais parecido com quem acorda.
 
 *Ele gostou de perder*, disse o Sam.
@@ -118,6 +122,8 @@ Mas, um pouco antes, com a ponta da Chrisward presa no chão, o rosto do Alan ti
 Peter não riu em voz alta. Quase.
 
 — Mais um — disse Alan. Já estava de volta à guarda, a espada numa mão, a esquerda solta. — Agora sem o gancho.
+
+Peter olhou aquela guarda e sentiu a mesma raiva de sempre. Era a coisa mais firme que ele já tinha visto alguém fazer com uma espada: nada sobrando, nada faltando, o corpo inteiro parado em volta de uma lâmina que não tremia. Ele tinha passado tardes no quintal tentando ficar daquele jeito. Nunca ia dizer isso pro Alan.
 
 — Por que sem o gancho?
 
@@ -147,7 +153,11 @@ Peter olhou para os próprios pés. Era verdade. Ele não tinha percebido, e fic
 
 Peter levantou a Sickleblade, segurando um pouco mais para trás no cabo, do jeito que o Sam tinha mostrado, e dessa vez se obrigou a ficar parado no lugar.
 
-— Cinco — disse ele. — Contando o seu erro.
+— Cinco — disse ele. — Contando o seu erro. E esse eu ganho.
+
+— Tu não ganhas nem em cinquenta.
+
+— Cinquenta e um, então.
 
 Alan não respondeu. Mas, antes de atacar, sorriu de novo, sem motivo nenhum, do jeito que só sorria ali. Peter guardou isso também.
 
@@ -160,6 +170,8 @@ Alan não respondeu. Mas, antes de atacar, sorriu de novo, sem motivo nenhum, do
 - O Alan percebe que "queria mais um" — idem.
 - O Peter nota que o sorriso do Alan é pontual com os outros e fora de hora com ele — mostra a performance e a exceção (com o Peter, o Alan sente de verdade).
 - O Sam chama o Alan de "seu amigo" e o Peter nega — mostra os amigos que não sabem que são.
+- Placar de cabeça do Peter: dezenove a três pro Alan — mostra a rivalidade (decidido pelo Pedro na releitura da v2: rivais de verdade); o número é invenção.
+- Admiração não dita dos dois lados: o Alan pela foice (ninguém tinha prendido a Chrisward em dois anos, nem os homens do rei Thomas), o Peter pela guarda do Alan (treina escondido no quintal pra copiar) — decidido pelo Pedro; detalhes inventados.
 - O Alan aceita o argumento do Peter ("Tens razão") — mostra que o Peter, mesmo sem ser freio de propósito, consegue frear com argumento.
 
 ## Em aberto contornado

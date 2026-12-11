@@ -18,3 +18,4 @@ Liberdades tomadas nos contos e aprovadas pelo Pedro na releitura, esperando vir
 | `guia/vozes/alan-thomas-lake.md` | Alan seguro de si (arrogante sem freio); fala sozinho analisando, ligado à dislexia | Personagens/Alan Thomas Lake.md (Psicologia) | registrada no vault (`90ba779`) |
 | `guia/vozes/alan-thomas-lake.md` | Alan gentleman e machista por cavalheirismo/criação (cultura de Borealis) | Personagens/Alan Thomas Lake.md (Psicologia) | registrada no vault (`b4182b3`) |
 | `contos/era-4/2026-12-11-tres-golpes.md` | Peter e Alan: melhores amigos que não sabem que são; com o Peter, o Alan se sente bem de verdade (exceção à anedonia) | Personagens/Alan Thomas Lake.md, Personagens/Peter Nero Caelis.md | registrada no vault (`e5fe8fd`) |
+| `contos/era-4/2026-12-11-tres-golpes.md` | Peter e Alan rivais de verdade, com admiração mútua não dita | Personagens/Alan Thomas Lake.md, Personagens/Peter Nero Caelis.md (Laços) | registrada no vault (`1b1222f`) |

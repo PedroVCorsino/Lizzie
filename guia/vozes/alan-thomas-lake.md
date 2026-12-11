@@ -1,7 +1,7 @@
 ---
 personagem: Alan Thomas Lake
 nota_vault: Personagens/Alan Thomas Lake.md
-canon: e5fe8fd
+canon: 1b1222f
 fases:
   13-anos: rascunho (só canon, sem conto)
   adolescente: rascunho (só canon, sem conto)
@@ -142,6 +142,8 @@ Proposta a validar em conto:
 ## Com o Peter (decidido pelo Pedro, 2026-12-11)
 - Melhores amigos que não sabem que são amigos. Se dão bem; nenhum dos dois chama aquilo de amizade (é "treino", "rivalidade"). Se alguém disser que são amigos, negam.
 - Dinâmica de referência: Naruto e Sasuke no Naruto clássico (não Shippuden); Sora e Riku no Kingdom Hearts 1.
+- **Rivais de verdade** (decidido pelo Pedro, 2026-12-11): a amizade não apaga a disputa. Os dois querem ganhar um do outro, contam vitória, se provocam nos dois sentidos.
+- **Admiração mútua não dita:** cada um admira algo no outro e nunca diz. O Alan admira no Peter o que ele faz sem talento de berço (o esforço, as soluções improvisadas). A admiração aparece só no focal de quem admira, nunca em fala.
 - **Exceção à anedonia:** o Peter é uma das poucas pessoas com quem o Alan se sente bem de verdade, e até feliz. Com ele, o Alan não performa: o sorriso sai fora de hora, a risada escapa, a provocação é prazer real.
 - Na narração focal do Alan: o contraste entre o vazio com os outros e o bem-estar com o Peter, sem nomear como amizade nem como felicidade. Ele mesmo não entende bem.
 - Vista do Peter: ele nota que o Alan é diferente perto dele, sem tirar conclusão.
@@ -172,7 +174,7 @@ Proposta a validar em conto:
 - O machismo do Alan aparece como cavalheirismo/protocolo de Borealis, com reação de outros personagens e sem endosso da narração?
 - Tem alguém na cena freando o Alan? Se não, a arrogância apareceu (como certeza, não como grosseria)?
 - A emoção mostrada pelo Alan é performance (sabida pelo focal), ou é sentida de verdade por causa de intensidade ou do Peter?
-- Com o Peter, nenhum dos dois chama aquilo de amizade?
+- Com o Peter, nenhum dos dois chama aquilo de amizade? A rivalidade está presente? A admiração ficou só no focal, sem ser dita?
 - O que ele sente de verdade vem de intensidade (luta, risco, vitória, perigo) ou do dever com o Chris?
 - A fala usa "tu" com conjugação completa e soa antiquada sem virar caricatura? Rachou pra orgulho só diante do rival ou de provocação?
 - A provocação é de rival (disputa) e não sarcasmo (Sam) ou ironia (Peter)?
