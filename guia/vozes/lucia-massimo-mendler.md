@@ -39,12 +39,20 @@ A santa que todo mundo vê e a menina aventureira e boêmia que ela é por dentr
 - Sangue Massimo (Iovis/Maximus): traço de linhagem de **extroversão extrema** e **dificuldade de entender a monogamia**. Não é transtorno. Na Lucia, choca com a criação na Igreja da Chama Púrpura.
 - Arquétipo (vault/memória do Pedro): começa clériga/maga branca, termina monja; a "princesa" que todos protegem e que se mete em encrenca protegendo os outros; diplomática, magnética. "Meio que a Aerith" (FFVII), puxada pra ser mais protagonista.
 
-## Referência de personagem (inspiração, não cópia)
-Indicada pelo Pedro: **Aerith (Final Fantasy VII)**. Outras referências: em aberto (Pedro decide).
+## Referências de personagem (inspiração, não cópia)
+Indicadas pelo Pedro (2026-12-11): **a típica menina numa história de meninos.** Aerith é uma referência entre várias, não a principal. Pegar traços, nunca falas, bordões, cenas ou arcos. Colunas "Pegar" e "Não pegar": proposta a validar pelo Pedro.
 
 | Referência | Pegar | Não pegar |
 | --- | --- | --- |
-| Aerith (FFVII) | Bondade com leveza, sem solenidade; sabe algo sobre si que os outros não sabem (ou sente que tem algo); presença que puxa o grupo; ligação com flores e vida (eco das flores de amendoeira do bastão); provocação doce com os rapazes | O destino trágico como dela (o "sim e não" é da Lucia da Timeline de Ástríðr; ver Spoiler); vendedora de flores; romance com o protagonista (ela termina com o Alan) |
+| Annabeth Chase (Percy Jackson) | A menina do trio que não é coadjuvante: inteligente, decidida, briga de igual pra igual com os meninos; orgulho; quer ser levada a sério; apego a alguém perdido que ela acha que pode salvar (eco do complexo de salvadora) | Romance com o protagonista (a Lucia termina com o Alan); estrategista fria; mãe deusa |
+| Haruno Sakura (Naruto) | A menina do time com dois rivais; gosta do rival frio e talentoso, não do protagonista (eco direto: Lucia e Alan, não Peter); cura e força absurda (eco do proto-anjo com força kryptoniana); faz a ponte entre os dois meninos | Fase fangirl inútil; bater no protagonista como piada; amor não correspondido por anos |
+| Hermione Granger (Harry Potter), um pouco | A certinha que segue regra, quer acertar e faz tudo certo, e aprende a quebrar regra (eco da santa que aprende a mentir); termina com o amigo do protagonista, não com ele | Sabe-tudo de sala de aula; mandona; protagonismo de livro |
+| Aerith (FFVII) | Bondade com leveza, sem solenidade; sente que tem algo diferente nela; presença que puxa o grupo; ligação com flores e vida (eco das flores de amendoeira do bastão); provocação doce com os rapazes | O destino trágico como dela (o "sim e não" é da Lucia da Timeline de Ástríðr; ver Spoiler); vendedora de flores; romance com o protagonista |
+
+### Como isso se encaixa
+- Annabeth e Sakura dão a menina do trio que luta de igual e se impõe. Hermione dá a certinha que aprende a quebrar regra. Aerith dá a leveza e o "algo diferente nela".
+- Padrão em comum: Sakura e Hermione terminam com o amigo/rival do protagonista, não com ele. É o caminho da Lucia (Alan, não Peter).
+- Traço central da referência: ela está num grupo de meninos e não é a "menina do grupo"; tem arco próprio.
 
 ## Dupla face (proposta a validar em conto)
 | Camada | Como aparece |
@@ -117,7 +125,7 @@ Proposta a validar em conto:
 - Algum trecho revela o spoiler (Lucy, Nero = Peter, Timeline de Ástríðr)?
 
 ## Em aberto (Pedro decide)
-- Referências de personagem além da Aerith.
+- Validar colunas "Pegar/Não pegar" das referências (Annabeth, Sakura, Hermione, Aerith).
 - Fala: registro, regionalismo, marcadores.
 - Humor: tipo, alvo, tom.
 - Como ela trata o Peter de 13–15 anos (sem saber que ele é o Nero).
