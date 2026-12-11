@@ -7,7 +7,7 @@ artefatos: [Sickleblade, Chrisward]
 locais: []
 partes:
   - contos/era-4/2026-12-11-tres-golpes.md (v5)
-  - contos/era-4/2026-12-11-cinquenta-e-um.md (v5)
+  - contos/era-4/2026-12-11-cento-e-um.md (v5)
 canon: 067f391
 guia: narrativa v0
 status: rascunho
