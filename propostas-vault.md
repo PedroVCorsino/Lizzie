@@ -12,3 +12,4 @@ Liberdades tomadas nos contos e aprovadas pelo Pedro na releitura, esperando vir
 | `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | Aos 13 anos o Peter não reconhece o φ de Thalassia | Personagens/Peter Nero Caelis.md | registrada no vault (`3bc62ac`) |
 | `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | O Peter decide pedir ao Dom, quando ele voltar, pra ficar com a lâmina | Artefatos/Sickleblade.md / Personagens/Dominic Caelis.md | registrada no vault (`3bc62ac`) |
 | `contos/era-4/2026-12-11-a-coisa-no-sotao.md` | O Sam tem uma "voz do abrigo": muda de tom quando para de brincar | Personagens/Sam Caelis.md | registrada no vault (`3bc62ac`) |
+| `guia/vozes/peter-nero-caelis.md` | Afeto contido do Peter é com estranhos/público; com amigos e família ele é expressivo e ele mesmo | Personagens/Peter Nero Caelis.md (Psicologia e neurodivergência) | aprovada, aguardando registro |

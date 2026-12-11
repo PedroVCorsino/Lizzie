@@ -16,12 +16,12 @@ status: rascunho
 # Voz: Peter Nero Caelis
 
 ## Essência
-Sente muito e mostra pouco. Literal, honesto, metódico. Registra incoerências nos outros sem comentar em voz alta. Acha, no fundo, que não é suficiente, e nunca diz isso.
+Expressivo com quem conhece, fechado com quem não conhece. Literal, honesto, metódico. Registra incoerências nos outros sem comentar em voz alta. Acha, no fundo, que não é suficiente, e nunca diz isso.
 
 ## Base no canon (não contradizer)
 - Autismo nível 1 de suporte; Era 4 não tem o rótulo, os outros o leem como estranho, frio ou arrogante.
 - Distimia: tudo custa mais; autocrítica constante; crença de fundo "não sou suficiente". Acha que isso é a personalidade dele.
-- Afeto contido, não anedonia: sente muito, não demonstra.
+- Afeto contido, não anedonia: sente muito. Contido com estranhos e em público; com amigos e família é ele mesmo, expressivo (esclarecimento do Pedro, 2026-12-11; a nota do vault ainda diz só "não demonstra").
 - Literal e honesto: quando diz algo, é verdade.
 - Masking: funciona em público, paga depois, sozinho.
 - Esgrima como interesse específico: esforço obsessivo, não talento.
@@ -31,8 +31,19 @@ Sente muito e mostra pouco. Literal, honesto, metódico. Registra incoerências 
 - Percebe detalhes concretos e exatos (a hora no relógio, qual degrau range, o peso puxando pra frente). Números e medidas aparecem naturalmente.
 - Registra o que as pessoas dizem ao pé da letra e nota quando a frase não bate com a intenção. A narração constata; não explica nem julga longamente.
 - Ordem e método aparecem como ação (abrir caixa por caixa, da esquerda pra direita), nunca como explicação.
-- Emoção forte: nomear que existe e que ele não sabe nomear ou não mostra. Nunca descrever o sentimento por dentro em detalhe. Nunca lágrimas fáceis.
+- Emoção forte: depende de quem está na cena (ver "Expressão por público"). Com estranhos, nomear que existe e que ele não mostra. Com quem é próximo, ele mostra: se empolga, brinca, reclama, abraça, fica bravo em voz alta. Nunca lágrimas fáceis.
 - Autocrítica: aparece como constatação seca sobre si mesmo, curta. Nunca monólogo de autopiedade.
+
+## Expressão por público
+| Quem está na cena | Como o Peter é |
+| --- | --- |
+| Estranhos, público, autoridade | Masking: normalidade forçada, frases curtas, pouca emoção visível, ironia quase invisível. Paga depois, sozinho. Lido como frio, estranho ou arrogante |
+| Conhecidos ainda não próximos | Transição: educado, honesto, se solta aos poucos; a ironia aparece antes do afeto |
+| Amigos e família (Sam, irmãs, Dom, depois Alan, Lucia, Judy, Lizzie...) | Ele mesmo: expressivo, brincalhão, empolgado (energia Finn/Tidus), demonstra carinho e irritação abertamente, implica e aceita implicância |
+| Sozinho | O custo do masking aparece; autocrítica da distimia mais presente |
+
+- A virada de "estranho" pra "próximo" é um evento: mostrar o momento em que ele relaxa com alguém.
+- Manipulação da Mary (15–16): ela explora exatamente essa abertura com quem ele considera família.
 
 ## Fala (diálogo)
 - Referência do Pedro: o Peter fala parecido com o próprio Pedro. Traços:
@@ -73,8 +84,8 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 | Tidus (Final Fantasy X) | Pai ausente e famoso que ele quer superar ou negar (eco do Dom corsário); alegria de fachada que cobre medo (masking); honestidade emocional quando cai a fachada; existência ligada a sonho/crença (eco de "crença manifesta realidade" e da tulpa) | Narração em 1ª pessoa retrospectiva (o guia usa cronista + focal); chorar/reclamar em voz alta como padrão |
 
 ### Como isso se encaixa no Peter
-- Base continua sendo afeto contido. As referências entram como: sinceridade (Finn), moral e pesquisa (Sam W.), fachada que cai (Tidus).
-- Masking = a fachada do Tidus, mas mais quieta: o Peter não força alegria, força normalidade.
+- Com os próximos, a expressividade de Finn e Tidus entra inteira. Com estranhos, o masking: a fachada do Tidus, mas mais quieta (o Peter não força alegria, força normalidade).
+- Sinceridade (Finn) e moral/pesquisa (Sam W.) valem com todo mundo.
 - Os três têm problema com o pai; no Peter, isso é o Dom ausente e romantizado (corsário/pirata).
 
 ## Decisão
@@ -95,6 +106,7 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 ## Evitar
 - Rótulos clínicos ou explicação de autismo/distimia na narração.
 - Peter robótico ou sem emoção (afeto contido ≠ ausência).
+- Peter fechado com amigos e família (com eles ele é expressivo).
 - Autopiedade explícita, tristeza dramática, discurso sobre "não ser suficiente".
 - Peter genial ou talentoso por natureza.
 - Sarcasmo mordaz na boca do Peter (é do Sam).
@@ -102,14 +114,14 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 
 ## Checagens do revisor
 - Alguma frase do Peter é imprecisa ou mente? (não deveria)
-- A emoção foi mostrada por omissão/ação, ou descrita por dentro?
+- O nível de expressão bate com quem está na cena (estranho vs. próximo vs. sozinho)?
+- A emoção foi mostrada por ação/fala, ou descrita por dentro?
 - Apareceu rótulo ou explicação do jeito dele?
 - O humor dele é ironia seca (situação/ele mesmo), ou virou sarcasmo (isso é do Sam)?
 - A fala soa coloquial e direta, sem gíria regional?
 - A fase/idade bate com o que ele sabe e com quem está ao redor (Sam dentro ou fora da mente)?
 
 ## Em aberto (Pedro decide)
-- Finn e Tidus são mais expressivos que o Peter da ficha. Quanto dessa expressividade entra: só quando a fachada cai, ou ele é mais aberto do que a ficha diz?
 - Como a voz muda aos 15–16 e aos 20+.
 - Se o Peter fala sozinho em voz alta também na frente dos outros (o que os outros veem quando ele fala com o Sam).
 - Como o masking aparece em cena pública (contraste com cenas sozinho).
