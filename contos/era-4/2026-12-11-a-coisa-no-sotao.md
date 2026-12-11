@@ -44,7 +44,7 @@ A Cecilie riu da porta. A Diane não. Ela bagunçou o cabelo dele do jeito que e
 
 A porta fechou. Os passos sumiram na rua.
 
-*Caverna não é lugar pra menina*, veio, sem ninguém chamar.
+*Deixar duas minas irem sozinhas pra uma caverna é perigoso*, veio, sem ninguém chamar.
 
 Peter fez uma careta pra cozinha vazia.
 
@@ -181,7 +181,7 @@ Ninguém naquela casa conhecia o nome que a lâmina tinha recebido no mar. O gar
 
 Novas na versão 2:
 - A Cecilie ri da piada do Peter; a Diane bagunça o cabelo dele, gesto que ele odeia, e promete trazer algo bonito da caverna. Detalhe de cena.
-- Conteúdo dos dois pensamentos intrusivos do Sam: um machista (caverna não é lugar pra menina) e um de risco (pendurar no gancho quebrado). Os dois recusados. Detalhe de cena.
+- Conteúdo dos dois pensamentos intrusivos do Sam: um machista leve e protetor (deixar duas minas irem sozinhas é perigoso) e um de risco (pendurar no gancho quebrado). Os dois recusados. Detalhe de cena.
 - O Sam diz "a gente divide os olhos": na fase tulpa, o Sam vê o que o Peter vê mesmo sem estar no controle. Afeta `Personagens/Sam Caelis.md`.
 
 ## Em aberto contornado

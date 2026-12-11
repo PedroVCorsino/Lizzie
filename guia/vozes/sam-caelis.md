@@ -1,7 +1,7 @@
 ---
 personagem: Sam Caelis
 nota_vault: Personagens/Sam Caelis.md
-canon: 9bad704
+canon: bc75cc2
 fases:
   tulpa: rascunho (validada em parte no conto-piloto)
   humano: rascunho (só canon, sem conto)
@@ -44,7 +44,9 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 - A ironia aparente: o Sam tem o tom mais duro dos dois irmãos e é o mais carinhoso.
 
 ## Defeitos (decidido pelo Pedro, 2026-12-11)
-- **Machismo:** do Dean. O Sam não é grosseiro; o machismo aparece em atitudes e ideias (o que "homem" faz, como trata mulher, papel de protetor), não em ofensa aberta.
+- **Machismo:** do Dean, mas **leve**: paternalista e protetor, não depreciativo (decidido 2026-12-11). Ele não diz que mulher não pode ou não consegue; diz que é perigoso deixá-las sozinhas, que alguém (homem) devia ir junto. Sem grosseria, sem ofensa aberta.
+  - Certo: "Deixar duas minas irem sozinhas pra uma caverna é perigoso."
+  - Errado (pesado demais): "Caverna não é lugar pra menina."
 - **Autodestruição:** do Dean. Descuido consigo mesmo, risco desnecessário, achar que o próprio valor é ser útil.
 - Regra de escrita (a mesma do vault: explicar, não justificar): a narração não endossa nem condena; mostra o defeito em ação e deixa outros personagens reagirem. O defeito tem custo na história.
 - Não anulam o resto: o Sam continua protetor, leal e carinhoso. Defeito ≠ "lado mau".
