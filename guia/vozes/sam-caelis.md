@@ -34,7 +34,7 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 
 | Referência | Pegar | Não pegar |
 | --- | --- | --- |
-| Dean Winchester (Supernatural) | Irmão mais velho que se define por proteger o mais novo; sarcasmo e implicância como forma de carinho; soldado por formação, prático e tático; esconde o que sente atrás da piada; acha que o próprio valor está em ser útil pro irmão | Grosseria e machismo; autodestruição (bebida, impulsividade suicida); carro, rock e bordões |
+| Dean Winchester (Supernatural) | Irmão mais velho que se define por proteger o mais novo; sarcasmo e implicância como forma de carinho; soldado por formação, prático e tático; esconde o que sente atrás da piada; acha que o próprio valor está em ser útil pro irmão; machismo; autodestruição | Grosseria; carro, rock e bordões |
 | Jake, o cão (Hora de Aventura) | Irmão mais velho tranquilo que acalma o caçula ansioso; sabedoria torta e prática dita como se fosse óbvia; leveza no meio do caos; corpo que muda de forma (eco da tulpa maleável pela crença) | Nonsense e absurdo constante; preguiça como traço central |
 | Samwise Gamgee (O Senhor dos Anéis) | Lealdade sem condição; coragem humilde de quem não se acha herói; praticidade (comida, ferramenta, chão); disposição de carregar o outro quando ele não aguenta (eco literal: o Sam assume o corpo quando o Peter não dá conta) | Servidão e hierarquia (o Sam não é subordinado, é o irmão mais velho); ingenuidade rústica |
 
@@ -42,6 +42,12 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 - Os pares espelham o Peter: Finn↔Jake, Sam Winchester↔Dean. O Sam é a metade "mais velha" das duplas que inspiram o Peter.
 - Dean dá o sarcasmo e a proteção; Jake dá a calma e a leveza; Samwise dá a lealdade e o "eu te carrego".
 - A ironia aparente: o Sam tem o tom mais duro dos dois irmãos e é o mais carinhoso.
+
+## Defeitos (decidido pelo Pedro, 2026-12-11)
+- **Machismo:** do Dean. O Sam não é grosseiro; o machismo aparece em atitudes e ideias (o que "homem" faz, como trata mulher, papel de protetor), não em ofensa aberta.
+- **Autodestruição:** do Dean. Descuido consigo mesmo, risco desnecessário, achar que o próprio valor é ser útil.
+- Regra de escrita (a mesma do vault: explicar, não justificar): a narração não endossa nem condena; mostra o defeito em ação e deixa outros personagens reagirem. O defeito tem custo na história.
+- Não anulam o resto: o Sam continua protetor, leal e carinhoso. Defeito ≠ "lado mau".
 
 ## Fala
 - Mais solto e mais seguro que o Peter; frase curta e afirmativa, às vezes imperativa ("Amanhã. Hoje você só olha.").
@@ -76,7 +82,8 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 ## Evitar
 - Sam como lado sombrio, voz intrusiva ou ameaça ao Peter.
 - Sarcasmo que humilha ou machuca de verdade.
-- Grosseria, machismo e autodestruição (vêm do Dean; não pegar).
+- Grosseria (o machismo dele não é ofensa aberta).
+- Narração endossando o machismo ou tratando a autodestruição como coisa legal.
 - Discurso emotivo longo.
 - Sam onisciente: ele sabe o que o Peter acredita que ele sabe; fora disso, erra.
 
@@ -86,8 +93,11 @@ Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
 - O Sam ajudou mais por ação que por discurso?
 - Algum saber do Sam vai além do que a crença do Peter permitiria (fase tulpa)?
 - Fala dele distinta da do Peter (mais segura, mais sarcástica, mais imperativa)?
+- Machismo/autodestruição aparecem como defeito com custo, sem endosso da narração e sem virar grosseria?
 
 ## Em aberto (Pedro decide)
+- Como machismo e autodestruição aparecem na fase tulpa, dentro da cabeça e do corpo de um garoto de 13 anos. Ideia: o machismo vem da imagem de "cara durão" que uma criança tem de irmão mais velho (crença manifesta realidade); a autodestruição seria arriscar o corpo que divide com o Peter, o que bate de frente com a proteção.
+- Como os dois defeitos aparecem na fase humano (ex.: "irmão de copo" do Max).
 - Expressão por público: como o Sam é com estranhos? Proposta: charme social fácil (estilo Dean) como masking dele, oposto do Peter que fecha.
 - O Sam tem apelido pro Peter?
 - O Sam sabe que é tulpa? (já em aberto no vault)
