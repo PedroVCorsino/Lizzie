@@ -2,16 +2,16 @@
 titulo: Cento e um
 era: 4
 tipo: fechado
-personagens: [Peter Nero Caelis, Alan Thomas Lake, Sam Caelis]
+personagens: [Peter Nero Caelis, Alan Thomas Lake, Sam Caelis, Luna]
 artefatos: [Sickleblade, Chrisward]
 locais: []
 partes:
-  - contos/era-4/2026-12-11-tres-golpes.md (v5)
-  - contos/era-4/2026-12-11-cento-e-um.md (v5)
+  - contos/era-4/2026-12-11-tres-golpes.md (v6)
+  - contos/era-4/2026-12-11-cento-e-um.md (v6)
 canon: 067f391
 guia: narrativa v0
 status: rascunho
-palavras: 2002
+palavras: 2110
 ---
 <!-- Versão fechada: junção das duas partes, sem notas. Liberdades e itens em aberto ficam nos arquivos das partes. -->
 
@@ -24,6 +24,8 @@ Aquela tarde não entrou em crônica nenhuma. Foi só um treino.
 O garoto Caelis segurava a espada como quem segura uma ferramenta, e Alan achou aquilo quase ofensivo.
 
 A lâmina era estranha, curva feito as de além-mar, com um gancho no dorso perto da ponta e uma argola no fim do cabo. Uma coisa de marinheiro, numa mão que mal fechava em volta do cabo.
+
+Na beira do campo, a labrador amarela do Caelis pulava em volta de coisa nenhuma, abanando o rabo para o ar.
 
 — Três golpes — disse Alan. — Termino em três, nanico.
 
@@ -96,6 +98,12 @@ O pé de trás. Mais atrás. O peso no pé de trás.
 *Calei*, disse o Sam, sem ofensa nenhuma na voz. *Seu amigo tá esperando.*
 
 *Não é meu amigo.*
+
+A Luna atravessou o campo trotando e sentou do lado de Peter, quase em cima do pé dele, a cabeça torta pra um ponto vazio à esquerda. O rabo varria a grama.
+
+*Oi, gorda*, disse o Sam. *Senta. Isso. Agora deita.*
+
+A Luna deitou.
 
 Peter mudou a mão de lugar no cabo, um pouco mais para trás. Firmou os pés. Não girou.
 
@@ -233,7 +241,17 @@ O nanico de boca aberta, a mão machucada em cima do peito. O príncipe do lado,
 
 O Sam sorriu.
 
-Queria ter um casaco. Queria ter braços, braços dele mesmo, pra jogar alguma coisa em cima do moleque antes que a umidade entrasse nos ossos e ele passasse a semana inteira fungando e reclamando. Não tinha. Ficou olhando.
+Queria ter um casaco. Queria ter braços, braços dele mesmo, pra jogar alguma coisa em cima do moleque antes que a umidade entrasse nos ossos e ele passasse a semana inteira fungando e reclamando. Não tinha.
+
+*Luna*, chamou.
+
+A cadela levantou a cabeça da grama, onde dormia encostada nas botas do Alan, e olhou direto pra ele.
+
+*Vai lá. Deita com ele.*
+
+Ela levantou, deu duas voltas e deitou colada no Pete, o focinho enfiado embaixo do braço dele.
+
+*Boa garota.*
 
 *Valeu, principezinho*, disse, pra ninguém. *Ele não ia admitir nem morto. Mas valeu.*
 

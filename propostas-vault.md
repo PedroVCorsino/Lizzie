@@ -22,3 +22,4 @@ Liberdades tomadas nos contos e aprovadas pelo Pedro na releitura, esperando vir
 | `contos/era-4/2026-12-11-tres-golpes.md` | Peter quer vencer o Alan sozinho (recusa o Sam); Alan, impressionado, fica sério pra não perder | Personagens/Peter Nero Caelis.md, Personagens/Alan Thomas Lake.md | registrada no vault (`9fd9f20`) |
 | `contos/era-4/2026-12-11-cento-e-um.md` | Fase tulpa: o Sam anda ao lado do Peter, invisível; o Peter só ouve | Personagens/Sam Caelis.md | registrada no vault (`8fc61be`) |
 | `contos/era-4/2026-12-11-cento-e-um.md` | Sam (tulpa) como fantasma: não toca em nada, não se afasta do Peter, não dorme | Personagens/Sam Caelis.md | registrada no vault (`067f391`) |
+| `contos/era-4/2026-12-11-cento-e-um.md` | Luna, labrador amarela do Peter e do Sam, vê e interage com o Sam | Personagens/Sam Caelis.md, Personagens/Peter Nero Caelis.md | registrada no vault (`4d8f5f6`) |

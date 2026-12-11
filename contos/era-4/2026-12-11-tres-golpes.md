@@ -1,7 +1,7 @@
 ---
 titulo: Três golpes
 era: 4
-versao: 5
+versao: 6
 personagens: [Alan Thomas Lake, Peter Nero Caelis, Sam Caelis]
 artefatos: [Chrisward, Sickleblade]
 locais: []
@@ -22,7 +22,7 @@ fontes:
 canon: 4970bd8
 guia: narrativa v0
 status: rascunho
-palavras: 767
+palavras: 832
 ---
 
 Há duelos que decidem guerras e duelos que decidem jantares. Os mais honestos são os que não decidem nada: dois garotos, duas lâminas, uma tarde sem nenhum adulto prestando atenção. Ninguém ganha coisa alguma com eles, e é por isso que cada um dos dois dá tudo o que tem.
@@ -34,6 +34,8 @@ Aquela tarde não entrou em crônica nenhuma. Foi só um treino.
 O garoto Caelis segurava a espada como quem segura uma ferramenta, e Alan achou aquilo quase ofensivo.
 
 A lâmina era estranha, curva feito as de além-mar, com um gancho no dorso perto da ponta e uma argola no fim do cabo. Uma coisa de marinheiro, numa mão que mal fechava em volta do cabo.
+
+Na beira do campo, a labrador amarela do Caelis pulava em volta de coisa nenhuma, abanando o rabo para o ar.
 
 — Três golpes — disse Alan. — Termino em três, nanico.
 
@@ -107,6 +109,12 @@ O pé de trás. Mais atrás. O peso no pé de trás.
 
 *Não é meu amigo.*
 
+A Luna atravessou o campo trotando e sentou do lado de Peter, quase em cima do pé dele, a cabeça torta pra um ponto vazio à esquerda. O rabo varria a grama.
+
+*Oi, gorda*, disse o Sam. *Senta. Isso. Agora deita.*
+
+A Luna deitou.
+
 Peter mudou a mão de lugar no cabo, um pouco mais para trás. Firmou os pés. Não girou.
 
 — Cinco — disse ele. — E esse eu ganho.
@@ -118,6 +126,8 @@ Peter mudou a mão de lugar no cabo, um pouco mais para trás. Firmou os pés. N
 Alan não sorriu dessa vez. Ergueu a Chrisward com as duas mãos.
 
 ## Liberdades tomadas
+- Luna, labrador amarela do Peter e do Sam, está no treino; ela vê e interage com o Sam (decidido pelo Pedro). Pra quem não vê o Sam, ela parece brincar com o nada.
+- O Sam dá comandos e a Luna obedece; ela trota até o lado do Peter porque o Sam está ali — invenção.
 - Peter (13) e Alan (15) treinam juntos toda semana (implícito em "semana passada"); melhores amigos sem admitir, rivais, admiração não dita, apelidos "nanico"/"velhote" (decididos pelo Pedro) — quando e como se conheceram continua fora do texto.
 - Treino com lâminas reais, sem adulto por perto, numa área gramada sem nome — contorna onde estão.
 - O gancho (foice da Sickleblade) é ideia do Peter; o Sam elogia depois.
@@ -127,6 +137,8 @@ Alan não sorriu dessa vez. Ergueu a Chrisward com as duas mãos.
 - O Sam tenta dar uma dica no hiperfoco do Peter e leva um "cala a boca" (só na mente, decidido pelo Pedro); não se ofende.
 
 ## Em aberto contornado
+- De onde veio a Luna e desde quando é do Peter — não aparece.
+- Se outros animais também veem o Sam — não aparece.
 - Quando e onde Peter e Alan se conhecem — o conto não diz.
 - Quem freia o Alan — ninguém na cena.
 - Instinto mnemônico — o Alan não usa; a esquerda livre é só hábito.
