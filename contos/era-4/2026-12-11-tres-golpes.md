@@ -1,7 +1,7 @@
 ---
 titulo: Três golpes
 era: 4
-versao: 1
+versao: 2
 personagens: [Alan Thomas Lake, Peter Nero Caelis, Sam Caelis]
 artefatos: [Chrisward, Sickleblade]
 locais: []
@@ -22,7 +22,7 @@ fontes:
 canon: b4182b3
 guia: narrativa v0
 status: rascunho
-palavras: 1129
+palavras: 1178
 ---
 
 Há duelos que decidem guerras e duelos que decidem jantares. Os mais honestos são os que não decidem nada: dois garotos, duas lâminas, uma tarde sem nenhum adulto prestando atenção. Ninguém ganha coisa alguma com eles, e é por isso que cada um dos dois dá tudo o que tem.
@@ -41,7 +41,9 @@ A lâmina era estranha, curva feito as de além-mar, com um gancho no dorso pert
 
 — Meus. Os teus não contam.
 
-Peter não respondeu. Inclinou a cabeça como quem anota a frase para conferir depois, e Alan sorriu, porque era o momento de sorrir. Sabia exatamente onde o sorriso cabia numa conversa, do mesmo jeito que sabia onde cabia a reverência diante do pai e o agradecimento diante do cozinheiro. Fazia tudo isso direito. Não sentia nada fazendo.
+Peter não respondeu. Inclinou a cabeça como quem anota a frase para conferir depois, e Alan sorriu.
+
+Com quase todo mundo, ele sabia exatamente onde o sorriso cabia numa conversa, do mesmo jeito que sabia onde cabia a reverência diante do pai e o agradecimento diante do cozinheiro. Fazia tudo isso direito e não sentia nada fazendo. Com o Caelis não funcionava assim, e Alan não saberia dizer desde quando. Aquele sorriso tinha saído antes de ele decidir dar.
 
 Ergueu a Chrisward numa mão só. A esquerda ficou livre, aberta ao lado do corpo, e ele nem pensou nisso; havia dois anos que a esquerda ficava livre sozinha.
 
@@ -59,7 +61,7 @@ O segundo foi para confirmar. Alan entrou reto, Peter girou de novo, e de novo o
 
 — Beleza. Só não conta isso como golpe.
 
-Alan riu. A risada saiu do lugar certo e na hora certa, como todas.
+Alan riu. Não era a hora certa de rir, e ele riu assim mesmo.
 
 O terceiro ia ser o último. Ele já sabia onde: o garoto girava para a direita, então Alan fintaria alto e desceria pela esquerda, por baixo do arco, e pousaria a ponta da Chrisward no peito dele com toda a educação do mundo. Estava tão certo disso que viu acontecer antes de acontecer.
 
@@ -99,7 +101,7 @@ Peter sentiu o ferro frio encostar no ombro e não se mexeu. Ia ser falta de edu
 
 — Não dá. Se eu mereci, o mérito é meu. Se você errou, o erro é seu. Não é a mesma coisa.
 
-Alan olhou para ele por um tempo. Depois sorriu de novo, aquele sorriso que chegava sempre na hora exata. Peter já tinha notado isso nos outros treinos: o Alan sorria exatamente quando uma pessoa sorriria. Nem um segundo antes, nem um depois. Era o sorriso mais pontual que Peter conhecia. Ele não sabia o que fazer com essa informação, então só guardou.
+Alan olhou para ele por um tempo. Depois sorriu. Peter já tinha visto o Alan perto de outras pessoas: lá ele sorria exatamente quando uma pessoa sorriria, nem um segundo antes, nem um depois, o sorriso mais pontual que Peter conhecia. Aqui não. Aqui o Alan sorria fora de hora, no meio de uma frase sem graça nenhuma. Peter não sabia o que fazer com essa informação, então só guardou.
 
 Mas, um pouco antes, com a ponta da Chrisward presa no chão, o rosto do Alan tinha feito outra coisa. Não era sorriso. Era mais parecido com quem acorda.
 
@@ -137,22 +139,27 @@ Peter olhou para os próprios pés. Era verdade. Ele não tinha percebido, e fic
 
 *Eu sei. Acabei de saber*, pensou Peter.
 
-*Te seguro se cair, tá? Vai lá.*
+*Te seguro se cair, tá? Vai lá. Seu amigo tá esperando.*
+
+*Ele não é meu amigo*, pensou Peter. *A gente só treina.*
+
+*Claro, irmãozinho.*
 
 Peter levantou a Sickleblade, segurando um pouco mais para trás no cabo, do jeito que o Sam tinha mostrado, e dessa vez se obrigou a ficar parado no lugar.
 
 — Cinco — disse ele. — Contando o seu erro.
 
-Alan não respondeu. Mas o sorriso que ele deu antes de atacar chegou meio segundo atrasado, e Peter guardou isso também.
+Alan não respondeu. Mas, antes de atacar, sorriu de novo, sem motivo nenhum, do jeito que só sorria ali. Peter guardou isso também.
 
 ## Liberdades tomadas
-- Peter (13) e Alan (15) já se conhecem e já treinaram juntos antes ("nos outros treinos"); o Peter está na fase "conhecido ainda não próximo" (ironia antes do afeto) — decisão do Pedro na cena: idades; a familiaridade prévia é invenção — Personagens/Peter Nero Caelis.md, Personagens/Alan Thomas Lake.md (quando e como se conheceram).
+- Peter (13) e Alan (15) já se conhecem e treinam juntos com frequência; já são melhores amigos sem admitir (decidido pelo Pedro na releitura da v1) — o quando e o como se conheceram continuam inventados por omissão — Personagens/Peter Nero Caelis.md, Personagens/Alan Thomas Lake.md.
 - Treino com lâminas reais, sem adulto por perto, numa área gramada sem nome — contorna onde estão.
 - O Sam já tinha avisado o Peter sobre usar o gancho (a foice) pra prender a lâmina do adversário, e mostrou uma pegada mais atrás no cabo — Personagens/Sam Caelis.md (Sam ensinando esgrima ao Peter).
 - O Peter gira sempre pra direita; o Alan nota no primeiro golpe — detalhe de cena.
-- O momento de "acordar" do Alan quando quase perde (o mundo ganha cor por uma respiração) — aplicação da ficha (busca de intensidade), sem efeito no vault.
+- O momento de "acordar" do Alan quando quase perde (o mundo ganha cor por uma respiração) — aplicação da ficha (busca de intensidade), somado ao bem-estar genuíno com o Peter.
 - O Alan percebe que "queria mais um" — idem.
-- O Peter nota que o sorriso do Alan é pontual demais — detalhe de cena; mostra a performance vista de fora.
+- O Peter nota que o sorriso do Alan é pontual com os outros e fora de hora com ele — mostra a performance e a exceção (com o Peter, o Alan sente de verdade).
+- O Sam chama o Alan de "seu amigo" e o Peter nega — mostra os amigos que não sabem que são.
 - O Alan aceita o argumento do Peter ("Tens razão") — mostra que o Peter, mesmo sem ser freio de propósito, consegue frear com argumento.
 
 ## Em aberto contornado

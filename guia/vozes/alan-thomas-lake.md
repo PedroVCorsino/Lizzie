@@ -1,7 +1,7 @@
 ---
 personagem: Alan Thomas Lake
 nota_vault: Personagens/Alan Thomas Lake.md
-canon: b4182b3
+canon: e5fe8fd
 fases:
   13-anos: rascunho (só canon, sem conto)
   adolescente: rascunho (só canon, sem conto)
@@ -82,7 +82,7 @@ Indicadas pelo Pedro (2026-12-11; Geralt acrescentado no mesmo dia). Pegar traç
 
 ### No modo focal
 - Emoções aparecem como constatação de ausência ("deveria estar feliz; sabia disso"), nunca como tristeza ou choro.
-- O que chega de verdade: adrenalina, dor física, a vitória, o perigo, e a proteção do Chris (dever, não prazer). Escrever essas partes com mais textura sensorial que o resto.
+- O que chega de verdade: adrenalina, dor física, a vitória, o perigo, a proteção do Chris (dever, não prazer) e a companhia do Peter (bem-estar real, ver "Com o Peter"). Escrever essas partes com mais textura sensorial que o resto.
 - Percepções reais (o espelho, o que os outros não veem) entram como fato na narração focal. Sem confirmar nem desmentir se é sobrenatural; o medo dele é estar enlouquecendo.
 - Dislexia no focal: texto escrito é esforço e vergonha (carta, decreto, mapa com legenda). Ele prefere ouvir. Memoriza o que ouve e cita de memória.
 
@@ -134,9 +134,17 @@ Proposta a validar em conto:
 | Quem está na cena | Como o Alan é |
 | --- | --- |
 | Corte, estranhos, autoridade | Príncipe perfeito: cortês, sorriso certo, discurso decorado. Performance completa |
-| Peter (e depois a Lucia) | Rival: provoca, disputa, solta o orgulho. É onde ele é mais vivo |
+| Peter | Melhor amigo que não admite: provoca, disputa, solta o orgulho. Não performa; sente de verdade (bem-estar, às vezes felicidade) |
+| Lucia | Rival na provocação; amor mútuo não dito (detalhar em conto) |
 | Chris | Protetor: atento, sério, quase sem performance. Dever, não prazer |
 | Sozinho / diante do espelho | Fala sozinho analisando; o vazio aparece; o medo de estar enlouquecendo |
+
+## Com o Peter (decidido pelo Pedro, 2026-12-11)
+- Melhores amigos que não sabem que são amigos. Se dão bem; nenhum dos dois chama aquilo de amizade (é "treino", "rivalidade"). Se alguém disser que são amigos, negam.
+- Dinâmica de referência: Naruto e Sasuke no Naruto clássico (não Shippuden); Sora e Riku no Kingdom Hearts 1.
+- **Exceção à anedonia:** o Peter é uma das poucas pessoas com quem o Alan se sente bem de verdade, e até feliz. Com ele, o Alan não performa: o sorriso sai fora de hora, a risada escapa, a provocação é prazer real.
+- Na narração focal do Alan: o contraste entre o vazio com os outros e o bem-estar com o Peter, sem nomear como amizade nem como felicidade. Ele mesmo não entende bem.
+- Vista do Peter: ele nota que o Alan é diferente perto dele, sem tirar conclusão.
 
 ## Com o Chris
 - A proteção é identidade, não escolha recente: criado pra isso. A Chrisward é o juramento.
@@ -163,7 +171,8 @@ Proposta a validar em conto:
 ## Checagens do revisor
 - O machismo do Alan aparece como cavalheirismo/protocolo de Borealis, com reação de outros personagens e sem endosso da narração?
 - Tem alguém na cena freando o Alan? Se não, a arrogância apareceu (como certeza, não como grosseria)?
-- A emoção mostrada pelo Alan é performance (sabida pelo focal) ou foi escrita como sentida de verdade sem motivo de intensidade?
+- A emoção mostrada pelo Alan é performance (sabida pelo focal), ou é sentida de verdade por causa de intensidade ou do Peter?
+- Com o Peter, nenhum dos dois chama aquilo de amizade?
 - O que ele sente de verdade vem de intensidade (luta, risco, vitória, perigo) ou do dever com o Chris?
 - A fala usa "tu" com conjugação completa e soa antiquada sem virar caricatura? Rachou pra orgulho só diante do rival ou de provocação?
 - A provocação é de rival (disputa) e não sarcasmo (Sam) ou ironia (Peter)?
