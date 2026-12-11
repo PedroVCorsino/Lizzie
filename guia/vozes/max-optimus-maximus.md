@@ -50,8 +50,8 @@ Citadas pelo Pedro como estrutura do trio lendário (Sannin de Naruto, Kingdom H
 - Diferente do Peter: o Peter sente demais e mostra pouco com estranhos; o Max mostra muito com todo mundo, e o que ele esconde é uma coisa só (o fim chegando).
 
 ## No modo focal (proposta a validar em conto)
-- Usar pouco. O Max funciona melhor visto de fora (pelo focal da Lucia, do Peter, do Sam, da Lucy) e pelo cronista, porque o leitor não pode saber que ele é o Mike.
-- Se houver focal do Max: ele nunca pensa no próprio passado como memória, só como ausência ("antes disso, nada"). Nunca liga a ele o nome Mike, Iovis ou Lucy Iovis.
+- Focal do Max liberado (decidido pelo Pedro, 2026-12-11): ele não tem memória da época de Mike, então o focal não tem como revelar o spoiler.
+- No focal, ele pensa no próprio passado como ausência ("antes disso, nada"), nunca como memória.
 - O cansaço e a regeneração lenta aparecem como detalhe físico que ele ignora ou esconde.
 
 ## Fala (diálogo)
