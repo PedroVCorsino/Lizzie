@@ -63,6 +63,20 @@ Sente muito e mostra pouco. Literal, honesto, metódico. Registra incoerências 
 - A ironia do Peter é deliberada: ele sabe exatamente o que está dizendo. Não contradiz o literalismo; ele domina a própria ironia e às vezes não pega a dos outros.
 - No modo focal, a narração pode carregar a mesma ironia seca via indireto livre (pulou o degrau "com um cuidado que não serviu pra nada").
 
+## Referências de personagem (inspiração, não cópia)
+Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
+
+| Referência | Pegar | Não pegar |
+| --- | --- | --- |
+| Finn (Hora de Aventura) | Sinceridade sem cinismo; código de herói pessoal e protetor dos amigos; desajeito com sentimento e romance; menino criado longe da família de origem que procura de onde veio; pai que abandona; cresce e perde coisas no caminho | Bordões e exclamações; entusiasmo barulhento constante; humor nonsense |
+| Sam Winchester (Supernatural) | Irmão mais novo com irmão mais velho protetor (aqui o Sam Caelis); mente de pesquisador que estuda antes de agir; bússola moral e culpa; recusa de um destino que outros escolheram pra ele (Chooser One); humor de implicância entre irmãos | Destino de "escolhido" de fato; arco de demônio/vaso; melodrama |
+| Tidus (Final Fantasy X) | Pai ausente e famoso que ele quer superar ou negar (eco do Dom corsário); alegria de fachada que cobre medo (masking); honestidade emocional quando cai a fachada; existência ligada a sonho/crença (eco de "crença manifesta realidade" e da tulpa) | Narração em 1ª pessoa retrospectiva (o guia usa cronista + focal); chorar/reclamar em voz alta como padrão |
+
+### Como isso se encaixa no Peter
+- Base continua sendo afeto contido. As referências entram como: sinceridade (Finn), moral e pesquisa (Sam W.), fachada que cai (Tidus).
+- Masking = a fachada do Tidus, mas mais quieta: o Peter não força alegria, força normalidade.
+- Os três têm problema com o pai; no Peter, isso é o Dom ausente e romantizado (corsário/pirata).
+
 ## Decisão
 - Pesa argumentos; aceita o melhor, mesmo vindo de outro. Mostrar o tempo de pensar ("pensou nele o tempo que ele merecia").
 - Princípios concretos pesam mais que vontade (não lê cartas que não são dele; a lâmina é do pai).
@@ -95,6 +109,7 @@ Sente muito e mostra pouco. Literal, honesto, metódico. Registra incoerências 
 - A fase/idade bate com o que ele sabe e com quem está ao redor (Sam dentro ou fora da mente)?
 
 ## Em aberto (Pedro decide)
+- Finn e Tidus são mais expressivos que o Peter da ficha. Quanto dessa expressividade entra: só quando a fachada cai, ou ele é mais aberto do que a ficha diz?
 - Como a voz muda aos 15–16 e aos 20+.
 - Se o Peter fala sozinho em voz alta também na frente dos outros (o que os outros veem quando ele fala com o Sam).
 - Como o masking aparece em cena pública (contraste com cenas sozinho).
