@@ -56,7 +56,7 @@ A personalidade da Lucia busca traços de Padmé, Liara, Estelle Bright e Son Go
 | --- | --- | --- |
 | Padmé Amidala (Star Wars) | Jovem com papel público enorme, criada pra dever e política; diplomática, idealista, firme sem gritar; a figura pública (rainha, a "santa") e a pessoa real por trás (eco da dupla face); luta quando precisa; se apaixona por quem tem atração pela escuridão (eco do Alan) | Perder a vontade de viver; morte trágica; gravidez; ser só interesse romântico |
 | Estelle Bright (Trails in the Sky; decidido pelo Pedro, 2026-12-11) | Personalidade que bate bem com a Lucia: energia, calor e extroversão (eco do traço Massimo); honesta e determinada; luta com bastão (eco do jō); enxerga através da fachada educada do parceiro e não larga ele; é a luz que puxa quem flerta com a escuridão. Eco do nome: Bright ↔ BB (Bright Babe) | Moleca comilona e ruim de estudo; irmandade adotiva com o par romântico; arcos e cenas do jogo |
-| Son Goku (Dragon Ball clássico; decidido pelo Pedro, 2026-12-11) | Energia sem fim; empolgação com tudo que é novo e com aventura; sem noção de espaço pessoal nem de certas regras sociais, sem segunda intenção (eco direto do espaço pessoal); força absurda com jeito leve; amizade instantânea; aprendiz do Mestre Kame (↔ Max); bastão como o nyoibo (o vault já cita o nyoibo no Bastão da Lucia) | Ingenuidade total ou burrice (a Lucia é madura e diplomática); gula; gosto por lutar e ficar mais forte (ela odeia machucar); gags de nudez e de contato inadequado |
+| Son Goku (Dragon Ball clássico; decidido pelo Pedro, 2026-12-11) | Energia sem fim; empolgação com tudo que é novo e com aventura; sem noção de espaço pessoal nem de certas regras sociais, sem segunda intenção (eco direto do espaço pessoal); força absurda com jeito leve; amizade instantânea; **come muito** (decidido pelo Pedro, 2026-12-11; ver "Come muito"); aprendiz do Mestre Kame (↔ Max); bastão como o nyoibo (o vault já cita o nyoibo no Bastão da Lucia) | Ingenuidade total ou burrice (a Lucia é madura e diplomática); gosto por lutar e ficar mais forte (ela odeia machucar); gags de nudez e de contato inadequado |
 | Yuna (Final Fantasy X; decidido pelo Pedro, 2026-12-11) | **Não percebe quando está se sacrificando além da conta pelos outros**; papel religioso e dever desde menina, aceito com sorriso; gentileza firme; carrega o peso sem reclamar | Peregrinação pra morrer; revelar a igreja como fraude (não decidir pela Igreja da Chama Púrpura); romance com o protagonista; fase X-2 |
 | Liara T'Soni (Mass Effect) | Gentileza e empatia sinceras; curiosidade genuína pelo mundo e pelas pessoas; poder grande que parece não combinar com a doçura; amadurece de delicada pra firme sem perder a bondade | Timidez travada e fala atropelada da Liara do ME1 (a Lucia é extrovertida); frieza de Shadow Broker; cientista isolada |
 
@@ -139,15 +139,25 @@ A personalidade da Lucia busca traços de Padmé, Liara, Estelle Bright e Son Go
   - **Alan:** cortesia de protocolo de Borealis e ela prometida ao irmão: contato dela o desarma, e ele não sabe onde pôr a mão. Casa com Estelle/Joshua.
   - Ela não percebe que passou do limite (mesma família dos outros pontos cegos: condescendência e sacrifício).
 
-## Humor
-**Em aberto (Pedro decide).** Comparação com os já definidos:
+## Humor (decidido pelo Pedro, 2026-12-11)
+Energia e exagero de seriado (Estelle, Goku, seriado Disney) misturados com a condescendência.
 
-| | Peter: ironia | Sam: sarcasmo | Alan: provocação de rival | Lucia: ? |
+| | Peter: ironia | Sam: sarcasmo | Alan: provocação de rival | Lucia: exagero + condescendência |
 | --- | --- | --- | --- | --- |
-| Alvo | a situação, ele mesmo | quem está na frente | o rival (Peter) | ? |
-| Tom | baixo | aberto, de irmão | seguro, orgulhoso | ? |
+| Alvo | a situação, ele mesmo | quem está na frente | o rival (Peter) | a situação (drama) e os meninos (condescendência) |
+| Intenção | constatar, aliviar | cutucar, testar | ganhar, medir forças | se divertir; cuidar (pra ela) |
+| Forma | literal seco | exagero, elogio falso | desafio, comparação, "de novo?" | drama desproporcional; tratar como criança |
+| Tom | baixo | aberto, de irmão | seguro, orgulhoso | alto, rápido, animado; doce-superior com os meninos |
 
-- Canon: o Alan tem a Lucia como alvo secundário da provocação dele. Como ela responde define parte do humor dela.
+- Ela ri alto e ri de si mesma no modo solto.
+- Exemplo ilustrativo (não é canon): depois de uma briga de treino entre o Peter e o Alan: "Ai, meninos. Vocês dois são, tipo, inacreditáveis. Quem quer lanche?"
+- Resposta à provocação do Alan: em aberto (Pedro decide). Opções: devolve na mesma moeda; ignora com "ai, que criança"; mistura conforme a cena.
+
+## Come muito (decidido pelo Pedro, 2026-12-11; ref. Goku)
+- Come muito, como o Goku. Em cena: prato cheio, repete, come no meio da conversa, se empolga com comida nova (casa com a curiosidade e a arrancada).
+- Contraste com a imagem de santa: em público come pouco e com modos; no modo solto, a fome aparece.
+- Motivo (corpo de proto-anjo, outra coisa ou nenhum): em aberto. Não explicar na narração.
+- Eco a não explicar: a Lucy (semi clone dela) também come muito sem engordar.
 
 ## Expressão por público
 Proposta a validar em conto:
@@ -196,9 +206,9 @@ Proposta a validar em conto:
 
 ## Em aberto (Pedro decide)
 - Validar colunas "Pegar/Não pegar" das referências (Annabeth, Sakura, Hermione, Aerith, Padmé, Liara, Yuna, Estelle, Goku).
-- Humor: tipo, alvo, tom.
 - Como ela trata o Peter de 13–15 anos (sem saber que ele é o Nero).
 - Como ela responde à provocação do Alan.
+- Por que ela come tanto (se tem motivo).
 - Como o traço Massimo (extroversão, monogamia) aparece nela e choca com a criação da igreja.
 - Quanto o recuo do bastão machuca.
 - Como a voz muda entre 13, 17 e adulta.
