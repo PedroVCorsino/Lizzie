@@ -1,7 +1,7 @@
 ---
 personagem: Sam Caelis
 nota_vault: Personagens/Sam Caelis.md
-canon: 5b4b3f0
+canon: 781d082
 fases:
   tulpa: rascunho (validada em parte no conto-piloto)
   humano: rascunho (só canon, sem conto)

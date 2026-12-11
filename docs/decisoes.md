@@ -52,3 +52,9 @@
 **Consequências:** o cronista fica sóbrio e curto (moldura, transição, panorama); o humor mora no indireto livre e no diálogo. Troca de modo só em quebra de seção. Detalhes e convenções provisórias em `guia/narrativa.md`.
 
 **Risco:** costura de tom entre os dois modos. Validado pelo Pedro no conto-piloto "A coisa no sótão" (2026-12-11): a troca funciona.
+
+## D-007 — Commit direto nos repositórios
+
+**Decisão (Pedro, 2026-12-11):** o Claude pode fazer commit e push direto no `main` da Lizzie e do vault `cosmogonia`, sem perguntar antes. **Exceção:** qualquer deleção (arquivo, nota, seção ou conteúdo removido) exige aval antes.
+
+**Atualiza D-001:** a Lizzie continua sem escrever no vault por conta própria a partir de conto; registrar no vault segue o fluxo de propostas aprovadas pelo Pedro, mas o commit não precisa de nova confirmação.
