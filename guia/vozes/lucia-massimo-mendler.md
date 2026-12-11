@@ -50,12 +50,19 @@ Indicadas pelo Pedro (2026-12-11): **a típica menina numa história de meninos.
 | Aerith (FFVII) | Bondade com leveza, sem solenidade; sente que tem algo diferente nela; presença que puxa o grupo; ligação com flores e vida (eco das flores de amendoeira do bastão); provocação doce com os rapazes | O destino trágico como dela (o "sim e não" é da Lucia da Timeline de Ástríðr; ver Spoiler); vendedora de flores; romance com o protagonista |
 
 ### Personalidade: Padmé e Liara (decidido pelo Pedro, 2026-12-11)
-A personalidade da Lucia busca traços de Padmé e Liara. As referências acima (Annabeth, Sakura, Hermione, Aerith) dão o papel dela no trio; estas duas dão quem ela é.
+A personalidade da Lucia busca traços de Padmé e Liara, e da Yuna no sacrifício. As referências acima (Annabeth, Sakura, Hermione, Aerith) dão o papel dela no trio; estas duas dão quem ela é.
 
 | Referência | Pegar | Não pegar |
 | --- | --- | --- |
 | Padmé Amidala (Star Wars) | Jovem com papel público enorme, criada pra dever e política; diplomática, idealista, firme sem gritar; a figura pública (rainha, a "santa") e a pessoa real por trás (eco da dupla face); luta quando precisa; se apaixona por quem tem atração pela escuridão (eco do Alan) | Perder a vontade de viver; morte trágica; gravidez; ser só interesse romântico |
+| Yuna (Final Fantasy X; decidido pelo Pedro, 2026-12-11) | **Não percebe quando está se sacrificando além da conta pelos outros**; papel religioso e dever desde menina, aceito com sorriso; gentileza firme; carrega o peso sem reclamar | Peregrinação pra morrer; revelar a igreja como fraude (não decidir pela Igreja da Chama Púrpura); romance com o protagonista; fase X-2 |
 | Liara T'Soni (Mass Effect) | Gentileza e empatia sinceras; curiosidade genuína pelo mundo e pelas pessoas; poder grande que parece não combinar com a doçura; amadurece de delicada pra firme sem perder a bondade | Timidez travada e fala atropelada da Liara do ME1 (a Lucia é extrovertida); frieza de Shadow Broker; cientista isolada |
+
+### Sacrifício sem perceber (decidido pelo Pedro, 2026-12-11; ref. Yuna)
+- A Lucia não percebe quando está se sacrificando além da conta pelos outros. Pra ela é o normal, o certo, o mínimo.
+- Casa com o canon: não consegue se pôr na frente dos outros; engole calado a pressão mesmo quando faz mal; aceita o santuário da igreja.
+- Na escrita (proposta a validar em conto): ela cede, assume, aguenta e sorri; a narração no focal dela trata o sacrifício como óbvio, sem drama. Quem percebe é quem está de fora (focal do Peter ou do Alan, ou alguém que reage).
+- Par com a condescendência: os dois são pontos cegos. Ela vê os outros como quem precisa de cuidado e não vê que ela mesma precisa.
 
 ### Maturidade (decidido pelo Pedro, 2026-12-11)
 - No início da história oficial: Lucia 17, Alan 15, Peter 13. Ela é a mais velha do trio e mais madura que os dois.
@@ -130,6 +137,7 @@ Proposta a validar em conto:
 - Lucia tola ou ingênua por ser bondosa; ela é diplomática e magnética.
 - "Donzela em perigo" passiva: ela se mete em encrenca protegendo os outros, e luta (força kryptoniana, bastão).
 - Lucia cruel ou que gosta de bater (odeia machucar).
+- Sacrifício narrado como heroísmo consciente ou martírio dramático (ela nem percebe).
 - Condescendência como desprezo ou maldade (pra ela é cuidado); Lucia sem condescendência nenhuma com o Peter e o Alan.
 - Narração tratando a igreja como vilã explícita (ela não vê ambição na igreja; o texto mostra, não acusa).
 - Confundir com outra Lucia/Lucy.
@@ -141,11 +149,12 @@ Proposta a validar em conto:
 - O desejo próprio aparece e é cortado pela culpa (até ela aprender a viver por si)?
 - Ela age (protege, luta, decide) em vez de só ser protegida?
 - O traço Massimo (extroversão extrema) aparece com quem é próxima?
+- O sacrifício excessivo dela passa despercebido por ela e é notado por outros?
 - A condescendência com os meninos aparece como cuidado de "mais velha", ela não percebe e os outros reagem?
 - Algum trecho revela o spoiler (Lucy, Nero = Peter, Timeline de Ástríðr)?
 
 ## Em aberto (Pedro decide)
-- Validar colunas "Pegar/Não pegar" das referências (Annabeth, Sakura, Hermione, Aerith, Padmé, Liara).
+- Validar colunas "Pegar/Não pegar" das referências (Annabeth, Sakura, Hermione, Aerith, Padmé, Liara, Yuna).
 - Fala: registro, regionalismo, marcadores.
 - Humor: tipo, alvo, tom.
 - Como ela trata o Peter de 13–15 anos (sem saber que ele é o Nero).
