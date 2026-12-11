@@ -1,7 +1,7 @@
 ---
 titulo: Cinquenta e um
 era: 4
-versao: 2
+versao: 3
 personagens: [Peter Nero Caelis, Alan Thomas Lake, Sam Caelis]
 artefatos: [Sickleblade, Chrisward]
 locais: []
@@ -24,7 +24,7 @@ fontes:
 canon: 4970bd8
 guia: narrativa v0
 status: rascunho
-palavras: 832
+palavras: 1022
 ---
 
 O sol foi embora e nenhum dos dois reparou. A lua subiu e nenhum dos dois reparou também. Em algum momento entre uma coisa e outra, o treino deixou de ser treino e virou só teimosia, que é um tipo de treino que ninguém ensina.
@@ -127,7 +127,21 @@ Alan pensou nisso por um tempo. Nunca tinha pensado antes.
 
 Ao lado dele, Peter respirava devagar, já dormindo.
 
-Alan não terminou a frase que tinha começado a fazer na cabeça. Ficou olhando a faixa cinzenta crescer por cima das árvores até virar dia.
+Alan não terminou a frase que tinha começado a fazer na cabeça. Começou outra.
+
+Se o Chris não fosse doente.
+
+Se o Chris não fosse doente, talvez fosse assim. Os dois na grama de Borealis, que era mais fria que esta, com as costas molhadas e as mãos em carne viva, discutindo se o trigésimo segundo tinha sido empate. O Chris diria que tinha. O Chris sempre dava o empate. A Chrisward teria sido forjada para os dois lutarem lado a lado, e não para um ficar de pé na frente do outro.
+
+Seria todo dia. Ele não ia se cansar disso. Teve certeza, deitado ali, de que não ia se cansar nunca.
+
+Virou a cabeça. O garoto dormia de boca aberta, um fio de grama grudado na bochecha.
+
+Era estranho pensar no Chris olhando para o Caelis. Os dois não tinham nada em comum. Um era o herdeiro de Borealis, que lia tudo o que Alan não conseguia ler e tossia quando o vento mudava; o outro era um nanico de lugar nenhum que segurava uma espada como ferramenta. Não fazia sentido nenhum que um tivesse feito ele pensar no outro.
+
+Alan tentou entender de onde tinha vindo aquilo. Pegou o pensamento pela ponta e começou a puxar.
+
+Dormiu antes de chegar no meio.
 
 ## Liberdades tomadas
 - Os dois treinam da tarde até o amanhecer seguidos, sem jantar, sem nenhum adulto vir buscar — premissa decidida pelo Pedro; ninguém aparecer é invenção.
@@ -137,9 +151,13 @@ Alan não terminou a frase que tinha começado a fazer na cabeça. Ficou olhando
 - Fala do Alan sobre o céu de Borealis (frio, ar limpo, mais estrelas) — invenção; afeta Borealis (clima) se aprovada.
 - O Peter agradece e cita os soldados do pai do Alan como alternativa; o Alan treinou a vida toda com mestres de armas, guardas e filhos de nobres, e ganhava deles antes dos treze — invenção; afeta Personagens/Alan Thomas Lake.md (infância/treino) se aprovado.
 - O Alan aprende nessa noite a lutar pelo som da lâmina do Peter e percebe, pela primeira vez, que não é um favor unilateral (decidido pelo Pedro); ele não diz isso ao Peter.
+- O Chris lê o que o Alan não consegue ler, tosse quando o vento muda e "sempre dava o empate" — invenção; afeta Personagens/Christopher Thomas Lake.md se aprovado.
+- O Alan imagina os dois gêmeos treinando juntos na grama de Borealis e deseja essa vida (decidido pelo Pedro).
 - O Alan já entrou "por dentro" umas vinte vezes; os ombros caídos e o pé de trás arrastando — detalhes de cena.
 
 ## Em aberto contornado
+- Por que o Alan associa o Peter ao Chris — ele dorme antes de concluir (decidido pelo Pedro).
+- Doença do Chris — só "tossia quando o vento mudava", sem nomear condição.
 - Onde treinam — campo gramado com árvores, sem nome.
 - Quem freia o Alan — ninguém; quem ganha a discussão do empate fica pra depois.
 - Instinto mnemônico — não aparece.
