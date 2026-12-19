@@ -21,11 +21,24 @@ Ferramenta de escrita da Cosmogonia. Aqui ficam a prosa (contos e capítulos) e 
 | `contos/` | Contos por era |
 | `capitulos/` | Capítulos montados a partir dos contos |
 | `docs/` | Decisões do projeto |
+| `scripts/` | Lint e preparo do vault |
 | `propostas-vault.md` | Entradas sugeridas pro vault |
+
+## Ferramentas
+
+| Onde | O que faz |
+| --- | --- |
+| `CLAUDE.md` | Regras fixas que o Claude carrega em toda sessão |
+| `.claude/skills/conto/` | Escreve um conto a partir de uma cena |
+| `.claude/skills/releitura/` | Aplica o feedback de releitura e propõe regras pro guia de estilo |
+| `.claude/agents/canon.md` | Lê o vault e devolve um resumo do canon da cena; confere o conto pronto |
+| `scripts/lint.py` | Checagens automáticas do conto (roedores, grafias, travessão, frontmatter, palavras) |
+| `scripts/vault.sh` | Baixa ou atualiza o vault pra leitura e mostra o commit usado |
 
 ## Estado
 
 - Perfis iniciais: Percy Jackson, Heróis do Olimpo, O Hobbit.
-- Guia de narrativa v0 (narrador híbrido cronista + focal, ver D-006). Guia de estilo: pendente. Fichas de voz (rascunho): Peter, Sam, Alan, Lucia BB, Max.
-- Skill de conto: `skills/conto/SKILL.md`. Conto-piloto: `contos/era-4/2026-12-11-a-coisa-no-sotao.md`.
-- Skill de reescrita e lint de estilo: ainda não começaram.
+- Guia de narrativa v0 (narrador híbrido cronista + focal, ver D-006). Guia de estilo: pendente.
+- Fichas de voz (rascunho): Peter, Sam, Alan, Lucia BB, Max. Cada uma tem um núcleo em `guia/vozes/` e a pesquisa em `guia/vozes/pesquisa/` (D-010).
+- Contos (Era 4): "A coisa no sótão" (conto-piloto, relido), "Três golpes" (rascunho) e "Cento e um" (rascunho; continuação de "Três golpes", com a versão fechada das duas partes em `cento-e-um-fechado.md`).
+- Skill de reescrita (trocar eixos, juntar contos em capítulo): ainda não começou. Nenhum capítulo montado.

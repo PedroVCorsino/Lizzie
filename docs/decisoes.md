@@ -57,6 +57,8 @@
 
 **Decisão (Pedro, 2026-12-11):** o Claude pode fazer commit e push direto no `main` da Lizzie e do vault `cosmogonia`, sem perguntar antes. **Exceção:** qualquer deleção (arquivo, nota, seção ou conteúdo removido) exige aval antes.
 
+**Reconfirmado pelo Pedro (2026-12-19):** o commit direto no vault continua permitido.
+
 **Atualiza D-001:** a Lizzie continua sem escrever no vault por conta própria a partir de conto; registrar no vault segue o fluxo de propostas aprovadas pelo Pedro, mas o commit não precisa de nova confirmação.
 
 ## D-008 — Contos-piloto são protótipos
@@ -64,3 +66,22 @@
 **Decisão (Pedro, 2026-12-11):** as versões do conto "A coisa no sótão" (v1 e v2) ficam como protótipos até segunda ordem. Não apagar, não promover a `aprovado`.
 
 **Status novo:** `prototipo` entra no ciclo do conto, fora da sequência `rascunho → relido → aprovado → absorvido`.
+
+## D-009 — Versões novas ficam no histórico do git
+
+**Decisão (Pedro, 2026-12-19):** daqui pra frente, uma versão nova de conto é a edição do próprio arquivo, com `versao:` incrementada no frontmatter. Não se cria mais cópia `.vN.md`.
+
+**Por quê:** cada cópia repetia o conto inteiro, o que gastava tokens pra escrever e confundia buscas no repo. O git já guarda cada versão, e o commit de cada rodada de releitura diz o que mudou.
+
+**Atualiza D-008:** os protótipos que já existem continuam onde estão, sem apagar nem promover.
+
+## D-010 — Fichas de voz em núcleo e pesquisa; lint e agente de canon
+
+**Decisão (Pedro, 2026-12-19):** pra gastar menos contexto por conto:
+- Cada ficha de voz vira duas: o núcleo (`guia/vozes/<nome>.md`), que é lido pra escrever, e a pesquisa (`guia/vozes/pesquisa/<nome>.md`), com as tabelas de referências e a análise, consultada só quando a ficha é mexida.
+- Checagens mecânicas (roedores, grafias, travessão, "você" na narração, frontmatter, palavras) passam pra `scripts/lint.py`.
+- A leitura do vault pra um conto passa pro agente `canon` (`.claude/agents/canon.md`), que devolve um briefing curto e depois confere o conto pronto.
+- A skill de conto não lê mais `perfis/` por padrão.
+- `CLAUDE.md` na raiz carrega as regras fixas em toda sessão; as skills ficam em `.claude/skills/`.
+- A skill `releitura` aplica o feedback com edição pontual e propõe, pro guia de estilo, o que for regra geral.
+
