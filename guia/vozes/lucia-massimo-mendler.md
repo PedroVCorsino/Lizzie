@@ -39,34 +39,16 @@ A santa que todo mundo vê e a menina aventureira e boêmia que ela é por dentr
 - Sangue Massimo (Iovis/Maximus): traço de linhagem de **extroversão extrema** e **dificuldade de entender a monogamia**. Não é transtorno. Na Lucia, choca com a criação na Igreja da Chama Púrpura.
 - Arquétipo (vault/memória do Pedro): começa clériga/maga branca, termina monja; a "princesa" que todos protegem e que se mete em encrenca protegendo os outros; diplomática, magnética. "Meio que a Aerith" (FFVII), puxada pra ser mais protagonista.
 
-## Referências de personagem (inspiração, não cópia)
-Indicadas pelo Pedro (2026-12-11): **a típica menina numa história de meninos.** Aerith é uma referência entre várias, não a principal. Pegar traços, nunca falas, bordões, cenas ou arcos. Colunas "Pegar" e "Não pegar": proposta a validar pelo Pedro.
+## Referências de personagem
+Inspiração, não cópia: Annabeth Chase, Haruno Sakura, Hermione Granger, Aerith, Padmé Amidala, Estelle Bright, Son Goku, Yuna, Liara T'Soni. Tabelas Pegar/Não pegar e análise em `guia/vozes/pesquisa/lucia-massimo-mendler.md`. Não ler pra escrever cena; ler só ao mexer nesta ficha ou se a cena pedir uma nuance de referência.
 
-| Referência | Pegar | Não pegar |
-| --- | --- | --- |
-| Annabeth Chase (Percy Jackson) | A menina do trio que não é coadjuvante: inteligente, decidida, briga de igual pra igual com os meninos; orgulho; quer ser levada a sério; apego a alguém perdido que ela acha que pode salvar (eco do complexo de salvadora) | Romance com o protagonista (a Lucia termina com o Alan); estrategista fria; mãe deusa |
-| Haruno Sakura (Naruto Shippuden; decidido pelo Pedro, 2026-12-11) | A menina do time com dois rivais, já madura; gosta do rival frio e talentoso, não do protagonista (eco direto: Lucia e Alan, não Peter); cura e força absurda (eco do proto-anjo com força kryptoniana); aprendiz de um mestre lendário (Tsunade ↔ Max); faz a ponte entre os dois meninos | Fase fangirl do clássico; bater no protagonista como piada; amor não correspondido por anos |
-| Hermione Granger (Harry Potter), um pouco | A certinha que segue regra, quer acertar e faz tudo certo, e aprende a quebrar regra (eco da santa que aprende a mentir); termina com o amigo do protagonista, não com ele | Sabe-tudo de sala de aula; mandona; protagonismo de livro |
-| Aerith (FFVII) | Bondade com leveza, sem solenidade; sente que tem algo diferente nela; presença que puxa o grupo; ligação com flores e vida (eco das flores de amendoeira do bastão); provocação doce com os rapazes | O destino trágico como dela (o "sim e não" é da Lucia da Timeline de Ástríðr; ver Spoiler); vendedora de flores; romance com o protagonista |
-
-### Personalidade: Padmé e Liara (decidido pelo Pedro, 2026-12-11)
-A personalidade da Lucia busca traços de Padmé, Liara, Estelle Bright e Son Goku (clássico), e da Yuna no sacrifício. As referências acima (Annabeth, Sakura, Hermione, Aerith) dão o papel dela no trio; estas duas dão quem ela é.
-
-| Referência | Pegar | Não pegar |
-| --- | --- | --- |
-| Padmé Amidala (Star Wars) | Jovem com papel público enorme, criada pra dever e política; diplomática, idealista, firme sem gritar; a figura pública (rainha, a "santa") e a pessoa real por trás (eco da dupla face); luta quando precisa; se apaixona por quem tem atração pela escuridão (eco do Alan) | Perder a vontade de viver; morte trágica; gravidez; ser só interesse romântico |
-| Estelle Bright (Trails in the Sky; decidido pelo Pedro, 2026-12-11) | Personalidade que bate bem com a Lucia: energia, calor e extroversão (eco do traço Massimo); honesta e determinada; luta com bastão (eco do jō); enxerga através da fachada educada do parceiro e não larga ele; é a luz que puxa quem flerta com a escuridão. Eco do nome: Bright ↔ BB (Bright Babe) | Moleca comilona e ruim de estudo; irmandade adotiva com o par romântico; arcos e cenas do jogo |
-| Son Goku (Dragon Ball clássico; decidido pelo Pedro, 2026-12-11) | Energia sem fim; empolgação com tudo que é novo e com aventura; sem noção de espaço pessoal nem de certas regras sociais, sem segunda intenção (eco direto do espaço pessoal); força absurda com jeito leve; amizade instantânea; **come muito** (decidido pelo Pedro, 2026-12-11; ver "Come muito"); aprendiz do Mestre Kame (↔ Max); bastão como o nyoibo (o vault já cita o nyoibo no Bastão da Lucia) | Ingenuidade total ou burrice (a Lucia é madura e diplomática); gosto por lutar e ficar mais forte (ela odeia machucar); gags de nudez e de contato inadequado |
-| Yuna (Final Fantasy X; decidido pelo Pedro, 2026-12-11) | **Não percebe quando está se sacrificando além da conta pelos outros**; papel religioso e dever desde menina, aceito com sorriso; gentileza firme; carrega o peso sem reclamar | Peregrinação pra morrer; revelar a igreja como fraude (não decidir pela Igreja da Chama Púrpura); romance com o protagonista; fase X-2 |
-| Liara T'Soni (Mass Effect) | Gentileza e empatia sinceras; curiosidade genuína pelo mundo e pelas pessoas; poder grande que parece não combinar com a doçura; amadurece de delicada pra firme sem perder a bondade | Timidez travada e fala atropelada da Liara do ME1 (a Lucia é extrovertida); frieza de Shadow Broker; cientista isolada |
-
-### Sacrifício sem perceber (decidido pelo Pedro, 2026-12-11; ref. Yuna)
+## Sacrifício sem perceber (decidido pelo Pedro, 2026-12-11; ref. Yuna)
 - A Lucia não percebe quando está se sacrificando além da conta pelos outros. Pra ela é o normal, o certo, o mínimo.
 - Casa com o canon: não consegue se pôr na frente dos outros; engole calado a pressão mesmo quando faz mal; aceita o santuário da igreja.
 - Na escrita (proposta a validar em conto): ela cede, assume, aguenta e sorri; a narração no focal dela trata o sacrifício como óbvio, sem drama. Quem percebe é quem está de fora (focal do Peter ou do Alan, ou alguém que reage).
 - Par com a condescendência: os dois são pontos cegos. Ela vê os outros como quem precisa de cuidado e não vê que ela mesma precisa.
 
-### Com o Alan: Estelle e Joshua (decidido pelo Pedro, 2026-12-11)
+## Com o Alan: Estelle e Joshua (decidido pelo Pedro, 2026-12-11)
 - Referência da dupla: Estelle Bright e Joshua Bright (Trails in the Sky), com o Joshua como o Alan.
 - Joshua ↔ Alan: calmo, educado, sorriso no lugar certo cobrindo um vazio e um passado/destino escuro que ele esconde (eco da anedonia, da performance e do spoiler Lúcifer).
 - Estelle ↔ Lucia (proposta a validar em conto): percebe que tem algo errado por trás da educação dele antes de qualquer um; insiste, provoca de volta, não deixa ele se fechar; a luz dela é o contrapeso da atração dele pela escuridão.
@@ -75,7 +57,7 @@ A personalidade da Lucia busca traços de Padmé, Liara, Estelle Bright e Son Go
 - **Modo Yuna** (decidido pelo Pedro, 2026-12-11): envergonhada pelo Alan (ele repara nela ou a provoca), ela sai do modo solto, recompõe a postura, volta ao registro educado e **pede desculpas**, mesmo sem ter culpa. Proposta a validar em conto: desculpa curta e formal, olhar baixo, e depois muda de assunto ou se ocupa com alguém.
 - Não pegar: os dois serem irmãos adotivos; o Joshua ir embora e ela correr atrás (arco do SC); a declaração dela (o amor deles continua não dito até o Pedro decidir).
 
-### Maturidade (decidido pelo Pedro, 2026-12-11)
+## Maturidade (decidido pelo Pedro, 2026-12-11)
 - No início da história oficial: Lucia 17, Alan 15, Peter 13. Ela é a mais velha do trio e mais madura que os dois.
 - Na escrita: ela vê os dois meninos como mais novos; a maturidade aparece como paciência, leitura das pessoas e decisão.
 - **Condescendente, e muito** (decidido pelo Pedro, 2026-12-11): tem uma pontinha de superioridade. Trata o Peter e o Alan como crianças que ela precisa guiar.
@@ -84,11 +66,6 @@ A personalidade da Lucia busca traços de Padmé, Liara, Estelle Bright e Son Go
   - Ela não percebe que é condescendente: pra ela é cuidado. Os meninos percebem e se irritam (munição pra provocação do Alan; ironia seca do Peter).
   - Não é desprezo nem crueldade. Mesma regra do Sam e do Alan: mostrar em ação, sem endosso nem condenação da narração; outros reagem; tem custo.
 - Ironia de fundo: aos 13 ela foi a "criança" pro Nero (beijo na testa); aos 17 ela é a mais velha perto do Peter de 13.
-
-### Como isso se encaixa
-- Padmé e Liara dão a pessoa: diplomática, idealista, curiosa, gentil e firme. Annabeth e Sakura dão a menina do trio que luta de igual e se impõe. Hermione dá a certinha que aprende a quebrar regra. Aerith dá a leveza e o "algo diferente nela".
-- Padrão em comum: Sakura e Hermione terminam com o amigo/rival do protagonista, não com ele. É o caminho da Lucia (Alan, não Peter).
-- Traço central da referência: ela está num grupo de meninos e não é a "menina do grupo"; tem arco próprio.
 
 ## Dupla face (proposta a validar em conto)
 | Camada | Como aparece |

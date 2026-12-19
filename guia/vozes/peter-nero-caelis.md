@@ -85,19 +85,8 @@ Expressivo com quem conhece, fechado com quem não conhece. Literal, honesto, me
 - A ironia do Peter é deliberada: ele sabe exatamente o que está dizendo. Não contradiz o literalismo; ele domina a própria ironia e às vezes não pega a dos outros.
 - No modo focal, a narração pode carregar a mesma ironia seca via indireto livre (pulou o degrau "com um cuidado que não serviu pra nada").
 
-## Referências de personagem (inspiração, não cópia)
-Indicadas pelo Pedro. Pegar traços, nunca falas, bordões, cenas ou arcos.
-
-| Referência | Pegar | Não pegar |
-| --- | --- | --- |
-| Finn (Hora de Aventura) | Sinceridade sem cinismo; código de herói pessoal e protetor dos amigos; desajeito com sentimento e romance; menino criado longe da família de origem que procura de onde veio; pai que abandona; cresce e perde coisas no caminho | Bordões e exclamações; entusiasmo barulhento constante; humor nonsense |
-| Sam Winchester (Supernatural) | Irmão mais novo com irmão mais velho protetor (aqui o Sam Caelis); mente de pesquisador que estuda antes de agir; bússola moral e culpa; recusa de um destino que outros escolheram pra ele (Chooser One); humor de implicância entre irmãos | Destino de "escolhido" de fato; arco de demônio/vaso; melodrama |
-| Tidus (Final Fantasy X) | Pai ausente e famoso que ele quer superar ou negar (eco do Dom corsário); alegria de fachada que cobre medo (masking); honestidade emocional quando cai a fachada; existência ligada a sonho/crença (eco de "crença manifesta realidade" e da tulpa) | Narração em 1ª pessoa retrospectiva (o guia usa cronista + focal); chorar/reclamar em voz alta como padrão |
-
-### Como isso se encaixa no Peter
-- Com os próximos, a expressividade de Finn e Tidus entra inteira. Com estranhos, o masking: a fachada do Tidus, mas mais quieta (o Peter não força alegria, força normalidade).
-- Sinceridade (Finn) e moral/pesquisa (Sam W.) valem com todo mundo.
-- Os três têm problema com o pai; no Peter, isso é o Dom ausente e romantizado (corsário/pirata).
+## Referências de personagem
+Inspiração, não cópia: Finn, Sam Winchester, Tidus. Tabelas Pegar/Não pegar e análise em `guia/vozes/pesquisa/peter-nero-caelis.md`. Não ler pra escrever cena; ler só ao mexer nesta ficha ou se a cena pedir uma nuance de referência.
 
 ## Decisão
 - Pesa argumentos; aceita o melhor, mesmo vindo de outro. Mostrar o tempo de pensar ("pensou nele o tempo que ele merecia").

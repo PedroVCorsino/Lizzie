@@ -34,14 +34,8 @@ Um homem sem passado que decidiu ter um presente. Milênios sem saber quem era; 
 - Morre (spoiler). Ferido e, num sentido, morto por um Lake cujo instinto mnemônico absorve o que restava; volta, mas sabe que a próxima é a última.
 - Despedida (canon de chat): quer encarar quem ficou pra trás se houver vida após a morte; pede à Lucy que seja forte e cuide do Luke; o Peter promete cuidar da Lucy e o Sam apoiar o Luke; confia ao Alan lutar pelo mundo; envergonha a Lucia de orgulho; ensina aceitação à Lucy; sorri pra um Mike em fase sombria dizendo que ele vai fazer a escolha certa.
 
-## Referências de personagem (inspiração, não cópia)
-Citadas pelo Pedro como estrutura do trio lendário (Sannin de Naruto, Kingdom Hearts BBS) e do papel de mestre. Referências de personalidade e fala: em aberto (Pedro decide).
-
-| Referência | Pegar | Não pegar |
-| --- | --- | --- |
-| Mestre Kame / Roshi (Dragon Ball) | Mestre lendário que parece um velho comum; base do treino da Lucia | Perversão, comédia de assédio |
-| Sr. Miyagi (Karatê Kid) | Ensina a base com tarefa simples e paciência; sabedoria dita como coisa óbvia | Sotaque e bordões |
-| Kakashi (Naruto) | Lenda que vive como professor conhecido; identidade dupla | Preguiça como traço central; Icha Icha |
+## Referências de personagem
+Inspiração, não cópia: Mestre Kame / Roshi, Sr. Miyagi, Kakashi. Tabelas Pegar/Não pegar e análise em `guia/vozes/pesquisa/max-optimus-maximus.md`. Não ler pra escrever cena; ler só ao mexer nesta ficha ou se a cena pedir uma nuance de referência.
 
 ## Leveza e peso (proposta a validar em conto)
 - Superfície: extrovertido, caloroso, piadista, faz amizade com qualquer um, fala alto, abraça. É o traço Massimo no máximo.
