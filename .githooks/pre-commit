@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Hook do git (opcional, pra commit feito fora do Claude Code).
+# Ativar uma vez por clone: git config core.hooksPath .githooks
+exec "$(git rev-parse --show-toplevel)/scripts/lint-staged.sh"
