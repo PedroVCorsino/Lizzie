@@ -4,7 +4,7 @@
 Uso:
   python3 scripts/lint.py contos/era-4/arquivo.md [...]   # checa
   python3 scripts/lint.py --fix arquivo.md                # checa e atualiza `palavras:`
-  python3 scripts/lint.py --todos                         # checa todos os contos não-protótipo
+  python3 scripts/lint.py --todos                         # checa contos e capítulos não-protótipo
 
 Só checa o que dá pra checar sem julgamento. Tom, modo, focal, fatos de canon
 continuam com o revisor (checagens da skill de conto).
@@ -53,6 +53,7 @@ NOMES_CANONICOS = ["Khaelith", "Zenilith", "Caelith", "Umbryth", "Chernabog",
 
 CAMPOS_CONTO = ["titulo", "era", "personagens", "canon", "guia", "status", "palavras"]
 CAMPOS_FECHADO = ["titulo", "era", "partes", "canon", "status", "palavras"]
+CAMPOS_CAPITULO = ["titulo", "era", "contos", "canon", "guia", "status", "palavras"]
 ESCALARES = {"titulo", "era", "canon", "guia", "status", "palavras"}
 STATUS = {"rascunho", "relido", "aprovado", "absorvido", "prototipo"}
 SECOES_FINAIS = ("## Liberdades tomadas", "## Em aberto contornado")
@@ -73,7 +74,7 @@ def separa(texto):
 
 def fim_do_texto(linhas, ini):
     for i in range(ini, len(linhas)):
-        if linhas[i].startswith(SECOES_FINAIS):
+        if linhas[i].startswith(SECOES_FINAIS + ("## Costura", "## Liberdades novas")):
             return i
     return len(linhas)
 
@@ -101,7 +102,7 @@ def checa(caminho, fix=False):
     if not fm:
         a(1, "ERRO", "sem frontmatter")
     else:
-        campos = CAMPOS_FECHADO if fm.get("tipo") == "fechado" else CAMPOS_CONTO
+        campos = {"fechado": CAMPOS_FECHADO, "capitulo": CAMPOS_CAPITULO}.get(fm.get("tipo"), CAMPOS_CONTO)
         for c in campos:
             if c not in fm or (fm[c] == "" and c in ESCALARES):
                 a(1, "ERRO", f"frontmatter sem `{c}`")
@@ -159,7 +160,7 @@ def main(args):
     fix = "--fix" in args
     arqs = [x for x in args if not x.startswith("--")]
     if "--todos" in args:
-        for f in sorted((RAIZ / "contos").rglob("*.md")):
+        for f in sorted([*(RAIZ / "contos").rglob("*.md"), *(RAIZ / "capitulos").rglob("*.md")]):
             fm, _, _ = separa(f.read_text(encoding="utf-8"))
             if fm.get("status") != "prototipo":
                 arqs.append(str(f))

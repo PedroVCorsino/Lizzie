@@ -31,8 +31,10 @@ Ferramenta de escrita da Cosmogonia. Aqui ficam a prosa (contos e capítulos) e 
 | `CLAUDE.md` | Regras fixas que o Claude carrega em toda sessão |
 | `.claude/skills/conto/` | Escreve um conto a partir de uma cena |
 | `.claude/skills/releitura/` | Aplica o feedback de releitura e propõe regras pro guia de estilo |
+| `.claude/skills/reescrita/` | Reescreve um conto com outro estilo mantendo os fatos, ou junta contos num capítulo |
 | `.claude/agents/canon.md` | Lê o vault e devolve um resumo do canon da cena; confere o conto pronto |
 | `scripts/lint.py` | Checagens automáticas do conto (roedores, grafias, travessão, frontmatter, palavras) |
+| `.claude/settings.json` | Roda o lint sozinho antes de cada commit do Claude (pra commit manual: `git config core.hooksPath .githooks`) |
 | `scripts/vault.sh` | Baixa ou atualiza o vault pra leitura e mostra o commit usado |
 
 ## Estado
@@ -41,4 +43,4 @@ Ferramenta de escrita da Cosmogonia. Aqui ficam a prosa (contos e capítulos) e 
 - Guia de narrativa v0 (narrador híbrido cronista + focal, ver D-006). Guia de estilo: pendente.
 - Fichas de voz (rascunho): Peter, Sam, Alan, Lucia BB, Max. Cada uma tem um núcleo em `guia/vozes/` e a pesquisa em `guia/vozes/pesquisa/` (D-010).
 - Contos (Era 4): "A coisa no sótão" (conto-piloto, relido), "Três golpes" (rascunho) e "Cento e um" (rascunho; continuação de "Três golpes", com a versão fechada das duas partes em `cento-e-um-fechado.md`).
-- Skill de reescrita (trocar eixos, juntar contos em capítulo): ainda não começou. Nenhum capítulo montado.
+- Skill de reescrita pronta, ainda sem uso. Nenhum capítulo montado.
