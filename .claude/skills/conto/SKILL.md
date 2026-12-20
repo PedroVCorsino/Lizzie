@@ -58,6 +58,8 @@ O lint cobre: roedores, grafias canônicas, diálogo com travessão, "você" na 
 - Os fatos vindos do chat de origem (o agente `canon` só confere o vault) batem?
 - Algum spoiler de trama revelado pelo cronista?
 - Troca de modo/focal só em quebra de seção?
+- Na troca de focal, as primeiras linhas fixam quem, quando e onde? O novo focal já tinha nome antes?
+- Ler o conto como quem não conhece a cena: algum salto (tempo, relação, conhecimento de personagem, desejo, desfecho) sem passagem em cena? Ver "Continuidade" em `guia/narrativa.md`.
 - Modo focal sem comentário de narrador? Cronista sem deboche, sem tom paternal?
 - Deboche vindo dos personagens? Tema mostrado, não enunciado? Sem moral no fim?
 - Grafias canônicas de nomes que o lint não conhece (personagens, lugares novos) conforme o vault?

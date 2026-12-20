@@ -46,6 +46,13 @@ eixos:
 ## Transição entre modos
 - Trocar de modo só em quebra de seção (linha com `---`). Nunca no meio do parágrafo.
 - Trocar de focal também só em quebra de seção.
+- Ao trocar de focal, as primeiras linhas da seção fixam quem conta, quando e onde. Personagem que o focal anterior não nomeou ganha nome antes de virar focal (decidido 2026-12-20, feedback do conto de teste).
+
+## Continuidade (feedback 2026-12-20, conto de teste)
+- Salto de tempo entre seções precisa de passagem: uma linha que ancore o tempo e, se a relação entre personagens mudou, um gesto que mostre a mudança. Nunca uma relação que vira entre seções sem nada em cena.
+- O que um personagem sabe precisa estar plantado antes de ele agir com base nisso.
+- Desejo que move o personagem aparece em cena (ação ou fala) antes do ponto em que pesa. Uma fala ambígua sozinha não segura.
+- O fecho do cronista só resolve o que o texto preparou. Elipse longa no fecho não introduz desfecho novo.
 
 ## A decidir
 - Checkpoint do Peter: o que o leitor sabe das tentativas esquecidas; se o cronista pode contar.
