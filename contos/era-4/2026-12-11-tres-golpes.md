@@ -22,7 +22,7 @@ fontes:
 canon: 4970bd8
 guia: narrativa v0
 status: rascunho
-palavras: 832
+palavras: 831
 ---
 
 Há duelos que decidem guerras e duelos que decidem jantares. Os mais honestos são os que não decidem nada: dois garotos, duas lâminas, uma tarde sem nenhum adulto prestando atenção. Ninguém ganha coisa alguma com eles, e é por isso que cada um dos dois dá tudo o que tem.

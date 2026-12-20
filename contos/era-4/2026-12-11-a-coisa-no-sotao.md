@@ -21,7 +21,7 @@ fontes:
 canon: cd4fe96
 guia: narrativa v0
 status: relido
-palavras: 1584
+palavras: 1595
 ---
 
 Muito antes de existir um sótão para guardá-la, a lâmina foi feita para não precisar de lugar nenhum. Um marinheiro de Thalassia a desenhou para andar presa ao corpo e fazer sozinha o serviço de tudo o que um homem carrega num barco: faca, facão, gancho, podão. Ela cortou cabo, limpou peixe, ajudou a subir costado e, quando foi preciso, cortou outras coisas. Depois o marinheiro morreu, como morrem os marinheiros, e a lâmina continuou, como continuam as boas ferramentas.

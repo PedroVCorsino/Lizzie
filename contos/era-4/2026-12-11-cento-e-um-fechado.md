@@ -11,7 +11,7 @@ partes:
 canon: 067f391
 guia: narrativa v0
 status: rascunho
-palavras: 2110
+palavras: 2108
 ---
 <!-- Versão fechada: junção das duas partes, sem notas. Liberdades e itens em aberto ficam nos arquivos das partes. -->
 
