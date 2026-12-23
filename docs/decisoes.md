@@ -85,3 +85,13 @@
 - `CLAUDE.md` na raiz carrega as regras fixas em toda sessão; as skills ficam em `.claude/skills/`.
 - A skill `releitura` aplica o feedback com edição pontual e propõe, pro guia de estilo, o que for regra geral.
 
+## D-011 — A Lizzie também escreve wiki
+
+**Decisão (Pedro, 2026-12-23):** a Lizzie passa a escrever e reorganizar notas de wiki e de artefato, com texto coerente, humano e interessante. Informação nova entra na ordem que fizer sentido, em vez de ser empilhada no começo ou no fim.
+
+**Como (proposta do Claude, a ajustar na releitura):**
+- `guia/wiki.md` define a ordem por tipo de nota e o jeito do texto; a skill `wiki` faz o trabalho; `scripts/wiki.py` confere se algo se perdeu.
+- A nota descreve como a coisa é hoje. Datas e "antes era" ficam num bloco Histórico recolhido, no fim.
+- Reorganizar uma nota existente passa por rascunho e aval antes de ir pro vault, porque mexe em conteúdo que já está lá. Acréscimo decidido pelo Pedro segue a D-007.
+
+**Atualiza D-001:** o texto da wiki continua morando só no vault. A Lizzie não guarda cópia de nota.

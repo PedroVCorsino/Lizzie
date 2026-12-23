@@ -25,8 +25,9 @@ Ferramenta de escrita da Cosmogonia: cenas decididas em chat viram contos (`cont
 - Sempre indicar a era.
 
 ## Onde está cada coisa
-- Skills: `.claude/skills/conto` (escrever conto), `.claude/skills/releitura` (aplicar feedback e alimentar o guia), `.claude/skills/reescrita` (trocar eixos mantendo fatos; juntar contos em capítulo).
+- Skills: `.claude/skills/conto` (escrever conto), `.claude/skills/releitura` (aplicar feedback e alimentar o guia), `.claude/skills/reescrita` (trocar eixos mantendo fatos; juntar contos em capítulo), `.claude/skills/wiki` (escrever, reorganizar ou atualizar nota do vault).
 - `guia/narrativa.md` (decidido em parte), `guia/estilo.md` (a fechar), `docs/decisoes.md` (D-001+).
+- `guia/wiki.md`: ordem e texto das notas de wiki. Todo texto novo numa nota do vault segue ele: informação nova é encaixada, nunca empilhada no começo ou no fim.
 - Fichas de voz: `guia/vozes/<nome>.md` é o núcleo, lido pra escrever. `guia/vozes/pesquisa/<nome>.md` guarda referências e análise: ler só ao criar ou revisar a ficha.
 - `perfis/`: pesquisa de estilo. Não ler pra escrever conto; o guia já decidiu.
 - Versões antigas `.vN.md` são protótipos (D-008): não apagar nem promover, não ler sem motivo. Versão nova = edição no lugar, histórico no git (D-009).
@@ -34,4 +35,5 @@ Ferramenta de escrita da Cosmogonia: cenas decididas em chat viram contos (`cont
 ## Scripts
 - `python3 scripts/lint.py --fix <conto>`: roedores, grafias, travessão, "você" na narração, frontmatter e contagem de palavras. `--todos` checa todos os contos vigentes.
 - Hook: antes de todo `git commit`, `.claude/settings.json` roda o lint nos contos e capítulos do stage e bloqueia se houver `[ERRO]`. Fora do Claude Code: `git config core.hooksPath .githooks`.
-- `scripts/vault.sh`: clona ou reaproveita o vault e imprime o commit pra `canon:`. `--desde <hash>` lista notas que mudaram.
+- `python3 scripts/wiki.py <antiga> <nova> --vault <pasta>`: confere nota reescrita contra a antiga (medidas, links, imagens, seções apontadas por outras notas). Com uma nota só, aponta sinais de empilhamento.
+- `scripts/vault.sh`: clona ou reaproveita o vault e imprime o commit pra `canon:`. `--desde <hash>` lista notas que mudaram. Faz `reset --hard` no clone: não rodar com edição pendente no vault.

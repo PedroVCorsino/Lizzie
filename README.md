@@ -17,7 +17,7 @@ Ferramenta de escrita da Cosmogonia. Aqui ficam a prosa (contos e capítulos) e 
 | Pasta | Conteúdo |
 | --- | --- |
 | `perfis/` | Perfis de estilo por autor ou obra, no formato pra IA (`_modelo.md`) |
-| `guia/` | Estilo e narrativa da Cosmogonia (em definição) |
+| `guia/` | Estilo e narrativa da Cosmogonia (em definição) e texto das notas de wiki |
 | `contos/` | Contos por era |
 | `capitulos/` | Capítulos montados a partir dos contos |
 | `docs/` | Decisões do projeto |
@@ -32,8 +32,10 @@ Ferramenta de escrita da Cosmogonia. Aqui ficam a prosa (contos e capítulos) e 
 | `.claude/skills/conto/` | Escreve um conto a partir de uma cena |
 | `.claude/skills/releitura/` | Aplica o feedback de releitura e propõe regras pro guia de estilo |
 | `.claude/skills/reescrita/` | Reescreve um conto com outro estilo mantendo os fatos, ou junta contos num capítulo |
+| `.claude/skills/wiki/` | Escreve, reorganiza ou atualiza uma nota do vault, encaixando informação nova no lugar certo |
 | `.claude/agents/canon.md` | Lê o vault e devolve um resumo do canon da cena; confere o conto pronto |
 | `scripts/lint.py` | Checagens automáticas do conto (roedores, grafias, travessão, frontmatter, palavras) |
+| `scripts/wiki.py` | Confere se uma nota reescrita perdeu medida, link ou imagem, e aponta onde uma nota está empilhada |
 | `.claude/settings.json` | Roda o lint sozinho antes de cada commit do Claude (pra commit manual: `git config core.hooksPath .githooks`) |
 | `scripts/vault.sh` | Baixa ou atualiza o vault pra leitura e mostra o commit usado |
 
