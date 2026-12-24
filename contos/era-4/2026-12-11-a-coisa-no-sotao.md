@@ -1,7 +1,7 @@
 ---
 titulo: A coisa no sótão
 era: 4
-versao: 3
+versao: 4
 personagens: [Peter Nero Caelis, Sam Caelis, Diane Caelis, Cecilie Caelis, Dominic Caelis]
 artefatos: [Sickleblade]
 locais: [casa dos Caelis]
@@ -21,7 +21,7 @@ fontes:
 canon: cd4fe96
 guia: narrativa v0
 status: relido
-palavras: 1595
+palavras: 1637
 ---
 
 Muito antes de existir um sótão para guardá-la, a lâmina foi feita para não precisar de lugar nenhum. Um marinheiro de Thalassia a desenhou para andar presa ao corpo e fazer sozinha o serviço de tudo o que um homem carrega num barco: faca, facão, gancho, podão. Ela cortou cabo, limpou peixe, ajudou a subir costado e, quando foi preciso, cortou outras coisas. Depois o marinheiro morreu, como morrem os marinheiros, e a lâmina continuou, como continuam as boas ferramentas.
@@ -106,7 +106,7 @@ Peter desembrulhou devagar.
 
 Primeiro achou que fosse ferro velho. O metal era escuro, quase preto, com um reflexo azulado quando a luz da janela batia de lado. Tinha uns cinquenta centímetros de lâmina curva, de um gume só, e perto da ponta, no dorso, nascia um gancho em C, como se alguém tivesse começado uma foice e mudado de ideia no meio. A ponta do gancho estava quebrada, um toco irregular. Não tinha cabo. Onde devia haver cabo, tinha uma haste de metal nua, ovalada, cheia de sulcos, e no fim dela uma argola do tamanho de um dedo.
 
-Na haste, o mesmo sinal dos cacos: o círculo cortado pelo risco.
+Na lâmina, no canto onde o gancho nascia, tinha um sinal riscado. Parecia o dos cacos, mas não era o mesmo: aqui o risco passava do círculo e continuava, como se quem riscou não tivesse levantado a mão. Peter olhou pro caco, olhou pra lâmina, e não soube dizer qual dos dois estava errado.
 
 — Sam. — A voz saiu mais alta do que ele queria. — Sam, olha isso. Olha isso.
 
@@ -156,7 +156,7 @@ Peter olhou pra viga, depois pro toco quebrado do gancho, depois pro chão, que 
 
 *Ela tava num baú, debaixo de uma lona. Ninguém sente falta de coisa debaixo de lona.*
 
-— Isso não é verdade. A gente não sabe se ele sente falta. — Peter passou o dedo pelo sinal na haste. — Vou perguntar pra ele quando ele voltar. Até lá eu cuido dela.
+— Isso não é verdade. A gente não sabe se ele sente falta. — Peter passou o dedo pelo sinal na lâmina. — Vou perguntar pra ele quando ele voltar. Até lá eu cuido dela.
 
 *Ele vai dizer sim.*
 
@@ -205,9 +205,10 @@ Peter ficou mais um tempo olhando a lâmina sob a lâmpada. Pela primeira vez na
 Ninguém naquela casa conhecia o nome que a lâmina tinha recebido no mar. O garoto ia dar a ela outro, e ela ia atender por ele sem reclamar, como atendem as boas ferramentas. Não ia durar para sempre. Mas ia durar o bastante.
 
 ## Liberdades tomadas
-> Já aprovadas e registradas no vault (v1): Cecilie e Diane saindo juntas e a Diane recusando; pano encerado no último baú; itens do sótão; Peter não reconhece o φ; Peter decide pedir ao Dom; "voz do abrigo" do Sam.
+> Já aprovadas e registradas no vault (v1): Cecilie e Diane saindo juntas e a Diane recusando; pano encerado no último baú; itens do sótão; Peter não reconhece os sinais (Θ nos cacos, φ na lâmina); Peter decide pedir ao Dom; "voz do abrigo" do Sam.
 
 Detalhes de cena (nenhum afeta o vault):
+- O Peter compara o sinal dos cacos com o da lâmina e estranha a diferença, sem entender (v4).
 - A Cecilie ri da piada do Peter; a Diane bagunça o cabelo dele e promete trazer algo bonito da caverna.
 - Conteúdo dos dois pensamentos intrusivos do Sam: um machista leve e protetor (deixar duas minas irem sozinhas é perigoso) e um de risco (pendurar no gancho quebrado). Os dois recusados.
 - Dois momentos de agradecimento do Peter (no sótão e na bancada) e a resposta do Sam no padrão "vai que eu seguro".
