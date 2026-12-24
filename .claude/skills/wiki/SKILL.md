@@ -1,6 +1,6 @@
 ---
 name: wiki
-description: Escreve, reorganiza ou atualiza uma nota de wiki da Cosmogonia (artefato, personagem, local, conceito) com texto humano e ordem coerente, encaixando informação nova no lugar certo em vez de empilhar. Usar quando o Pedro pedir pra criar, arrumar, reescrever ou acrescentar algo numa nota do vault.
+description: Escreve, reorganiza ou atualiza uma nota de wiki da Cosmogonia (artefato, personagem, local, conceito) ou uma página de lore publicada como artefato do Claude, com texto humano e ordem coerente, encaixando informação nova no lugar certo em vez de empilhar. Usar quando o Pedro pedir pra criar, arrumar, reescrever ou acrescentar algo numa nota do vault ou numa página dessas.
 ---
 <!-- Gerado com IA (Claude). Formato para leitura por IA. -->
 
@@ -33,6 +33,15 @@ Muda como a nota conta, nunca o que é canon. Não inventar pra preencher buraco
 - **encaixar** e **nova**, com fato que o Pedro decidiu: commit direto na `main` do vault (D-007), se nada que valia foi apagado.
 - **reorganizar**, ou qualquer mudança que tire conteúdo ou renomeie seção: rascunho primeiro. Não salvar cópia da nota nos repos (duplicaria o canon): em projeto, `/mnt/project-files/wiki/<nota>.md`; fora dele, mostrar no chat. Só gravar no vault depois do aval. Antes de gravar, ver se a nota mudou no vault desde o rascunho e incorporar.
 - Commit no vault em PT-BR, uma nota por commit. A mensagem diz o que mudou de lugar ou entrou.
+
+## Página do Claude (artefato publicado)
+"Artefato" pode ser objeto do mundo (pasta `Artefatos/`) ou página publicada no claude.ai. Pra página, valem os passos acima, com estas diferenças:
+- Ler a página inteira e as notas do vault de que ela fala. O vault é a fonte: fato que só existe na página não vira canon; fato que bate de frente vira marca de contradição na nota.
+- O leitor da página não conhece o universo. Nada aparece antes de ser apresentado: conferir cada termo e cada imagem contra o que já foi dito acima.
+- Página não tem Histórico, "Em aberto" nem data de decisão. Também não mostra contradição: fica a versão que já estava lá, e o Pedro é avisado.
+- Manter o visual, os ids das seções (links antigos) e os arquivos de imagem. Mexer na ordem e no texto; layout só onde a ordem nova pede.
+- Conferir números e imagens antes e depois, e olhar a página larga e no celular antes de publicar.
+- Publicar no mesmo link, partindo da versão no ar. Guardar antes o HTML anterior em `/mnt/project-files/wiki/<página>-antes.html`: é o que permite voltar.
 
 ## Revisão de contradições
 Quando o Pedro pedir ou na revisão agendada:

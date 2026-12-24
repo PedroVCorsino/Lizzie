@@ -6,7 +6,7 @@ status: rascunho   # proposta da IA a partir do pedido do Pedro (2026-12-23); va
 
 # Guia de wiki da Cosmogonia (v0)
 
-Vale pra nota do vault: artefato, personagem, local, conceito, espécie, dinastia. Poder e habilidade seguem `Poderes/README.md` do vault; daqui só valem "Texto" e "Informação nova". Prosa de conto segue `guia/narrativa.md`, não este arquivo.
+Vale pra nota do vault: artefato, personagem, local, conceito, espécie, dinastia. Página de lore publicada no Claude segue "Ordem", "Texto" e "Informação nova", com as diferenças que estão na skill `wiki`. Poder e habilidade seguem `Poderes/README.md` do vault; daqui só valem "Texto" e "Informação nova". Prosa de conto segue `guia/narrativa.md`, não este arquivo.
 
 ## Pedido do Pedro (2026-12-23)
 - Texto organizado de maneira coerente, mais humano, interessante de ler.

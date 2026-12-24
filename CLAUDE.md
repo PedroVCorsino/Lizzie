@@ -26,7 +26,7 @@ Ferramenta de escrita da Cosmogonia: cenas decididas em chat viram contos (`cont
 - Sempre indicar a era.
 
 ## Onde está cada coisa
-- Skills: `.claude/skills/conto` (escrever conto), `.claude/skills/releitura` (aplicar feedback e alimentar o guia), `.claude/skills/reescrita` (trocar eixos mantendo fatos; juntar contos em capítulo), `.claude/skills/wiki` (escrever, reorganizar ou atualizar nota do vault).
+- Skills: `.claude/skills/conto` (escrever conto), `.claude/skills/releitura` (aplicar feedback e alimentar o guia), `.claude/skills/reescrita` (trocar eixos mantendo fatos; juntar contos em capítulo), `.claude/skills/wiki` (escrever, reorganizar ou atualizar nota do vault ou página de lore publicada no Claude).
 - `guia/narrativa.md` (decidido em parte), `guia/estilo.md` (a fechar), `docs/decisoes.md` (D-001+).
 - `guia/wiki.md`: ordem e texto das notas de wiki. Todo texto novo numa nota do vault segue ele: informação nova é encaixada, nunca empilhada no começo ou no fim.
 - Fichas de voz: `guia/vozes/<nome>.md` é o núcleo, lido pra escrever. `guia/vozes/pesquisa/<nome>.md` guarda referências e análise: ler só ao criar ou revisar a ficha.
