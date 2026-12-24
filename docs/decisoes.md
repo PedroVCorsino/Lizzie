@@ -95,3 +95,11 @@
 - Reorganizar uma nota existente passa por rascunho e aval antes de ir pro vault, porque mexe em conteúdo que já está lá. Acréscimo decidido pelo Pedro segue a D-007.
 
 **Atualiza D-001:** o texto da wiki continua morando só no vault. A Lizzie não guarda cópia de nota.
+
+## D-012 — Contradição fica marcada e é revisada periodicamente
+
+**Decisão (Pedro, 2026-12-23):** quando a Lizzie achar uma contradição no canon, ela registra com uma marcação, avisa e revisa com ele de tempos em tempos.
+
+**Como:** a marca é um aviso "Contradição" na própria nota do vault, junto do trecho, com as versões e a origem de cada uma. `scripts/contradicoes.py` junta todas. A revisão é semanal (frequência sugerida pelo Claude), com no máximo 5 por vez.
+
+**Por quê na nota:** uma lista separada ficaria velha assim que o vault mudasse, e quem lê a nota precisa saber que aquele trecho está em disputa.

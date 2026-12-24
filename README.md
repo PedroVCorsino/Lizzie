@@ -36,6 +36,7 @@ Ferramenta de escrita da Cosmogonia. Aqui ficam a prosa (contos e capítulos) e 
 | `.claude/agents/canon.md` | Lê o vault e devolve um resumo do canon da cena; confere o conto pronto |
 | `scripts/lint.py` | Checagens automáticas do conto (roedores, grafias, travessão, frontmatter, palavras) |
 | `scripts/wiki.py` | Confere se uma nota reescrita perdeu medida, link ou imagem, e aponta onde uma nota está empilhada |
+| `scripts/contradicoes.py` | Lista as contradições marcadas no vault, pra revisar com o Pedro |
 | `.claude/settings.json` | Roda o lint sozinho antes de cada commit do Claude (pra commit manual: `git config core.hooksPath .githooks`) |
 | `scripts/vault.sh` | Baixa ou atualiza o vault pra leitura e mostra o commit usado |
 

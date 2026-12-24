@@ -45,11 +45,19 @@ Princípio: cada seção responde à pergunta que a anterior deixou. Do que é e
 2. Reescrever o parágrafo em volta como se sempre tivesse estado ali. Se muda o que a coisa é, reescrever também o Resumo.
 3. Procurar na nota inteira tudo que ela contradiz ou torna repetido (tabela, resumo, legenda, "Em aberto") e acertar junto.
 4. Se ela não cabe em seção nenhuma, a estrutura está errada: refazer a ordem, não criar "Atualização" nem callout.
-5. Data não entra no título nem no corpo. Vai no Histórico.
+5. Data não entra no título nem no corpo. Vai no Histórico. Única exceção: a marca de contradição.
 
 ## Callouts
 - `[!question] Em aberto`: um só, com todas as perguntas. Resolvida sai da lista e vira texto.
-- `[!warning]`: só conflito de canon por resolver, junto do trecho afetado, ou segredo/spoiler.
+- `[!warning]`: só contradição de canon por resolver, junto do trecho afetado, ou segredo/spoiler.
+- Marca de contradição (D-012), sempre neste formato, porque `scripts/contradicoes.py` procura por ele:
+  ```
+  > [!warning] Contradição (<data em que foi achada>): <assunto>
+  > - <versão A> (<de onde vem>)
+  > - <versão B> (<de onde vem>)
+  > - **No texto por enquanto:** <versão usada e por quê, ou nenhuma>
+  ```
+  Uma marca por contradição, só na nota dona do assunto; a outra nota não repete. Não duplicar em "Em aberto": lá fica o que ninguém decidiu, aqui o que foi dito de dois jeitos. Resolvida: tirar a marca, acertar todas as notas envolvidas e pôr uma linha no Histórico.
 - `[!note]- Histórico`: último bloco da nota, recolhido. Uma linha por data: o que mudou e o que valia antes. É o único lugar de "decidido em", "antes era", "redesenho".
 - Callout de "redesenho" ou "decidido" no topo: dissolver no texto.
 - Aviso que muda quem pode ler ou usar a nota (segredo, spoiler, rascunho) continua no topo.

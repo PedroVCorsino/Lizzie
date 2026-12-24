@@ -20,7 +20,7 @@ Muda como a nota conta, nunca o que é canon. Não inventar pra preencher buraco
 4. Fazer o inventário, fora da nota: cada fato numa linha, com a data se houver. Marcar:
    - **repetido:** dito em mais de um lugar. Fica o melhor lugar.
    - **superado:** a própria nota diz que outro o substituiu. Vai pro Histórico.
-   - **conflito:** dois trechos não batem e nenhum diz que substitui o outro. Não escolher em silêncio. Se um for mais recente, usar esse no texto e avisar o Pedro; sem data, `[!warning]` junto do trecho.
+   - **conflito:** dois trechos não batem e nenhum diz que substitui o outro. Não escolher em silêncio: pôr a marca de contradição (formato em `guia/wiki.md`) junto do trecho e avisar o Pedro. Se um for mais recente, o texto usa esse enquanto isso.
    - **em aberto:** continua em aberto.
 5. Montar a ordem das seções (só títulos) e pôr cada fato do inventário numa delas. Fato sem lugar = rever a ordem.
 6. Escrever a nota inteira a partir do inventário, não remendando a antiga. No modo encaixar, reescrever só as seções afetadas e o Resumo se preciso.
@@ -34,8 +34,15 @@ Muda como a nota conta, nunca o que é canon. Não inventar pra preencher buraco
 - **reorganizar**, ou qualquer mudança que tire conteúdo ou renomeie seção: rascunho primeiro. Não salvar cópia da nota nos repos (duplicaria o canon): em projeto, `/mnt/project-files/wiki/<nota>.md`; fora dele, mostrar no chat. Só gravar no vault depois do aval. Antes de gravar, ver se a nota mudou no vault desde o rascunho e incorporar.
 - Commit no vault em PT-BR, uma nota por commit. A mensagem diz o que mudou de lugar ou entrou.
 
+## Revisão de contradições
+Quando o Pedro pedir ou na revisão agendada:
+1. Atualizar o vault e rodar `python3 scripts/contradicoes.py <vault>`.
+2. Conferir se cada uma ainda vale (o vault pode ter mudado). Já resolvida no texto: dizer ao Pedro e tirar a marca.
+3. Levar no máximo 5 por vez, das que mais travam texto ou outras notas pras menores. Cada uma: o assunto, as versões, de onde vêm e uma sugestão com motivo. Dizer quantas sobram.
+4. Com a resposta dele, acertar todas as notas envolvidas, tirar a marca e registrar no Histórico. "Deixa" ou sem resposta: a marca fica.
+
 ## Pro Pedro (linguagem humana, curto)
 - A ordem nova em uma linha e o motivo.
 - O que saiu do texto e pra onde foi.
-- Conflitos achados, cada um com opções.
+- Contradições achadas e marcadas, cada uma com as opções.
 - Não listar o que ficou igual.

@@ -18,6 +18,7 @@ import sys
 from collections import Counter
 
 DATA = r"\d{4}-\d{2}-\d{2}"
+CONTRADICAO = re.compile(r"^> \[!warning\][-+]?\s*Contradição \(", re.I)
 HISTORICO = re.compile(r"^> \[!\w+\][-+]?\s*Histórico", re.I)
 
 
@@ -65,7 +66,7 @@ def empilhamento(corpo):
             continue
         if antes and re.match(r"> \[!", linha):
             achados.append((n, "callout antes da primeira seção"))
-        if re.search(DATA, linha):
+        if re.search(DATA, linha) and not CONTRADICAO.match(linha):
             achados.append((n, "data fora do Histórico"))
         if re.search(r"~~.+?~~", linha):
             achados.append((n, "texto riscado: resolver e tirar"))

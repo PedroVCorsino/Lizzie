@@ -14,11 +14,12 @@ Ferramenta de escrita da Cosmogonia: cenas decididas em chat viram contos (`cont
 - Commit e push direto na `main` da Lizzie, sem perguntar (D-007). Mensagens em PT-BR descrevendo o conteúdo. Commits pequenos.
 - Antes do push: `git fetch --depth=50 origin main` e rebase se a main andou.
 - Deleção (arquivo, seção, conteúdo) e renomeação: pedir aval antes.
-- Vault: o Claude pode commitar direto na `main` do vault (D-007, reconfirmado pelo Pedro em 2026-12-19); deleção lá também precisa de aval. Mas detalhe inventado num conto só vai pro vault depois de aprovado pelo Pedro, via `propostas-vault.md`. A skill de conto nunca escreve no vault.
+- Vault: o Claude pode commitar direto na `main` do vault (D-007, reconfirmado pelo Pedro em 2026-12-19); deleção lá também precisa de aval. Mas detalhe inventado num conto só vai pro vault depois de aprovado pelo Pedro, via `propostas-vault.md`. A skill de conto nunca escreve no vault, fora a marca de contradição (ver Canon).
 
 ## Canon
 - Ler o vault, nunca responder de memória. Pra contos, usar o agente `canon` (`.claude/agents/canon.md`), que devolve um briefing curto em vez das notas cruas.
-- "Em aberto" no vault não se decide: contorna e lista o contorno. Callout "Migrado de…" = conflito pendente, não canon. Entre notas conflitantes vale a mais recente; apontar o conflito.
+- "Em aberto" no vault não se decide: contorna e lista o contorno. Callout "Migrado de…" = conflito pendente, não canon. Entre notas conflitantes vale a mais recente.
+- **Contradição** (dois trechos do canon que não batem e nenhum diz que substitui o outro): marcar na nota do vault com o callout de `guia/wiki.md` e avisar o Pedro (D-012). Marcar não decide nada, então não precisa de aval. Vale em qualquer trabalho, não só wiki. Se tocar segredo, só perguntar, sem marcar.
 - Nunca gravar como canon o que o Pedro não decidiu. Inventado vai em "Liberdades tomadas".
 - **Segredos:** se o assunto tocar Lucky Lucy ou a origem das Lucys, perguntar ao Pedro antes de escrever qualquer coisa.
 - Grafias: Khaelith, Zenilith, Caelith, Umbryth, Chernabog, Gwargbeist, Gerald Ormivig Lake, Thalassia, Borealis, Etherealblade, sequoia (nunca "redwood"). "Lucia" sozinho = Lucia BB; Lucy Maximus, Lucy Lake e Lucy Iovis são pessoas distintas. Erro de digitação do Pedro não é renomeação.
@@ -36,4 +37,5 @@ Ferramenta de escrita da Cosmogonia: cenas decididas em chat viram contos (`cont
 - `python3 scripts/lint.py --fix <conto>`: roedores, grafias, travessão, "você" na narração, frontmatter e contagem de palavras. `--todos` checa todos os contos vigentes.
 - Hook: antes de todo `git commit`, `.claude/settings.json` roda o lint nos contos e capítulos do stage e bloqueia se houver `[ERRO]`. Fora do Claude Code: `git config core.hooksPath .githooks`.
 - `python3 scripts/wiki.py <antiga> <nova> --vault <pasta>`: confere nota reescrita contra a antiga (medidas, links, imagens, seções apontadas por outras notas). Com uma nota só, aponta sinais de empilhamento.
+- `python3 scripts/contradicoes.py <vault>`: lista as contradições marcadas, base da revisão periódica com o Pedro.
 - `scripts/vault.sh`: clona ou reaproveita o vault e imprime o commit pra `canon:`. `--desde <hash>` lista notas que mudaram. Faz `reset --hard` no clone: não rodar com edição pendente no vault.
