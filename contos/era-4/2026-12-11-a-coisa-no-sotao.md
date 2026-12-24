@@ -1,7 +1,7 @@
 ---
 titulo: A coisa no sótão
 era: 4
-versao: 4
+versao: 5
 personagens: [Peter Nero Caelis, Sam Caelis, Diane Caelis, Cecilie Caelis, Dominic Caelis]
 artefatos: [Sickleblade]
 locais: [casa dos Caelis]
@@ -21,7 +21,7 @@ fontes:
 canon: cd4fe96
 guia: narrativa v0
 status: relido
-palavras: 1637
+palavras: 1644
 ---
 
 Muito antes de existir um sótão para guardá-la, a lâmina foi feita para não precisar de lugar nenhum. Um marinheiro de Thalassia a desenhou para andar presa ao corpo e fazer sozinha o serviço de tudo o que um homem carrega num barco: faca, facão, gancho, podão. Ela cortou cabo, limpou peixe, ajudou a subir costado e, quando foi preciso, cortou outras coisas. Depois o marinheiro morreu, como morrem os marinheiros, e a lâmina continuou, como continuam as boas ferramentas.
@@ -104,7 +104,7 @@ No fundo do último baú, debaixo de uma lona dobrada, tinha uma coisa comprida 
 
 Peter desembrulhou devagar.
 
-Primeiro achou que fosse ferro velho. O metal era escuro, quase preto, com um reflexo azulado quando a luz da janela batia de lado. Tinha uns cinquenta centímetros de lâmina curva, de um gume só, e perto da ponta, no dorso, nascia um gancho em C, como se alguém tivesse começado uma foice e mudado de ideia no meio. A ponta do gancho estava quebrada, um toco irregular. Não tinha cabo. Onde devia haver cabo, tinha uma haste de metal nua, ovalada, cheia de sulcos, e no fim dela uma argola do tamanho de um dedo.
+Primeiro achou que fosse ferro velho. O metal era escuro, quase preto, com um reflexo azulado quando a luz da janela batia de lado. Tinha uns cinquenta centímetros de lâmina curva, de um gume só, e perto da ponta, no dorso, nascia um gancho em C, como se alguém tivesse começado uma foice e mudado de ideia no meio. A ponta do gancho estava quebrada, um toco irregular. Não tinha cabo. Onde devia haver cabo, tinha uma haste de metal nua, chata, com as bordas saltadas e três buracos ovais em fila, e no fim dela uma argola do tamanho de um dedo.
 
 Na lâmina, no canto onde o gancho nascia, tinha um sinal riscado. Parecia o dos cacos, mas não era o mesmo: aqui o risco passava do círculo e continuava, como se quem riscou não tivesse levantado a mão. Peter olhou pro caco, olhou pra lâmina, e não soube dizer qual dos dois estava errado.
 
@@ -217,6 +217,7 @@ Detalhes de cena (nenhum afeta o vault):
 - Fecho focal ecoando o "estava bastante irritado" do cronista.
 
 ## Em aberto contornado
+- O Σ do Syphon na espiga: o conto não mostra, porque é pista do loop.
 - Momento do nome "Sickleblade" — a lâmina não é nomeada; o cronista só diz que o garoto ia dar outro nome.
 - Se a Caelisblade estava junto — não aparece no sótão.
 - Como o avô achou a lâmina — o cronista fala de "mãos que não sabiam o que tinham".
